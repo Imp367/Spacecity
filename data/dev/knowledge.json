@@ -1,0 +1,350 @@
+{
+ "meta": {
+  "asOf": "2026-12-02",
+  "season": "Season 11 (DEV)",
+  "tier": "Classified",
+  "facts": [
+   {
+    "k": "Raid length",
+    "v": "DEV",
+    "conf": "low"
+   }
+  ]
+ },
+ "principles": [
+  {
+   "id": "p-dev",
+   "name": "Reset after every fight",
+   "why": "DEV why",
+   "how": "DEV how",
+   "examples": [
+    "DEV"
+   ],
+   "causes": [
+    "third"
+   ]
+  }
+ ],
+ "mechanics": [
+  {
+   "id": "m-dev",
+   "topic": "armor",
+   "title": "DEV armour table",
+   "body": [
+    "DEV paragraph"
+   ],
+   "table": {
+    "head": [
+     "A",
+     "B"
+    ],
+    "rows": [
+     [
+      "1",
+      "2"
+     ]
+    ]
+   },
+   "conf": "low",
+   "src": [],
+   "verify": true
+  }
+ ],
+ "operators": [
+  {
+   "id": "op-dev",
+   "en": "Stinger",
+   "zh": "蜂医",
+   "class": "Support",
+   "kit": [
+    "Smoke: DEV"
+   ],
+   "role": "DEV",
+   "carryFit": 5,
+   "why": "DEV",
+   "conf": "low",
+   "src": []
+  }
+ ],
+ "loadouts": [
+  {
+   "id": "lo-dev",
+   "name": "DEV budget kit",
+   "budget": "cheap",
+   "weapon": "DEV",
+   "ammo": "DEV",
+   "armor": "DEV",
+   "notes": "DEV",
+   "conf": "low",
+   "src": []
+  }
+ ],
+ "carry": {
+  "sop": [
+   {
+    "phase": "Before queue",
+    "items": [
+     "DEV item"
+    ]
+   }
+  ],
+  "comms": [
+   {
+    "situation": "Contact",
+    "en": "Contact north",
+    "zh": "北边有人"
+   }
+  ],
+  "rules": [
+   {
+    "title": "DEV rule",
+    "body": "DEV",
+    "risk": "high",
+    "src": []
+   }
+  ],
+  "market": [
+   {
+    "title": "DEV market",
+    "body": "DEV",
+    "src": []
+   }
+  ],
+  "benchmarks": [
+   {
+    "id": "b-dev",
+    "name": "DEV",
+    "target": "DEV",
+    "how": "DEV"
+   }
+  ]
+ },
+ "glossary": [
+  {
+   "en": "Knife run",
+   "zh": "跑刀",
+   "def": "DEV"
+  }
+ ],
+ "range": [
+  {
+   "id": "rd-dev",
+   "name": "DEV recoil drill",
+   "goal": "DEV",
+   "how": [
+    "a",
+    "b"
+   ],
+   "metric": "hits of 30",
+   "unit": "hits",
+   "better": "higher",
+   "pass": "25",
+   "minutes": 5
+  }
+ ],
+ "missions": [
+  {
+   "id": "ms-dev1",
+   "stage": 1,
+   "name": "DEV scouting walk",
+   "objective": "DEV objective",
+   "rules": [
+    "no fights"
+   ],
+   "success": "extract",
+   "focus": "DEV focus",
+   "review": [
+    "q1"
+   ],
+   "bySpawn": {
+    "sp-1": "DEV for spawn 1"
+   }
+  },
+  {
+   "id": "ms-dev2",
+   "stage": 1,
+   "name": "DEV second mission",
+   "objective": "DEV",
+   "rules": [],
+   "success": "",
+   "focus": "",
+   "review": [],
+   "bySpawn": null
+  }
+ ],
+ "stages": [
+  {
+   "n": 1,
+   "name": "Map in your head",
+   "goal": "DEV goal",
+   "gates": [
+    {
+     "id": "g-1-a",
+     "text": "Map items mastered",
+     "auto": "map_mastery",
+     "target": 90
+    },
+    {
+     "id": "g-1-b",
+     "text": "DEV manual gate",
+     "auto": null,
+     "target": 0
+    }
+   ],
+   "day": [
+    {
+     "block": "Warm-up recall",
+     "minutes": 10,
+     "what": "DEV",
+     "go": "session"
+    },
+    {
+     "block": "Raids",
+     "minutes": 120,
+     "what": "DEV",
+     "go": "raid"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Survive and extract",
+   "goal": "DEV goal",
+   "gates": [
+    {
+     "id": "g-2-a",
+     "text": "Map items mastered",
+     "auto": "map_mastery",
+     "target": 90
+    },
+    {
+     "id": "g-2-b",
+     "text": "DEV manual gate",
+     "auto": null,
+     "target": 0
+    }
+   ],
+   "day": [
+    {
+     "block": "Warm-up recall",
+     "minutes": 10,
+     "what": "DEV",
+     "go": "session"
+    },
+    {
+     "block": "Raids",
+     "minutes": 120,
+     "what": "DEV",
+     "go": "raid"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Win the fight",
+   "goal": "DEV goal",
+   "gates": [
+    {
+     "id": "g-3-a",
+     "text": "Map items mastered",
+     "auto": "map_mastery",
+     "target": 90
+    },
+    {
+     "id": "g-3-b",
+     "text": "DEV manual gate",
+     "auto": null,
+     "target": 0
+    }
+   ],
+   "day": [
+    {
+     "block": "Warm-up recall",
+     "minutes": 10,
+     "what": "DEV",
+     "go": "session"
+    },
+    {
+     "block": "Raids",
+     "minutes": 120,
+     "what": "DEV",
+     "go": "raid"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Lead the squad",
+   "goal": "DEV goal",
+   "gates": [
+    {
+     "id": "g-4-a",
+     "text": "Map items mastered",
+     "auto": "map_mastery",
+     "target": 90
+    },
+    {
+     "id": "g-4-b",
+     "text": "DEV manual gate",
+     "auto": null,
+     "target": 0
+    }
+   ],
+   "day": [
+    {
+     "block": "Warm-up recall",
+     "minutes": 10,
+     "what": "DEV",
+     "go": "session"
+    },
+    {
+     "block": "Raids",
+     "minutes": 120,
+     "what": "DEV",
+     "go": "raid"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Carry certified",
+   "goal": "DEV goal",
+   "gates": [
+    {
+     "id": "g-5-a",
+     "text": "Map items mastered",
+     "auto": "map_mastery",
+     "target": 90
+    },
+    {
+     "id": "g-5-b",
+     "text": "DEV manual gate",
+     "auto": null,
+     "target": 0
+    }
+   ],
+   "day": [
+    {
+     "block": "Warm-up recall",
+     "minutes": 10,
+     "what": "DEV",
+     "go": "session"
+    },
+    {
+     "block": "Raids",
+     "minutes": 120,
+     "what": "DEV",
+     "go": "raid"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://df.qq.com/cp/a20240729directory/",
+   "title": "Official map tool",
+   "date": "2026-10-12",
+   "note": "DEV"
+  }
+ ]
+}

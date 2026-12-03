@@ -1,0 +1,1818 @@
+[
+ {
+  "id": "s-2-dorm-gate-open",
+  "stage": 2,
+  "title": "Western Gate open at 20 seconds",
+  "tags": [
+   "spawn:sp-dormitory",
+   "area:a-western-gate",
+   "area:a-dormitory",
+   "p:p-info-first",
+   "topic:gate"
+  ],
+  "setup": {
+   "spawn": "sp-dormitory",
+   "at": "a-dormitory",
+   "clock": "about 20 seconds after spawn (clock 29:40)",
+   "squad": "Trio, you lead",
+   "state": "Budget kit, Employee Passage card"
+  },
+  "cue": "Your teammate on the stairs of Dorm Building 2 calls it: the Western Gate is already open. No shots yet. Most likely the Western Gate squad opened it and is now inside the core next to the Centrifuge Facility.",
+  "ask": "What is your plan?",
+  "options": [
+   {
+    "t": "Loot the three dorm blocks, one each, then follow them through the gate",
+    "score": 2,
+    "why": "Their squad is busy in the core, so the dorms are yours. Guides call following the open gate after looting the best line for this spawn."
+   },
+   {
+    "t": "Swipe Employee Passage 1 now and race them to the Centrifuge",
+    "score": 0,
+    "why": "They are already inside and set. You walk into the room they hold, with a cheap kit, as the second squad."
+   },
+   {
+    "t": "Cross the Central Bridge now and take the Buoyancy Lab before anyone else gets there",
+    "score": 1,
+    "why": "It avoids their building, but you leave the dorm loot behind and cross the most watched bridge on the map."
+   }
+  ],
+  "principle": "p-info-first",
+  "takeaway": "An open Western Gate tells you where the West squad is: loot the dorms first, then follow them in.",
+  "focus": {
+   "x": 0.34,
+   "y": 0.39,
+   "k": 2.4
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-westgate-swipe",
+  "stage": 2,
+  "title": "Swiping the Western Gate",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-western-gate",
+   "p:p-cover-moves"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-western-gate",
+   "clock": "about 10 seconds after spawn (clock 29:50)",
+   "squad": "Trio, you lead",
+   "state": "Budget kit, Western Gate card, two smokes"
+  },
+  "cue": "You reach the Western Gate first. The Dormitory spawn is always filled, and its players can see the gate from the north. You hear steps on the dorm side but see no one. The gate shutter is in front of you.",
+  "ask": "How do you open it?",
+  "options": [
+   {
+    "t": "Swipe hugging the left wall, back to the shutter, step right and smoke",
+    "score": 2,
+    "why": "You stay out of the Dorm line while you are stuck at the reader. A 2025 guide and a current one give the same method."
+   },
+   {
+    "t": "Open it fast from the middle and sprint straight into the core as it rises",
+    "score": 0,
+    "why": "You stand still in the open in front of the Dorm squad. Sniping the player at the reader is their standard opening."
+   },
+   {
+    "t": "Skip the card and wait under the gate bridge in the water",
+    "score": 1,
+    "why": "Hard to spot, and a current guide suggests it for loot-first squads, but you hand the Centrifuge to whoever goes in first."
+   }
+  ],
+  "principle": "p-cover-moves",
+  "takeaway": "The Dorm squad watches the gate: swipe from the left, step out of their line, then smoke.",
+  "focus": {
+   "x": 0.37,
+   "y": 0.42,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-centrifuge-steps",
+  "stage": 2,
+  "title": "Steps on the Centrifuge stairs",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-centrifuge",
+   "area:a-rat-path",
+   "area:a-dock",
+   "exit:ex-bag-drop",
+   "p:p-choose-fights"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-centrifuge",
+   "clock": "minute 2 of the raid (clock 28:00)",
+   "squad": "Duo",
+   "state": "Knife-run kit: chest rig, no backpack. Keycard from the 1F glass room in the safe box"
+  },
+  "cue": "You took the keycard from the 1F glass room desk and moved to 2F. Your partner is at the door-side desk. Running steps come up the stairs from 1F, at least two players. The 2F back door to the rat path is behind you.",
+  "ask": "What now?",
+  "options": [
+   {
+    "t": "Leave by the 2F back door, down the rat path to the Dock",
+    "score": 2,
+    "why": "A current guide gives exactly this exit when you hear steps. You keep what you have, and the Dock still has loot on your way to the bag-drop exit."
+   },
+   {
+    "t": "Hold the top of the stairs and fight them as they come up",
+    "score": 1,
+    "why": "Height helps, but a full squad with better kit wins the trade, and the noise brings the next squad in."
+   },
+   {
+    "t": "Finish the door-side desk first, it can hold a Heart of Africa",
+    "score": 0,
+    "why": "Seconds in a container with a squad on the stairs is how knife runs die. The item is worth nothing if you do not extract."
+   }
+  ],
+  "principle": "p-choose-fights",
+  "takeaway": "Before you loot the Centrifuge, know the 2F back door: steps on the stairs mean leave by the rat path.",
+  "focus": {
+   "x": 0.458,
+   "y": 0.5,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-ep2-aviation-crate",
+  "stage": 2,
+  "title": "The aviation crate on the pipe route",
+  "tags": [
+   "spawn:sp-employee-passage-2",
+   "area:a-employee-passage-2",
+   "area:a-test-range",
+   "p:p-timing"
+  ],
+  "setup": {
+   "spawn": "sp-employee-passage-2",
+   "at": "a-employee-passage-2",
+   "clock": "about 8 seconds after spawn (clock 29:52)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, Employee Passage card, two smokes"
+  },
+  "cue": "You swiped the Employee Passage card. Since the rework this spawn starts indoors, so you reach the pipe before most squads can aim at it. Your teammate stops at the aviation crate on the route and starts opening it.",
+  "ask": "What do you call?",
+  "options": [
+   {
+    "t": "Leave the crate, smoke the pipe and cross together now",
+    "score": 2,
+    "why": "A 2026 guide times this crossing at about 29:50. Crossing then is the edge of this spawn: only a sliding D-Wolf from Central Command reaches your tail, and a Printing Room 2F player gets one shot."
+   },
+   {
+    "t": "Let him open it, then smoke and cross together",
+    "score": 1,
+    "why": "The smoke still covers you, but every second lets Central Command and the Printing Room 2F player get set on the pipe."
+   },
+   {
+    "t": "Open the crate, then sprint across without smoke",
+    "score": 0,
+    "why": "You cross late and in the open, which is the classic death of this spawn: shot from the Central Command side."
+   }
+  ],
+  "principle": "p-timing",
+  "takeaway": "Employee Passage 2 wins by crossing at about 29:50. Loot that delays the crossing costs more than it gives.",
+  "focus": {
+   "x": 0.585,
+   "y": 0.37,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-cc-gate-read",
+  "stage": 2,
+  "title": "Reading the gates from Central Command",
+  "tags": [
+   "spawn:sp-central-command",
+   "area:a-central-command",
+   "area:a-buoyancy",
+   "p:p-info-first",
+   "topic:gate"
+  ],
+  "setup": {
+   "spawn": "sp-central-command",
+   "at": "a-central-command",
+   "clock": "about 50 seconds after spawn (clock 29:10)",
+   "squad": "Trio, you lead",
+   "state": "Budget kit. Lectern spot and 2F safe looted"
+  },
+  "cue": "From the balcony you see smoke fading over the Employee Passage 2 pipe: that squad has crossed toward the Test Range. Nothing you see or hear says the Western Gate opened: no smoke and no shots on that side. You plan to take the zipline into the core.",
+  "ask": "Which building do you go for?",
+  "options": [
+   {
+    "t": "The Buoyancy Lab, away from the open passage",
+    "score": 2,
+    "why": "A current guide's gate rule for this spawn: Employee Passage open, go Buoyancy; Western Gate open, go Test Range. You loot where nobody is, but listen at the Buoyancy door first: if the West Gate squad went in unheard, it reaches that door too."
+   },
+   {
+    "t": "The Test Range, following the squad that just crossed the pipe",
+    "score": 0,
+    "why": "They are inside and set up. You enter second, through their door, against full kits."
+   },
+   {
+    "t": "Stay on the balcony and watch the pipe for another squad",
+    "score": 1,
+    "why": "The balcony is a strong overwatch, but the squad you could have caught is gone, and Central Command is where squads converge."
+   }
+  ],
+  "principle": "p-info-first",
+  "takeaway": "From Central Command go where the gates say nobody is: passage open, Buoyancy; Western Gate open, Test Range.",
+  "focus": {
+   "x": 0.5,
+   "y": 0.36,
+   "k": 2.3
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-cc-two-bites",
+  "stage": 2,
+  "title": "Two spots at Central Command",
+  "tags": [
+   "spawn:sp-central-command",
+   "area:a-central-command",
+   "area:a-central-bridge",
+   "p:p-clock"
+  ],
+  "setup": {
+   "spawn": "sp-central-command",
+   "at": "a-central-command",
+   "clock": "about 90 seconds after spawn (clock 28:30)",
+   "squad": "Duo",
+   "state": "Budget kit. 1F lectern spot and 2F safe done"
+  },
+  "cue": "You took the 1F lectern spot and the 2F safe. Your partner wants to search every room on both floors. No shots yet, but the Industrial North squad can come over the sand from the east, and every squad crossing the bridge passes your windows.",
+  "ask": "What do you say?",
+  "options": [
+   {
+    "t": "Painkiller, then the balcony zipline into the core now",
+    "score": 2,
+    "why": "Take the two best spots and leave. The safe was the best spot here, and you are gone before the sand squad arrives."
+   },
+   {
+    "t": "You search the rest of the rooms while I watch from the balcony",
+    "score": 1,
+    "why": "Overwatch makes it safer, but this is the most attacked outer building, and the extra rooms buy little."
+   },
+   {
+    "t": "Search every room together, the building is ours",
+    "score": 0,
+    "why": "Lingering is the named mistake of this spawn. Squads from the sand and the bridge reach you while you are both in containers."
+   }
+  ],
+  "principle": "p-clock",
+  "takeaway": "At Central Command take the lectern spot and the 2F safe, then leave. Staying is how this spawn dies.",
+  "focus": {
+   "x": 0.503,
+   "y": 0.275,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-ind1-rock-read",
+  "stage": 2,
+  "title": "The rock past the small gate",
+  "tags": [
+   "spawn:sp-industrial-1",
+   "area:a-desert",
+   "area:a-employee-passage-2",
+   "area:a-buoyancy",
+   "p:p-timing"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-1",
+   "at": "a-desert",
+   "clock": "about 15 seconds after spawn (clock 29:45)",
+   "squad": "Trio, you lead",
+   "state": "Budget kit, no Employee Passage card"
+  },
+  "cue": "You stand at the rock in front of the small gate on the sand. Smoke hangs over the Employee Passage 2 pipe and steps fade toward the Test Range. Your teammate wants to run up the dirt slope and shoot them on the pipe.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Go under the Employee Passage 2 bridge and take the Buoyancy Lab",
+    "score": 2,
+    "why": "They are in the Test Range, so take a building they are not in. A current knife-run guide gives this route from your spawn."
+   },
+   {
+    "t": "Run up the dirt slope and shoot them on the pipe as they cross",
+    "score": 0,
+    "why": "Since the rework they cross at about 29:50. A 2026 guide says the slope now gives a one or two second window at best, on open sand."
+   },
+   {
+    "t": "Follow them into the Test Range and hit them while they are looting",
+    "score": 1,
+    "why": "A real option for a strong trio, but you enter through their door second, and a budget kit should not choose that fight."
+   }
+  ],
+  "principle": "p-timing",
+  "takeaway": "From Industrial North, check the pipe from the rock: if they crossed, take a building they did not.",
+  "focus": {
+   "x": 0.6,
+   "y": 0.33,
+   "k": 2.4
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-ind2-early-fight",
+  "stage": 2,
+  "title": "Gunfire outside the Test Range",
+  "tags": [
+   "spawn:sp-industrial-2",
+   "area:a-assembly-room",
+   "area:a-test-range",
+   "p:p-info-first"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-2",
+   "at": "a-assembly-room",
+   "clock": "about 30 seconds after spawn (clock 29:30)",
+   "squad": "Trio, you lead",
+   "state": "Budget kit, no pass card"
+  },
+  "cue": "You are at the Assembly Room. Long bursts and grenades sound from outside the Test Range to the west, and it has not stopped for ten seconds. Nothing near you.",
+  "ask": "How do you read it, and what do you do?",
+  "options": [
+   {
+    "t": "Loot the Assembly Room, then check which gate opened",
+    "score": 2,
+    "why": "An early fight there means at least two of Central Command, Employee Passage 2 and Industrial North are busy. You loot in peace, then read the East bridge and the passage door."
+   },
+   {
+    "t": "Run west and third-party the fight with your trio",
+    "score": 1,
+    "why": "Third-partying is how this map is played now, but you are the slowest spawn to the core and arrive over open sand after it ends."
+   },
+   {
+    "t": "Use the noise to cross the Central Bridge",
+    "score": 0,
+    "why": "The fight is around the pipe and the bridge. You walk into the overwatch of whoever wins it."
+   }
+  ],
+  "principle": "p-info-first",
+  "takeaway": "An early fight outside the Test Range means two northern squads are busy: loot the industrial side, then read the gates.",
+  "focus": {
+   "x": 0.65,
+   "y": 0.38,
+   "k": 2.2
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-ind3-wound-swim",
+  "stage": 2,
+  "title": "Swimming with a Wound",
+  "tags": [
+   "spawn:sp-industrial-3",
+   "area:a-tank-farm",
+   "p:p-pve",
+   "topic:water"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-3",
+   "at": "a-tank-farm",
+   "clock": "minute 6 of the raid (clock 24:00)",
+   "squad": "Solo",
+   "state": "Knife-run kit, Eastern Bridge card. The Wound debuff is on after an AI hit"
+  },
+  "cue": "You looted the Tank Farm and want to swim out of the industrial side, as a current guide suggests for this spawn. An AI soldier hit you on the way and your status shows the Wound debuff. The water starts two steps away.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Treat the Wound in cover, then swim to a landing platform",
+    "score": 2,
+    "why": "Macro Sharks are drawn to players who enter the water with a Wound. Healed, the water is a quiet route. A 2026 preview says you can climb out only at the landing platforms."
+   },
+   {
+    "t": "Swim now and heal once you have climbed out",
+    "score": 0,
+    "why": "This is the exact trigger the patch notes give for the sharks. A grab starts a quick-time event in open water."
+   },
+   {
+    "t": "Skip the water and use your Eastern Bridge card instead",
+    "score": 1,
+    "why": "No sharks, but it spends a card use and puts you on a bridge that snipers watch from two sides."
+   }
+  ],
+  "principle": "p-pve",
+  "takeaway": "Never enter the water with a Wound. Heal first, and know where you can climb out.",
+  "focus": {
+   "x": 0.66,
+   "y": 0.5,
+   "k": 2.3
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-ind3-bridge-cross",
+  "stage": 2,
+  "title": "Crossing the Eastern Suspension Bridge",
+  "tags": [
+   "spawn:sp-industrial-3",
+   "area:a-east-bridge",
+   "area:a-black-chamber",
+   "p:p-cover-moves"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-3",
+   "at": "a-east-bridge",
+   "clock": "about 25 seconds after spawn (clock 29:35)",
+   "squad": "Trio, you lead",
+   "state": "Budget kit, Eastern Bridge card, three smokes"
+  },
+  "cue": "You swiped the card and the bridge is coming down toward the Black Chamber. Snipers can see the bridge from the Launch Area side and from the Assembly Room side. The drop into the core at the far end is high.",
+  "ask": "How do you cross?",
+  "options": [
+   {
+    "t": "Smoke toward the Launch side and the Assembly side, then cross",
+    "score": 2,
+    "why": "A current guide names both sniper sides and gives exactly two smokes. At the far end, jump onto the fence and then the box: the straight drop can break your legs."
+   },
+   {
+    "t": "Throw one smoke in the middle of the bridge and run",
+    "score": 1,
+    "why": "It blocks one line at best. The other side still sees you all the way across."
+   },
+   {
+    "t": "Sprint across before anyone sets up and jump straight down into the core",
+    "score": 0,
+    "why": "The lowering bridge is itself a signal to both sides, and the straight drop breaks legs, so you land slow and loud."
+   }
+  ],
+  "principle": "p-cover-moves",
+  "takeaway": "The Eastern Bridge is watched from two sides: two smokes, then land on the fence and the box, not the ground.",
+  "focus": {
+   "x": 0.625,
+   "y": 0.501,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-launch-zipline",
+  "stage": 2,
+  "title": "Launch Area: bridge or zipline",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-launch-area",
+   "area:a-launch-bridge",
+   "area:a-centrifuge",
+   "p:p-pve"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-launch-area",
+   "clock": "about 5 seconds after spawn (clock 29:55)",
+   "squad": "Duo",
+   "state": "Budget kit, one smoke"
+  },
+  "cue": "You spawned at the Launch Area. The long Launch Bridge to the core has shield soldiers and machine gunners on it. A zipline runs from here to the Centrifuge Facility. No shots yet.",
+  "ask": "How do you go in?",
+  "options": [
+   {
+    "t": "Take the zipline to the Centrifuge",
+    "score": 2,
+    "why": "A current guide recommends it for this spawn: no opening fight, and you get into the core safely."
+   },
+   {
+    "t": "Walk the Launch Bridge to the Black Chamber",
+    "score": 0,
+    "why": "Guides offer this only to fight-ready squads with a sniper rifle. A budget duo takes the shield and machine-gun AI on the open bridge, then reaches the Black Chamber stairs where the Employee Passage 2 and Industrial South squads meet."
+   },
+   {
+    "t": "Loot the Horizontal Test area first, then go in",
+    "score": 1,
+    "why": "Few AI, and a guide lists it as the loot option, but you reach the core after the first squads took the rooms."
+   }
+  ],
+  "principle": "p-pve",
+  "takeaway": "From the Launch Area, the zipline to the Centrifuge skips the bridge AI and the opening fights.",
+  "focus": {
+   "x": 0.44,
+   "y": 0.62,
+   "k": 2.2
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-escort-red-lights",
+  "stage": 2,
+  "title": "Red face lights in the garden",
+  "tags": [
+   "area:a-central-garden",
+   "p:p-pve",
+   "topic:boss"
+  ],
+  "setup": {
+   "spawn": null,
+   "at": "a-central-garden",
+   "clock": "minute 9 of the raid (clock 21:00), three minutes after Hudson's escort arrived",
+   "squad": "Duo",
+   "state": "Budget kit, rigs half full"
+  },
+  "cue": "A global broadcast announced Hudson's escort. Now a column of shielded troopers with a support vehicle walks the edge of the Central Garden 40 metres from you. You stopped to watch them, and their face lights turn red.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Back off into the nearest building and let them pass",
+    "score": 2,
+    "why": "The escort attacks only players who shoot it or stay close after the warning, and it does not go into buildings."
+   },
+   {
+    "t": "Open fire first while they are in the open",
+    "score": 0,
+    "why": "You start a long, loud fight against shields and a vehicle with a budget kit, and every squad nearby hears it."
+   },
+   {
+    "t": "Walk away across the open garden, keeping your distance",
+    "score": 1,
+    "why": "Distance ends the warning, but you cross open ground that player squads watch."
+   },
+   {
+    "t": "Crouch still where you are until they have walked past",
+    "score": 0,
+    "why": "Staying close after the red lights is exactly what makes them attack."
+   }
+  ],
+  "principle": "p-pve",
+  "takeaway": "Hudson's escort warns before it shoots: red face lights mean leave, and indoors is safe.",
+  "focus": {
+   "x": 0.508,
+   "y": 0.538,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-rocket-crates",
+  "stage": 2,
+  "title": "Crates beside the rocket pickup",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-launch-bridge",
+   "exit:ex-rocket",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-launch-bridge",
+   "clock": "minute 14 of the raid (clock 16:00)",
+   "squad": "Trio, you lead",
+   "state": "Medium kit, bags half full"
+  },
+  "cue": "You plan to leave by the rocket. The Operation Ascended pickup on the launch bridge opens about 15 minutes into the raid. Crates stand next to it. A minute ago you heard one short burst from that direction, then nothing.",
+  "ask": "How do you approach?",
+  "options": [
+   {
+    "t": "Clear the crates beside the pickup as a squad, then accept",
+    "score": 2,
+    "why": "An old guide says squads hide behind those crates, strike when one player comes, and jump off the bridge when a full squad comes. Clear first, and the pickup is yours."
+   },
+   {
+    "t": "One player goes to accept while the other two cover him from the bridge end",
+    "score": 1,
+    "why": "Better than nothing, but a lone player at the pickup is exactly what the crate campers wait for."
+   },
+   {
+    "t": "All three wait at the pickup until it appears",
+    "score": 0,
+    "why": "You stand in the open, in one grenade radius, next to the cover a camper would use."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "Treat the rocket pickup like any exit: clear the crates beside it first. Old-map guide, check it in game.",
+  "focus": {
+   "x": 0.45,
+   "y": 0.71,
+   "k": 2.6
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-2-bagdrop-counter",
+  "stage": 2,
+  "title": "The bag-drop counter has not moved",
+  "tags": [
+   "spawn:sp-employee-passage-2",
+   "area:a-horizontal-test",
+   "exit:ex-bag-drop",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-employee-passage-2",
+   "at": "a-horizontal-test",
+   "clock": "minute 20 of the raid (clock 10:00)",
+   "squad": "Solo",
+   "state": "Knife-run kit, rig full, no backpack"
+  },
+  "cue": "You reached the Horizontal Test Site and can see the bag-drop exit's slot counter. It shows the same number as when the exit opened. You hear nothing near the exit. From where you stand you cannot see the spots beside the zone.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Hide off to the side where you can see the exit, and watch",
+    "score": 2,
+    "why": "Old guides: a counter unchanged late means many players are still inside. Watch who comes and where campers sit, then go while slots remain."
+   },
+   {
+    "t": "Walk straight into the zone now while every slot is still free",
+    "score": 1,
+    "why": "Free slots help, but with many squads still in the raid, campers are likely beside the zone."
+   },
+   {
+    "t": "Go back to the Dock for one more room, there are slots to spare",
+    "score": 0,
+    "why": "A full counter means more squads, not more safety. A 2026 guide also warns the slots can run out in a crowded raid."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "Read the bag-drop counter: unchanged late means a full raid, so watch the exit before you use it. Old-map numbers, check in game.",
+  "focus": {
+   "x": 0.654,
+   "y": 0.661,
+   "k": 2.6
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-2-twelve-minutes",
+  "stage": 2,
+  "title": "Minute 11 with full rigs",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-dock",
+   "exit:ex-bag-drop",
+   "p:p-clock"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-dock",
+   "clock": "minute 11 of the raid (clock 19:00)",
+   "squad": "Duo",
+   "state": "Knife-run kit, rigs full, about 800k Tekniq Alloys between you"
+  },
+  "cue": "You ran the Western Gate knife route: Centrifuge, then the Dock. Your rigs are full. Your partner says the Buoyancy pit is probably untouched and wants one more stop before the bag-drop exit.",
+  "ask": "What do you decide?",
+  "options": [
+   {
+    "t": "Swim from the Dock to the bag-drop exit now",
+    "score": 2,
+    "why": "A current knife-run guide: keep each run under about 12 minutes. It says two 9-minute runs at 800k each are about the same as one 20-minute run worth 2M, without the late-raid risk."
+   },
+   {
+    "t": "One more stop in the Buoyancy pit, then leave",
+    "score": 0,
+    "why": "You walk back into the core with full rigs, and every minute adds squads heading for the same exits."
+   },
+   {
+    "t": "Go pull the two switches and take the helicopter instead",
+    "score": 1,
+    "why": "It works, but walking to both switch rooms with full rigs adds minutes in the most contested part of the map."
+   }
+  ],
+  "principle": "p-clock",
+  "takeaway": "Count Tekniq Alloys per minute, not per raid: a knife run is done at about 12 minutes.",
+  "focus": {
+   "x": 0.469,
+   "y": 0.561,
+   "k": 2.4
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-early-switches",
+  "stage": 2,
+  "title": "Done looting at minute 4",
+  "tags": [
+   "spawn:sp-dormitory",
+   "area:a-centrifuge",
+   "area:a-test-range",
+   "exit:ex-helicopter",
+   "p:p-clock"
+  ],
+  "setup": {
+   "spawn": "sp-dormitory",
+   "at": "a-centrifuge",
+   "clock": "minute 4 of the raid (clock 26:00)",
+   "squad": "Trio, you lead",
+   "state": "Budget kit, bags full from the dorms and the Centrifuge"
+  },
+  "cue": "Your bags are already full. Gunfire rolls around the Buoyancy Lab and the CEO Office corridor. The Centrifuge switch is close. Before minute 15 only the Test Range and Centrifuge switches exist, so you need both.",
+  "ask": "How do you leave?",
+  "options": [
+   {
+    "t": "Pull the Centrifuge switch now, then the Test Range switch",
+    "score": 2,
+    "why": "Old guides call the early pull, while the core is still loud, the safest moment for the switch exit. Squads busy fighting are not watching the switches."
+   },
+   {
+    "t": "Keep looting nearby until the third switch appears at minute 15",
+    "score": 0,
+    "why": "Your bags are full. Eleven more minutes means more squads, more AI and a camped exit."
+   },
+   {
+    "t": "Hide near the helicopter and wait for another squad to pull",
+    "score": 1,
+    "why": "Players do this, but you depend on someone else's timing, and this early nobody may pull for a long time."
+   }
+  ],
+  "principle": "p-clock",
+  "takeaway": "Bags full early? Pull both switches while the core is loud. Old-map advice, check it in game.",
+  "focus": {
+   "x": 0.51,
+   "y": 0.45,
+   "k": 2.2
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-2-heli-wait",
+  "stage": 2,
+  "title": "Waiting for the helicopter",
+  "tags": [
+   "spawn:sp-industrial-1",
+   "area:a-central-garden",
+   "exit:ex-helicopter",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-1",
+   "at": "a-central-garden",
+   "clock": "minute 21 of the raid (clock 9:00)",
+   "squad": "Duo",
+   "state": "Medium kit, backpacks full"
+  },
+  "cue": "You pulled the second switch and the helicopter countdown is running (5 minutes before Season 11; unconfirmed now). The exit is just south of the core. The pad has no cover, and a pull sounds an alarm that tells other squads.",
+  "ask": "Where do you wait?",
+  "options": [
+   {
+    "t": "In the grass on the bridge by the zipline, moving with 10 seconds left",
+    "score": 2,
+    "why": "Old guides rank the bridge grass first, then the pipe under the bridge, then behind the truck. Step in during the last seconds, and watch for squads sweeping the grass."
+   },
+   {
+    "t": "Back inside the Centrifuge stairwell, then run the whole way for it at the end",
+    "score": 1,
+    "why": "Good cover, but the run from there is long and open, and you cannot see who waits at the pad."
+   },
+   {
+    "t": "On the pad itself, so you cannot miss the helicopter",
+    "score": 0,
+    "why": "Squads heading for this exit, or drawn by the pulls, look at the pad first. Lying on the open pad for minutes is the classic exit death."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "Never wait on the helicopter pad. Hide in cover near it and step in during the last seconds.",
+  "focus": {
+   "x": 0.52,
+   "y": 0.56,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-garden-sniper",
+  "stage": 2,
+  "title": "The water's edge on a boss raid",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-launch-area",
+   "area:a-central-garden",
+   "p:p-cover-moves",
+   "topic:boss"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-launch-area",
+   "clock": "minute 6 of the raid (clock 24:00)",
+   "squad": "Duo",
+   "state": "Budget kit, rigs half full"
+  },
+  "cue": "The Dock 3F boss room was open at spawn, so this is probably not a Hudson raid. Desmoulins, the old lady in Chinese voice chat, may be here: a sniper who appears on the garden platform under the CEO Office or at the launcher. Your shortest way to the Horizontal Test Site runs along the water's edge.",
+  "ask": "Which way do you go?",
+  "options": [
+   {
+    "t": "Take the longer way, with buildings between you and the garden",
+    "score": 2,
+    "why": "Old guides warn the garden sniper takes you to a few hit points from long range, and the next AI shot finishes you. Cover beats distance."
+   },
+   {
+    "t": "Take the water's edge, sprinting the whole way because it is shortest",
+    "score": 0,
+    "why": "This is exactly the line the old warning is about: open, long, and in view of both of the boss's spawn spots."
+   },
+   {
+    "t": "Take the water's edge and throw a smoke where it is most open",
+    "score": 1,
+    "why": "One smoke blocks part of the line, but the edge is long and the smoke tells players where you are."
+   }
+  ],
+  "principle": "p-cover-moves",
+  "takeaway": "On a possible Desmoulins raid, keep buildings between you and the garden and launcher. Old-map warning, low confidence.",
+  "focus": {
+   "x": 0.47,
+   "y": 0.62,
+   "k": 2.2
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-2-westgate-water-hide",
+  "stage": 2,
+  "title": "Dorm squad on the terrace",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-western-gate",
+   "area:a-dormitory",
+   "p:p-choose-fights",
+   "topic:water"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-western-gate",
+   "clock": "about 15 seconds after spawn (clock 29:45)",
+   "squad": "Trio, one new player",
+   "state": "Budget kit, Western Gate and Employee Passage cards"
+  },
+  "cue": "Steps and a single shot come from the Dorm terrace toward the car park. The Dormitory squad has the high ground before you. Your new player is slow, and you want no fight this raid.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Drop into the water under the gate bridge and wait them out",
+    "score": 2,
+    "why": "A current guide calls it hard to spot and suited to loot-first squads. The Dorm squad looks for you on land, then moves on."
+   },
+   {
+    "t": "Swim along the moat to the Dock to skip the whole area",
+    "score": 0,
+    "why": "A 2026 preview says you cannot swim straight from the Western Gate to the Dock or the Launch Area; you climb out only at landing platforms."
+   },
+   {
+    "t": "Walk around the outside of the dorms to Employee Passage 1 instead",
+    "score": 1,
+    "why": "An old guide's way around this fight, but it passes the Dorm side and costs a card use and time."
+   }
+  ],
+  "principle": "p-choose-fights",
+  "takeaway": "Western Gate and Dorm almost always fight. To skip it, hide in the water under the gate bridge.",
+  "focus": {
+   "x": 0.35,
+   "y": 0.42,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-budget-ammo",
+  "stage": 2,
+  "title": "Ammo for a budget kit",
+  "tags": [
+   "p:p-gear-match"
+  ],
+  "setup": {
+   "spawn": null,
+   "at": null,
+   "clock": "before the raid",
+   "squad": "Duo",
+   "state": "About 250k Tekniq Alloys for your kit"
+  },
+  "cue": "You have about 250k Tekniq Alloys for your kit. In your last raids most players wore level-4 vests. The money does not stretch to a better rifle, level-4 ammo and a better vest all at once.",
+  "ask": "What do you buy?",
+  "options": [
+   {
+    "t": "KC17 with level-4 ammo and a cheaper vest",
+    "score": 2,
+    "why": "Below the vest's tier a round does armour damage only, no flesh damage, until the vest breaks. A 2026 guide calls the KC17 with level-4 ammo the budget assault gun."
+   },
+   {
+    "t": "The better rifle with level-3 ammo",
+    "score": 0,
+    "why": "Against level-4 vests every chest hit is armour damage only. A better rifle does not fix the ammo."
+   },
+   {
+    "t": "KC17 with level-3 ammo and a better vest",
+    "score": 1,
+    "why": "You survive longer, and old guides say core AI wear level-3 armour, but every player fight against level-4 vests drags on."
+   }
+  ],
+  "principle": "p-gear-match",
+  "takeaway": "Ammo tier first, gun second: carry at least the armour tier you meet in the lobby.",
+  "focus": null,
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-ep2-slope-preaim",
+  "stage": 3,
+  "title": "The Eastern Bridge is coming down",
+  "tags": [
+   "spawn:sp-employee-passage-2",
+   "area:a-test-range",
+   "area:a-black-chamber",
+   "p:p-timing"
+  ],
+  "setup": {
+   "spawn": "sp-employee-passage-2",
+   "at": "a-test-range",
+   "clock": "about 35 seconds after spawn (clock 29:25)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, two flashes"
+  },
+  "cue": "You crossed the pipe at 29:50 without stopping. Now you hear the Eastern Suspension Bridge lowering: the Industrial South squad is coming into the Black Chamber. A guide puts both squads at the Black Chamber stairs at about 29:15.",
+  "ask": "Where do you fight them?",
+  "options": [
+   {
+    "t": "From the Test Range slope boxes, pre-aimed where they come up",
+    "score": 2,
+    "why": "A 2026 guide gives this line: Employee Passage 2 pre-aims the Industrial South squad from the slope boxes. You shoot first from a set angle."
+   },
+   {
+    "t": "Run to the Black Chamber stairs to meet them there",
+    "score": 1,
+    "why": "Both squads get there at about the same moment, so luck decides the duel. It can work; you did not choose it."
+   },
+   {
+    "t": "Ignore them, go loot the Test Range first and deal with them later",
+    "score": 0,
+    "why": "They arrive behind you while you are in containers, which throws away the head start this spawn gives you."
+   }
+  ],
+  "principle": "p-timing",
+  "takeaway": "Industrial South reaches the Black Chamber at about 29:15. Be set before that moment, not arriving at it.",
+  "focus": {
+   "x": 0.55,
+   "y": 0.44,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-cc-old-trick",
+  "stage": 3,
+  "title": "The old Central Command opening",
+  "tags": [
+   "spawn:sp-central-command",
+   "area:a-central-command",
+   "area:a-central-bridge",
+   "p:p-timing"
+  ],
+  "setup": {
+   "spawn": "sp-central-command",
+   "at": "a-central-command",
+   "clock": "about 5 seconds after spawn (clock 29:55)",
+   "squad": "Trio, you lead, no D-Wolf",
+   "state": "Full kit"
+  },
+  "cue": "A teammate read a 2025 guide: skip the building, run up the right side of the Central Bridge and catch the Employee Passage 2 squad on the pipe before they smoke. He wants to go now.",
+  "ask": "What do you call?",
+  "options": [
+   {
+    "t": "Loot two spots, then hold 2F east over the sand and the bridge",
+    "score": 2,
+    "why": "The pipe window is gone. A current guide's options here are to hit squads crossing the bridge from Central Command, and to hold 2F watching the sand to the east."
+   },
+   {
+    "t": "Run the right side of the bridge and catch them on the pipe",
+    "score": 0,
+    "why": "They are over by 29:50. A 2026 guide says only a sliding D-Wolf reaches their tail, and you stand in the open on the bridge."
+   },
+   {
+    "t": "Send your fastest player alone to the bridge end to try for a shot",
+    "score": 1,
+    "why": "He might hit a straggler, but alone on the bridge he is the easiest kill for the squad that just crossed."
+   }
+  ],
+  "principle": "p-timing",
+  "takeaway": "Update old openings: since the rework Employee Passage 2 is across by 29:50, so Central Command holds instead of chasing.",
+  "focus": {
+   "x": 0.51,
+   "y": 0.3,
+   "k": 2.3
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-ind2-bridge-lowered",
+  "stage": 3,
+  "title": "Bridge down, squad crossing",
+  "tags": [
+   "spawn:sp-industrial-2",
+   "area:a-printing-room",
+   "area:a-east-bridge",
+   "p:p-choose-fights",
+   "topic:gate"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-2",
+   "at": "a-printing-room",
+   "clock": "about 40 seconds after spawn (clock 29:20)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, one scoped rifle"
+  },
+  "cue": "You hold Printing Room 2F. The Eastern Suspension Bridge is down and the Industrial South squad is crossing toward the Black Chamber, three players at long range. The Industrial North squad has not shown itself yet.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Shoot them at long range from here, then stay on 2F",
+    "score": 2,
+    "why": "A current guide: when the bridge drops, attack from long range and do not overextend, or the north squad pincers you."
+   },
+   {
+    "t": "Chase them over the bridge and finish them in the core",
+    "score": 0,
+    "why": "You leave the strong position, cross open ground, and get caught between the core and the north squad."
+   },
+   {
+    "t": "Let them go and loot the Assembly Room",
+    "score": 1,
+    "why": "Safe, and you know where they are, but you give up free shots from the best position on this side."
+   }
+  ],
+  "principle": "p-choose-fights",
+  "takeaway": "A lowered Eastern Bridge means Industrial South went in. Shoot from Printing Room 2F, but do not follow them over.",
+  "focus": {
+   "x": 0.66,
+   "y": 0.42,
+   "k": 2.2
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-third-party-timing",
+  "stage": 3,
+  "title": "Two squads at the Buoyancy door",
+  "tags": [
+   "spawn:sp-dormitory",
+   "area:a-buoyancy",
+   "area:a-employee-passage-1",
+   "p:p-choose-fights",
+   "topic:third-party"
+  ],
+  "setup": {
+   "spawn": "sp-dormitory",
+   "at": "a-buoyancy",
+   "clock": "about 55 seconds after spawn (clock 29:05)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, two grenades, one smoke"
+  },
+  "cue": "You came in through Employee Passage 1. Heavy fire at the Buoyancy Lab door, about 30 metres ahead: a guide says the Central Command and Western Gate squads meet there at about 29:20. Neither squad knows you are here.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Hold in cover and push the moment the shooting stops",
+    "score": 2,
+    "why": "Wait until they finish, then hit the winner before they heal and reload. That is the rule players give for third-partying here."
+   },
+   {
+    "t": "Throw both grenades into the fight right now",
+    "score": 0,
+    "why": "A December 2026 clip shows the result: both squads turned and focused the third party first."
+   },
+   {
+    "t": "Wait a full minute, then go in carefully",
+    "score": 1,
+    "why": "Safe for you, but by then the winner has healed, reloaded and set up on the door, or left with the loot."
+   }
+  ],
+  "principle": "p-choose-fights",
+  "takeaway": "Third-party at the end of a fight, not in the middle: wait for the shooting to stop, then push before they reset.",
+  "focus": {
+   "x": 0.465,
+   "y": 0.43,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-win-then-reset",
+  "stage": 3,
+  "title": "You just won at the Centrifuge",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-centrifuge",
+   "p:p-reset",
+   "topic:reset",
+   "topic:third-party"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-centrifuge",
+   "clock": "minute 2 of the raid (clock 28:00)",
+   "squad": "Trio, you lead",
+   "state": "Full kit. You: 60 health, vest half broken, half a magazine"
+  },
+  "cue": "You wiped the Launch squad at the Centrifuge 1F door. Three bodies lie by the door, and the fight was loud. Your teammate is already crouching at the first body. You hear steps somewhere out in the garden.",
+  "ask": "What do you call?",
+  "options": [
+   {
+    "t": "Move to 2F, reload, heal and repair, then loot",
+    "score": 2,
+    "why": "Gunfire pulls every squad in. The next one arrives while winners heal in the open; you want to be the one waiting on the angle."
+   },
+   {
+    "t": "All three loot fast before the next squad can get here",
+    "score": 0,
+    "why": "Three players in bags on the fight spot, hurt and half empty, is how won raids are lost."
+   },
+   {
+    "t": "One loots while two watch from beside the bodies",
+    "score": 1,
+    "why": "One looting while others watch is right, but you are still hurt, half loaded and standing where the noise came from."
+   }
+  ],
+  "principle": "p-reset",
+  "takeaway": "After a fight: move, reload, heal, repair, then loot. The next squad is already walking toward the noise.",
+  "focus": {
+   "x": 0.463,
+   "y": 0.482,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-heal-where",
+  "stage": 3,
+  "title": "One ran, two are down",
+  "tags": [
+   "spawn:sp-industrial-1",
+   "area:a-test-range",
+   "p:p-reset",
+   "topic:reset"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-1",
+   "at": "a-test-range",
+   "clock": "minute 3 of the raid (clock 27:00)",
+   "squad": "Trio, you lead",
+   "state": "Full kit. Partner at 40 health, vest broken"
+  },
+  "cue": "You knocked two players of a squad in the Test Range. The third ran out toward the Black Chamber. Your partner is hurt and his vest is broken. A 2026 sound test puts healing noise at about 29 metres.",
+  "ask": "What now?",
+  "options": [
+   {
+    "t": "Finish them, go up a floor, heal while one holds the stairs",
+    "score": 2,
+    "why": "Off the fight spot, the healing noise points nowhere useful. One teammate on the stairs turns the next arrival into your prepared fight."
+   },
+   {
+    "t": "Chase the runner before he can heal",
+    "score": 0,
+    "why": "Your partner fights with no vest, and the runner leads you into his own reset or into the next squad."
+   },
+   {
+    "t": "Heal and repair right here by the bodies, it is faster",
+    "score": 1,
+    "why": "You do heal, but the noise carries about 29 metres from the exact spot the whole fight pointed at."
+   }
+  ],
+  "principle": "p-reset",
+  "takeaway": "Do not chase with a broken vest. Move off the spot, heal and repair, and let them come to your angle.",
+  "focus": {
+   "x": 0.557,
+   "y": 0.418,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-caught-between",
+  "stage": 3,
+  "title": "Shot from behind at the Black Chamber",
+  "tags": [
+   "spawn:sp-industrial-3",
+   "area:a-black-chamber",
+   "area:a-central-garden",
+   "p:p-choose-fights",
+   "topic:third-party"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-3",
+   "at": "a-black-chamber",
+   "clock": "minute 2 of the raid (clock 28:00)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, one smoke, one teammate at 50 health"
+  },
+  "cue": "You are trading shots with the Employee Passage 2 squad on the Black Chamber stairs. Rounds start hitting you from the Central Garden behind: a third squad. One enemy on the stairs is knocked.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Smoke the garden and pull deeper into the building",
+    "score": 2,
+    "why": "Two squads on two sides is a fight you cannot win. Break the new line of sight, get walls around you, reset, and let them fight each other."
+   },
+   {
+    "t": "Push up the stairs now and finish the knocked enemy first",
+    "score": 0,
+    "why": "You turn your back to the garden squad to chase one kill. That is exactly what they came for."
+   },
+   {
+    "t": "Turn all three of you around and fight the garden squad",
+    "score": 1,
+    "why": "They have the angle and fresh health, and the stairs squad then shoots you in the back."
+   }
+  ],
+  "principle": "p-choose-fights",
+  "takeaway": "Third-partied mid-fight: smoke the new line and break contact first. Two fronts is a fight you did not choose.",
+  "focus": {
+   "x": 0.53,
+   "y": 0.5,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-loot-burst",
+  "stage": 3,
+  "title": "Two bodies, three players",
+  "tags": [
+   "spawn:sp-employee-passage-2",
+   "area:a-black-chamber",
+   "p:p-loot-security"
+  ],
+  "setup": {
+   "spawn": "sp-employee-passage-2",
+   "at": "a-black-chamber",
+   "clock": "minute 4 of the raid (clock 26:00)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, reset done: healed, reloaded, repaired"
+  },
+  "cue": "You won at the Black Chamber and reset on the floor above. Two bodies lie on 1F, one by the door to the garden and one by the stairs. Everyone wants to loot.",
+  "ask": "How do you loot?",
+  "options": [
+   {
+    "t": "One loots in bursts; two hold the door and the stairs",
+    "score": 2,
+    "why": "In the bag you are blind and half deaf. Named angles mean nobody walks in on the looter."
+   },
+   {
+    "t": "All three loot together to get out faster",
+    "score": 0,
+    "why": "Three players in bags at once is the most common way a won raid is lost."
+   },
+   {
+    "t": "One loots while the other two go clear the next room",
+    "score": 1,
+    "why": "The looter is alone. If the next room has company, two fights start at once."
+   }
+  ],
+  "principle": "p-loot-security",
+  "takeaway": "One loots, the others hold named angles. Loot in bursts and close the bag at any sound.",
+  "focus": {
+   "x": 0.546,
+   "y": 0.468,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-ceo-safe",
+  "stage": 3,
+  "title": "Opening the CEO safe",
+  "tags": [
+   "spawn:sp-industrial-3",
+   "area:a-ceo-office",
+   "p:p-loot-security"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-3",
+   "at": "a-ceo-office",
+   "clock": "minute 3 of the raid (clock 27:00)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, two flashes, one smoke"
+  },
+  "cue": "You cleared the CEO Office and the big safe is in front of you. Since the rework a glass screen faces the main door, and vents run from the side rooms to the outer hall. A guide says four spawns can reach the CEO corridor about 70 seconds into a raid.",
+  "ask": "How do you take the safe?",
+  "options": [
+   {
+    "t": "One searches; one holds the main door, one the vent side",
+    "score": 2,
+    "why": "Searching the big safe takes time. The rebuilt office has vents from the side rooms to the outer hall, a second way in and out, so both need an eye. Squads that go up early often get trapped: loot but no way out."
+   },
+   {
+    "t": "All three of us search the room together, starting with the safe",
+    "score": 0,
+    "why": "Everyone heads down in the most contested room on the map. Old guides call it loot you get without the exit."
+   },
+   {
+    "t": "One searches the safe while the other two watch the main door",
+    "score": 1,
+    "why": "That covers the obvious way in, but nobody watches the vents, and a squad from the outer hall walks in behind you."
+   }
+  ],
+  "principle": "p-loot-security",
+  "takeaway": "In the CEO Office one searches the safe and two watch both ways in: the door and the vents.",
+  "focus": {
+   "x": 0.508,
+   "y": 0.474,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-hudson-breach",
+  "stage": 3,
+  "title": "Swiping Hudson's door",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-dock",
+   "p:p-entry",
+   "topic:boss"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-dock",
+   "clock": "a few minutes after the escort fight",
+   "squad": "Trio, you lead",
+   "state": "Full kit, the gold complete A-level card, two grenades, a deployable trap"
+  },
+  "cue": "You killed the escort guards and took the gold A-level card. You stand at the sealed boss room on Dock 3F. Swiping starts a 30-second wait. Behind you, the bridge you came over is empty for now.",
+  "ask": "How do you set up the breach?",
+  "options": [
+   {
+    "t": "Stand clear at the sides of the frame; push when he starts coughing",
+    "score": 2,
+    "why": "During the wait he blows the door and knocks anyone behind it, then fires at the doorway. One guide says he coughs after repeated hits: push then. Another gives about 1 min 50 s before he escapes by lift."
+   },
+   {
+    "t": "Put your trap at the door and stack up behind it to rush",
+    "score": 0,
+    "why": "Guides say gadgets at the door are destroyed and operators behind it are knocked when he breaches."
+   },
+   {
+    "t": "Wait far back and lob grenades through the doorway for a while",
+    "score": 1,
+    "why": "Safe from the breach, but the clock runs. If he reaches the internal lift, his box is gone."
+   }
+  ],
+  "principle": "p-entry",
+  "takeaway": "Hudson blows his own door: stand beside the frame, not behind it, and push before he reaches the lift.",
+  "focus": {
+   "x": 0.469,
+   "y": 0.561,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-hudson-escort",
+  "stage": 3,
+  "title": "Hudson's escort at the shutter",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-dock",
+   "p:p-pve",
+   "topic:boss"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-dock",
+   "clock": "after the escort broadcast",
+   "squad": "Trio, you lead",
+   "state": "Full kit, grenades, one Sentinel Hive"
+  },
+  "cue": "The Dock 3F boss room was sealed at spawn: a Hudson raid. You want the A-level card. The escort, guards and a support vehicle, is about to come out of the roller shutter. The vehicle's active defence destroys thrown explosives near it.",
+  "ask": "How do you take the card?",
+  "options": [
+   {
+    "t": "Let them come out, then kill the guards from cover",
+    "score": 2,
+    "why": "Ignore the vehicle: it blows itself up once all elite guards are dead. Search their loot for the gold complete card; the blue damaged card is not the key."
+   },
+   {
+    "t": "Throw grenades at the vehicle as it rolls out",
+    "score": 0,
+    "why": "Its active defence destroys thrown explosives in its zone. You give away your position and lose the grenades."
+   },
+   {
+    "t": "Shoot the guards while they are still inside the shutter door",
+    "score": 0,
+    "why": "Guides say guards killed inside the shutter leave a box you cannot reach, and the card goes with it."
+   },
+   {
+    "t": "Place the Sentinel Hive at their exit before they come out",
+    "score": 1,
+    "why": "One templated guide says its blast can take out the vehicle. It may work, but the guards are the target, not the vehicle."
+   }
+  ],
+  "principle": "p-pve",
+  "takeaway": "For Hudson's card, kill the escort guards outside the shutter. The vehicle dies with them.",
+  "focus": {
+   "x": 0.469,
+   "y": 0.561,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-rocket-wave",
+  "stage": 3,
+  "title": "The second helicopter wave",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-launch-area",
+   "exit:ex-rocket",
+   "p:p-pve"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-launch-area",
+   "clock": "minute 18 of the raid (clock 12:00)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, halfway through the 270-second hold"
+  },
+  "cue": "You hacked the Operation Ascended computer and hold the launch platform. AI pile up under the platform. A helicopter is landing at the far left end of the bridge. Flamethrowers and machine gunners walk up toward the platform.",
+  "ask": "What is your first target?",
+  "options": [
+   {
+    "t": "The two snipers from the helicopter, before they get out",
+    "score": 2,
+    "why": "Guides name them as the threat of the hold: kill them as they land. The platform AI come to you; the snipers do not need to."
+   },
+   {
+    "t": "The AI under the platform, while they are bunched up",
+    "score": 0,
+    "why": "Guides say leave them alone unless they climb. You spend ammo and attention on targets that cannot hurt you."
+   },
+   {
+    "t": "The flamethrowers and machine gunners on the ramps",
+    "score": 1,
+    "why": "They are a real danger, but if the snipers get set first, you fight the ramps under long-range fire."
+   }
+  ],
+  "principle": "p-pve",
+  "takeaway": "In the Operation Ascended hold, kill the two helicopter snipers first and leave the AI under the platform alone.",
+  "focus": {
+   "x": 0.439,
+   "y": 0.73,
+   "k": 2.6
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-3-rocket-steal",
+  "stage": 3,
+  "title": "Company after the hold",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-launch-area",
+   "area:a-launch-bridge",
+   "exit:ex-rocket",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-launch-area",
+   "clock": "minute 20 of the raid (clock 10:00)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, two smokes, hold finished"
+  },
+  "cue": "The 270-second hold is over. Checking the rocket's storage container now cuts the countdown to 1 minute. Steps come up the Launch Bridge, more than one player. Anyone on the platform at launch extracts, friend or foe.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Smoke the bridge end, check the container, start the countdown",
+    "score": 2,
+    "why": "Guides say start early after the hold so nobody steals it. One minute with the bridge smoked is far shorter than any fight."
+   },
+   {
+    "t": "Go down the bridge as a squad and fight them before you start it",
+    "score": 0,
+    "why": "You leave the position you held for 270 seconds and fight on open ground for an exit that was already yours."
+   },
+   {
+    "t": "Hold the platform edges first and wait to see who comes up",
+    "score": 1,
+    "why": "You keep the height, but every second lets them get closer and set up, and they may board and leave with you."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "After the Operation Ascended hold, start the launch at once. The one-minute countdown is your defence.",
+  "focus": {
+   "x": 0.44,
+   "y": 0.73,
+   "k": 2.6
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-3-switch-clear",
+  "stage": 3,
+  "title": "The Centrifuge switch stairwell",
+  "tags": [
+   "spawn:sp-industrial-2",
+   "area:a-centrifuge",
+   "exit:ex-helicopter",
+   "p:p-entry"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-2",
+   "at": "a-centrifuge",
+   "clock": "minute 16 of the raid (clock 14:00)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, one flash, one grenade. Test Range switch already pulled"
+  },
+  "cue": "You pulled the Test Range switch. The Centrifuge switch is up a narrow stairwell; one guide puts it on the upper landing of a red-lit staircase. Five minutes ago you heard steps on Centrifuge 2F. Silence now.",
+  "ask": "How do you take the switch?",
+  "options": [
+   {
+    "t": "Flash the landing, clear 2F, then one pulls while two hold",
+    "score": 2,
+    "why": "The upper landing dominates the stairs. Clear above first, then one pulls and the others watch the ways in."
+   },
+   {
+    "t": "Pull the switch at once while the other two watch the front door",
+    "score": 1,
+    "why": "Fast, but the steps you heard may be waiting above the switch, behind your watchers."
+   },
+   {
+    "t": "All three run up the stairs together without utility",
+    "score": 0,
+    "why": "Three players in a narrow stairwell, in one grenade radius, against whoever holds the landing."
+   }
+  ],
+  "principle": "p-entry",
+  "takeaway": "Before you pull a switch, clear the floor above it. One pulls, the others hold the ways in.",
+  "focus": {
+   "x": 0.463,
+   "y": 0.482,
+   "k": 2.8
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-3-heli-sweep",
+  "stage": 3,
+  "title": "Checking the helicopter holds",
+  "tags": [
+   "spawn:sp-central-command",
+   "area:a-central-garden",
+   "exit:ex-helicopter",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-central-command",
+   "at": "a-central-garden",
+   "clock": "minute 23 of the raid (clock 7:00)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, two smokes, one grenade. Another squad pulled the switches"
+  },
+  "cue": "Another squad pulled the switches and the helicopter exit south of the core is counting down. You approach from the Centrifuge side and the pad looks empty. Old guides list three hiding spots: the grass on the bridge by the zipline, the pipe under the bridge and behind the truck under the bridge.",
+  "ask": "How do you approach?",
+  "options": [
+   {
+    "t": "Check the grass, the pipe and the truck from cover first",
+    "score": 2,
+    "why": "The squad that pulled is somewhere close. Clear their likely spots from an angle that sees them, then take the exit."
+   },
+   {
+    "t": "Wait in the Centrifuge stairwell, then sprint in at the end",
+    "score": 1,
+    "why": "Players do it, but you run past every hiding spot blind, at the moment they expect someone."
+   },
+   {
+    "t": "Walk straight to the pad now and wait there for the helicopter",
+    "score": 0,
+    "why": "The squad that pulled is watching it. You are the target they waited for."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "At the helicopter, the squad that pulled is nearby: clear the grass, the pipe and the truck before you show yourself.",
+  "focus": {
+   "x": 0.533,
+   "y": 0.556,
+   "k": 2.6
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-3-ammo-tier",
+  "stage": 3,
+  "title": "Gold armour on the stairs",
+  "tags": [
+   "area:a-buoyancy",
+   "p:p-gear-match"
+  ],
+  "setup": {
+   "spawn": null,
+   "at": "a-buoyancy",
+   "clock": "minute 5 of the raid (clock 25:00)",
+   "squad": "Duo",
+   "state": "Level-4 rounds loaded, one magazine of level-5 rounds"
+  },
+  "cue": "Your partner spotted one enemy on the Buoyancy Lab stairs wearing a gold, level-5 vest. You plan to push him in ten seconds.",
+  "ask": "What do you do with your ammo?",
+  "options": [
+   {
+    "t": "Load the level-5 magazine first",
+    "score": 2,
+    "why": "A range test: rounds below the vest's tier do armour damage only, no flesh damage, until it breaks. At equal tier, flesh damage is half the armour damage."
+   },
+   {
+    "t": "Keep the level-4 rounds and aim at his legs",
+    "score": 1,
+    "why": "Vests cover the torso only, so legs take damage, but leg hits on a player on stairs are hard and slow to land."
+   },
+   {
+    "t": "Keep the level-4 rounds and aim at his chest",
+    "score": 0,
+    "why": "Every chest hit chips his vest and nothing else until it breaks. He wins the trade."
+   }
+  ],
+  "principle": "p-gear-match",
+  "takeaway": "Match the round to the vest: below its tier you only scratch the armour. Save your best magazine for the fight that matters.",
+  "focus": {
+   "x": 0.473,
+   "y": 0.436,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-jammed-calls",
+  "stage": 3,
+  "title": "No markers in the core",
+  "tags": [
+   "spawn:sp-dormitory",
+   "area:a-buoyancy",
+   "p:p-stay-together"
+  ],
+  "setup": {
+   "spawn": "sp-dormitory",
+   "at": "a-buoyancy",
+   "clock": "minute 4 of the raid (clock 26:00)",
+   "squad": "Trio, you lead",
+   "state": "Full kit"
+  },
+  "cue": "You are inside the signal-jammed core: no minimap and no teammate markers. You are at the Buoyancy pool. One teammate went up to the 4F meeting room alone to loot. You hear steps on the stairs between you and him.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Call it by floor and stairs, then close the gap",
+    "score": 2,
+    "why": "In the jammed core words are the only marker. A complete call lets him hold the stairs from above while you come from below: a crossfire, not two 1v1s."
+   },
+   {
+    "t": "Run up the stairs to him at once, no call",
+    "score": 1,
+    "why": "Closing the gap is right, but he does not know you are coming, and the enemy meets you one at a time."
+   },
+   {
+    "t": "Tell him to come to your marker on the map",
+    "score": 0,
+    "why": "In the jammed core there is no minimap and no teammate marker. He looks for an icon that is not there."
+   }
+  ],
+  "principle": "p-stay-together",
+  "takeaway": "In the jammed core your voice is the minimap: building, floor, stairs or door, every time.",
+  "focus": {
+   "x": 0.473,
+   "y": 0.436,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-partner-behind",
+  "stage": 3,
+  "title": "Your partner is 40 metres back",
+  "tags": [
+   "spawn:sp-industrial-1",
+   "area:a-central-garden",
+   "area:a-black-chamber",
+   "p:p-stay-together"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-1",
+   "at": "a-central-garden",
+   "clock": "minute 6 of the raid (clock 24:00)",
+   "squad": "Duo",
+   "state": "Full kit"
+  },
+  "cue": "You lead across the Central Garden. Two enemies stand at the Black Chamber door, facing away. Your partner stopped 40 metres back at a container. They have not seen you.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Hold cover and call; fire together once he has an angle",
+    "score": 2,
+    "why": "Two guns on the same targets win. Alone you may drop one, and the second turns it into a 1v1 your partner cannot trade."
+   },
+   {
+    "t": "Open fire right now while both of them face away",
+    "score": 0,
+    "why": "You fight 1v2. If you go down, your partner is 40 metres away and cannot trade within three seconds."
+   },
+   {
+    "t": "Pull back quietly to your partner and let the two of them go",
+    "score": 1,
+    "why": "No risk, but you give up a free first shot that the two of you could have taken."
+   }
+  ],
+  "principle": "p-stay-together",
+  "takeaway": "Do not open a fight your partner cannot trade within three seconds. Call, wait for his angle, then shoot together.",
+  "focus": {
+   "x": 0.53,
+   "y": 0.51,
+   "k": 2.4
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-2-dorm-bin-climb",
+  "stage": 2,
+  "title": "The bin shortcut at 15 seconds",
+  "tags": [
+   "spawn:sp-dormitory",
+   "area:a-dormitory",
+   "area:a-western-gate",
+   "p:p-timing"
+  ],
+  "setup": {
+   "spawn": "sp-dormitory",
+   "at": "a-dormitory",
+   "clock": "about 10 seconds after spawn (clock 29:50)",
+   "squad": "Trio, you lead",
+   "state": "Budget kit, Employee Passage card"
+  },
+  "cue": "Your teammate runs for the bin under the terrace to take the umbrella shortcut up to 2F. You hear running steps on the car park side to the south. No shots yet.",
+  "ask": "What do you call?",
+  "options": [
+   {
+    "t": "Call him back and go up the inside stairs of Building 2",
+    "score": 2,
+    "why": "West Gate rushers look through the gap by the bin at about 29:45 and catch players climbing it. Inside stairs keep him out of that line, and Building 2 still sees the gate."
+   },
+   {
+    "t": "Let him climb the bin, it is the fastest way up",
+    "score": 0,
+    "why": "That is the exact spot and second the West Gate rush aims at. He is shot while climbing, with no cover and no trade."
+   },
+   {
+    "t": "Leave by Employee Passage 1 into the core now",
+    "score": 1,
+    "why": "It skips the opening fight, but you give up the dorm loot, which is the reason to play this spawn."
+   }
+  ],
+  "principle": "p-timing",
+  "takeaway": "When you know where and when a neighbour squad arrives, be off that spot at that second: from the Dorm, stay off the bin at about 29:45.",
+  "focus": {
+   "x": 0.34,
+   "y": 0.37,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-legs-under-tier",
+  "stage": 3,
+  "title": "Only level-3 rounds left",
+  "tags": [
+   "area:a-test-range",
+   "p:p-gear-match"
+  ],
+  "setup": {
+   "spawn": null,
+   "at": "a-test-range",
+   "clock": "minute 9 of the raid (clock 21:00)",
+   "squad": "Duo",
+   "state": "Budget kit, only level-3 rounds left for your rifle"
+  },
+  "cue": "An enemy in a level-4 vest and a level-4 helmet comes through the Test Range 1F door, ten metres from you. He is walking toward your corner and will see you in a second. Your partner is on 2F.",
+  "ask": "Where do you shoot?",
+  "options": [
+   {
+    "t": "Fire first and aim at his legs the whole time",
+    "score": 2,
+    "why": "Arms and legs never have armour, so every leg hit is health damage. You keep the first-shot advantage instead of wasting it on the vest."
+   },
+   {
+    "t": "Fire first and aim at his chest, the biggest target",
+    "score": 0,
+    "why": "Below the vest's tier your rounds damage only the vest until it breaks. He turns and wins with health to spare."
+   },
+   {
+    "t": "Back off to the stairs and call your partner down",
+    "score": 1,
+    "why": "Two guns would fix the ammo problem, but he sees you as you move and shoots your back first."
+   }
+  ],
+  "principle": "p-gear-match",
+  "takeaway": "When your rounds are below the enemy's armour tier, shoot the limbs: they are never armoured. Then fix your ammo before the next fight.",
+  "focus": {
+   "x": 0.557,
+   "y": 0.418,
+   "k": 2.8
+  },
+  "conf": "medium"
+ }
+]

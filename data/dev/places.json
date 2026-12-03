@@ -1,0 +1,943 @@
+{
+ "areas": [
+  {
+   "id": "a-dormitory-zone",
+   "en": "Dormitory Zone",
+   "zh": "宿舍区",
+   "slang": [],
+   "x": 0.3284,
+   "y": 0.3516,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Dormitory Zone.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-central-control-zone",
+   "en": "Central Control Zone",
+   "zh": "中控区",
+   "slang": [],
+   "x": 0.5028,
+   "y": 0.2752,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Central Control Zone.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-central-control-bridge",
+   "en": "Central Control Bridge",
+   "zh": "中控桥",
+   "slang": [],
+   "x": 0.5116,
+   "y": 0.3442,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Central Control Bridge.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-industrial-zone",
+   "en": "Industrial Zone",
+   "zh": "工业区",
+   "slang": [],
+   "x": 0.6981,
+   "y": 0.361,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Industrial Zone.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-tank-farm",
+   "en": "Tank Farm / Canning Zone",
+   "zh": "罐装区",
+   "slang": [],
+   "x": 0.7198,
+   "y": 0.485,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Tank Farm / Canning Zone.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-centrifuge-room",
+   "en": "Centrifuge Room (H1)",
+   "zh": "离心机室",
+   "slang": [],
+   "x": 0.4627,
+   "y": 0.4816,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "core",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Centrifuge Room (H1).",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-buoyancy-room",
+   "en": "Buoyancy Room (H2)",
+   "zh": "浮力室",
+   "slang": [],
+   "x": 0.4725,
+   "y": 0.4355,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "core",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Buoyancy Room (H2).",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-blue-room",
+   "en": "Blue Room (H3)",
+   "zh": "蓝室",
+   "slang": [],
+   "x": 0.5567,
+   "y": 0.4181,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "core",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Blue Room (H3).",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-black-room",
+   "en": "Black Room (H4)",
+   "zh": "黑室",
+   "slang": [],
+   "x": 0.5381,
+   "y": 0.4697,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "core",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Black Room (H4).",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-ceo-office",
+   "en": "CEO Office",
+   "zh": "总裁室",
+   "slang": [],
+   "x": 0.5078,
+   "y": 0.4743,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "core",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for CEO Office.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-central-garden",
+   "en": "Central Garden",
+   "zh": "中心花园",
+   "slang": [],
+   "x": 0.5082,
+   "y": 0.5379,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "core",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Central Garden.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-horizontal-test-site",
+   "en": "Horizontal Test Site",
+   "zh": "水平试车场",
+   "slang": [],
+   "x": 0.6315,
+   "y": 0.6353,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Horizontal Test Site.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-launch-zone",
+   "en": "Launch Zone",
+   "zh": "发射区",
+   "slang": [],
+   "x": 0.4282,
+   "y": 0.7279,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Launch Zone.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-employee-passage-1",
+   "en": "Employee Passage 1",
+   "zh": "员工通道1",
+   "slang": [],
+   "x": 0.4163,
+   "y": 0.3421,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Employee Passage 1.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-western-gate",
+   "en": "Western Gate",
+   "zh": "西门",
+   "slang": [],
+   "x": 0.363,
+   "y": 0.4251,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Western Gate.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-employee-passage-2",
+   "en": "Employee Passage 2",
+   "zh": "员工通道2",
+   "slang": [],
+   "x": 0.5839,
+   "y": 0.3412,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Employee Passage 2.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-eastern-suspension-bridge",
+   "en": "Eastern Suspension Bridge",
+   "zh": "东悬索桥",
+   "slang": [],
+   "x": 0.625,
+   "y": 0.5015,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Eastern Suspension Bridge.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-hoisting-room",
+   "en": "Hoisting Room",
+   "zh": "吊装室",
+   "slang": [],
+   "x": 0.6703,
+   "y": 0.369,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Hoisting Room.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-assembly-room",
+   "en": "Assembly Room",
+   "zh": "组装室",
+   "slang": [],
+   "x": 0.7132,
+   "y": 0.3745,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Assembly Room.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-printing-room",
+   "en": "Printing Room",
+   "zh": "打印室",
+   "slang": [],
+   "x": 0.7136,
+   "y": 0.3191,
+   "r": 0.035,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Printing Room.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "a-dock",
+   "en": "Dock",
+   "zh": "码头",
+   "slang": [],
+   "x": 0.4692,
+   "y": 0.561,
+   "r": 0.035,
+   "bbox": [
+    0.4232,
+    0.5538,
+    0.4897,
+    0.5928
+   ],
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "DEV placeholder text for Dock.",
+   "inside": "",
+   "loot": "",
+   "fight": "",
+   "carry": "",
+   "links": [],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  }
+ ],
+ "spawns": [
+  {
+   "id": "sp-1",
+   "en": "Spawn 1",
+   "zh": "出生点1",
+   "slang": [],
+   "x": 0.2984,
+   "y": 0.4507,
+   "r": 0.03,
+   "near": [
+    "a-dormitory-zone"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-2",
+     "where": "a-central-control-zone",
+     "when": "~0:40",
+     "note": "DEV"
+    }
+   ],
+   "coreTime": "DEV",
+   "openings": {
+    "aggressive": "DEV aggressive",
+    "loot": "DEV loot",
+    "carry": "DEV carry"
+   },
+   "mistakes": [
+    "DEV mistake"
+   ],
+   "exits": [
+    "ex-heli"
+   ],
+   "conf": "low",
+   "src": [],
+   "verify": true
+  },
+  {
+   "id": "sp-2",
+   "en": "Spawn 2",
+   "zh": "出生点2",
+   "slang": [],
+   "x": 0.2971,
+   "y": 0.3085,
+   "r": 0.03,
+   "near": [
+    "a-dormitory-zone"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-3",
+     "where": "a-central-control-zone",
+     "when": "~0:40",
+     "note": "DEV"
+    }
+   ],
+   "coreTime": "DEV",
+   "openings": {
+    "aggressive": "DEV aggressive",
+    "loot": "DEV loot",
+    "carry": "DEV carry"
+   },
+   "mistakes": [
+    "DEV mistake"
+   ],
+   "exits": [
+    "ex-heli"
+   ],
+   "conf": "low",
+   "src": [],
+   "verify": true
+  },
+  {
+   "id": "sp-3",
+   "en": "Spawn 3",
+   "zh": "出生点3",
+   "slang": [],
+   "x": 0.4811,
+   "y": 0.2531,
+   "r": 0.03,
+   "near": [
+    "a-dormitory-zone"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-4",
+     "where": "a-central-control-zone",
+     "when": "~0:40",
+     "note": "DEV"
+    }
+   ],
+   "coreTime": "DEV",
+   "openings": {
+    "aggressive": "DEV aggressive",
+    "loot": "DEV loot",
+    "carry": "DEV carry"
+   },
+   "mistakes": [
+    "DEV mistake"
+   ],
+   "exits": [
+    "ex-heli"
+   ],
+   "conf": "low",
+   "src": [],
+   "verify": true
+  },
+  {
+   "id": "sp-4",
+   "en": "Spawn 4",
+   "zh": "出生点4",
+   "slang": [],
+   "x": 0.7304,
+   "y": 0.3679,
+   "r": 0.03,
+   "near": [
+    "a-dormitory-zone"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-5",
+     "where": "a-central-control-zone",
+     "when": "~0:40",
+     "note": "DEV"
+    }
+   ],
+   "coreTime": "DEV",
+   "openings": {
+    "aggressive": "DEV aggressive",
+    "loot": "DEV loot",
+    "carry": "DEV carry"
+   },
+   "mistakes": [
+    "DEV mistake"
+   ],
+   "exits": [
+    "ex-heli"
+   ],
+   "conf": "low",
+   "src": [],
+   "verify": true
+  },
+  {
+   "id": "sp-5",
+   "en": "Spawn 5",
+   "zh": "出生点5",
+   "slang": [],
+   "x": 0.593,
+   "y": 0.3481,
+   "r": 0.03,
+   "near": [
+    "a-dormitory-zone"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-6",
+     "where": "a-central-control-zone",
+     "when": "~0:40",
+     "note": "DEV"
+    }
+   ],
+   "coreTime": "DEV",
+   "openings": {
+    "aggressive": "DEV aggressive",
+    "loot": "DEV loot",
+    "carry": "DEV carry"
+   },
+   "mistakes": [
+    "DEV mistake"
+   ],
+   "exits": [
+    "ex-heli"
+   ],
+   "conf": "low",
+   "src": [],
+   "verify": true
+  },
+  {
+   "id": "sp-6",
+   "en": "Spawn 6",
+   "zh": "出生点6",
+   "slang": [],
+   "x": 0.6672,
+   "y": 0.2458,
+   "r": 0.03,
+   "near": [
+    "a-dormitory-zone"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-7",
+     "where": "a-central-control-zone",
+     "when": "~0:40",
+     "note": "DEV"
+    }
+   ],
+   "coreTime": "DEV",
+   "openings": {
+    "aggressive": "DEV aggressive",
+    "loot": "DEV loot",
+    "carry": "DEV carry"
+   },
+   "mistakes": [
+    "DEV mistake"
+   ],
+   "exits": [
+    "ex-heli"
+   ],
+   "conf": "low",
+   "src": [],
+   "verify": true
+  },
+  {
+   "id": "sp-7",
+   "en": "Spawn 7",
+   "zh": "出生点7",
+   "slang": [],
+   "x": 0.6872,
+   "y": 0.5231,
+   "r": 0.03,
+   "near": [
+    "a-dormitory-zone"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-8",
+     "where": "a-central-control-zone",
+     "when": "~0:40",
+     "note": "DEV"
+    }
+   ],
+   "coreTime": "DEV",
+   "openings": {
+    "aggressive": "DEV aggressive",
+    "loot": "DEV loot",
+    "carry": "DEV carry"
+   },
+   "mistakes": [
+    "DEV mistake"
+   ],
+   "exits": [
+    "ex-heli"
+   ],
+   "conf": "low",
+   "src": [],
+   "verify": true
+  },
+  {
+   "id": "sp-8",
+   "en": "Spawn 8",
+   "zh": "出生点8",
+   "slang": [],
+   "x": 0.4197,
+   "y": 0.7267,
+   "r": 0.03,
+   "near": [
+    "a-dormitory-zone"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-1",
+     "where": "a-central-control-zone",
+     "when": "~0:40",
+     "note": "DEV"
+    }
+   ],
+   "coreTime": "DEV",
+   "openings": {
+    "aggressive": "DEV aggressive",
+    "loot": "DEV loot",
+    "carry": "DEV carry"
+   },
+   "mistakes": [
+    "DEV mistake"
+   ],
+   "exits": [
+    "ex-heli"
+   ],
+   "conf": "low",
+   "src": [],
+   "verify": true
+  }
+ ],
+ "extracts": [
+  {
+   "id": "ex-heli",
+   "en": "Helicopter Exfil",
+   "zh": "直升机撤离点",
+   "slang": [],
+   "x": 0.5334,
+   "y": 0.5558,
+   "r": 0.03,
+   "type": "conditional",
+   "cond": "Pull two switch points to call the helicopter.",
+   "limits": "DEV",
+   "classified": "DEV",
+   "topsecret": "",
+   "when": "DEV",
+   "camp": "DEV",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "ex-bagdrop",
+   "en": "Bag-Drop Exfil",
+   "zh": "丢包撤离点",
+   "slang": [],
+   "x": 0.6541,
+   "y": 0.6609,
+   "r": 0.03,
+   "type": "conditional",
+   "cond": "Drop your backpack to leave.",
+   "limits": "DEV",
+   "classified": "DEV",
+   "topsecret": "",
+   "when": "DEV",
+   "camp": "DEV",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  },
+  {
+   "id": "ex-rocket",
+   "en": "Rocket Exfil",
+   "zh": "行动撤离点",
+   "slang": [],
+   "x": 0.4393,
+   "y": 0.7478,
+   "r": 0.03,
+   "type": "event",
+   "cond": "Finish the Ascension operation and be on the platform.",
+   "limits": "DEV",
+   "classified": "DEV",
+   "topsecret": "",
+   "when": "DEV",
+   "camp": "DEV",
+   "conf": "medium",
+   "src": [],
+   "verify": false
+  }
+ ],
+ "keys": [
+  {
+   "id": "key-dev",
+   "en": "DEV Key",
+   "zh": "钥匙",
+   "area": "a-central-control-bridge",
+   "x": 0.5116,
+   "y": 0.3442,
+   "door": "DEV door",
+   "price": "?",
+   "uses": "?",
+   "loot": "",
+   "verdict": "situational",
+   "why": "DEV",
+   "conf": "low",
+   "src": [],
+   "verify": true
+  }
+ ],
+ "threats": [
+  {
+   "id": "th-dev",
+   "en": "DEV Boss",
+   "zh": "头目",
+   "kind": "boss",
+   "area": "a-industrial-zone",
+   "x": 0.6981,
+   "y": 0.361,
+   "what": "DEV",
+   "how": "DEV",
+   "drops": "",
+   "tells": "",
+   "conf": "low",
+   "src": [],
+   "verify": true
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-dev",
+   "en": "DEV Event",
+   "zh": "事件",
+   "what": "DEV",
+   "steps": [
+    "one",
+    "two"
+   ],
+   "risk": "DEV",
+   "worth": "DEV",
+   "conf": "low",
+   "src": [],
+   "verify": true
+  }
+ ],
+ "routes": [
+  {
+   "id": "rt-dev",
+   "name": "DEV route",
+   "kind": "carry",
+   "from": "sp-1",
+   "to": "ex-heli",
+   "path": [
+    [
+     0.2984,
+     0.4507
+    ],
+    [
+     0.4,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5334,
+     0.5558
+    ]
+   ],
+   "steps": [
+    "go",
+    "arrive"
+   ],
+   "time": "~2:00",
+   "notes": "",
+   "conf": "low",
+   "src": []
+  }
+ ]
+}

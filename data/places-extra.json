@@ -1,0 +1,1645 @@
+{
+ "keys": [
+  {
+   "id": "key-western-gate",
+   "en": "West Gate (Western Gate pass card)",
+   "zh": "西区大门",
+   "area": "a-western-gate",
+   "x": 0.393,
+   "y": 0.4184,
+   "door": "The keycard gate on the west side of the moat. It opens straight into the core next to the Centrifuge Facility. Use the card from the left side, with your back to the shutter. When it opens, step two paces right to leave the Dormitory sightline.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 960,000 Tekniq Alloys. Prices move daily.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card.",
+   "loot": "None. It is a pass card: it buys you the fastest way from the west into the core.",
+   "verdict": "always",
+   "why": "A must-carry card for squads that spawn in the west and go to the core. An open Western Gate tells every other squad that someone is inside. Use it only when you mean to go in.",
+   "conf": "high",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://news.17173.com/content/01042026/132118531.shtml",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "key-employee-passage",
+   "en": "Employee Passage (pass card)",
+   "zh": "员工通道",
+   "area": "a-employee-passage-2",
+   "x": 0.5969,
+   "y": 0.3364,
+   "door": "The Employee Passage 2 door at the north-east corner of the moat. Behind it an exposed pipe crossing leads straight to the Test Range. The price tracker calls the card Employee Passage 2. Dormitory squads also use an Employee Passage card at Employee Passage 1. Not confirmed: whether one card opens both doors.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 925,000 Tekniq Alloys. Prices move daily.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card.",
+   "loot": "None. It is a pass card for the pipe route into the Test Range.",
+   "verdict": "always",
+   "why": "A must-carry card. It gives the Employee Passage 2 squad the fastest way into the core and avoids the Central Bridge. Smoke the pipe when you cross: Central Command and the Printing Room 2F can shoot it.",
+   "conf": "high",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://news.17173.com/content/01042026/132118531.shtml",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://news.17173.com/content/03312026/175336038.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "key-east-bridge",
+   "en": "Eastern Suspension Bridge (Eastern Bridge Key)",
+   "zh": "东区吊桥",
+   "area": "a-east-bridge",
+   "x": 0.6385,
+   "y": 0.4823,
+   "door": "The bridge control at the tank-yard end of the Eastern Suspension Bridge. The card lowers the bridge into the south-east corner of the core, by the Black Chamber. A lowered bridge tells everyone that an industrial squad went in.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 2,650,000 Tekniq Alloys. Prices move daily. It rose about 212,000 over 30 days.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card.",
+   "loot": "None. It is a pass card.",
+   "verdict": "situational",
+   "why": "Useful for the Industrial South and Industrial East spawns, above all in broken-bridge raids. In a normal raid, do not open it. In a broken-bridge raid, open it if needed. Since 2.0 you can swim out of the industrial zone for free, but swimmers cannot climb straight into the core. The price went up, although guides in January 2026 expected it to fall.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://news.17173.com/content/01042026/132118531.shtml",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://news.17173.com/content/01022026/202023179.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "key-dorm-back-room",
+   "en": "No.3 Dormitory Back Room",
+   "zh": "3号宿舍里屋",
+   "area": "a-dormitory",
+   "x": 0.3162,
+   "y": 0.3534,
+   "door": "The inner room of Dormitory building 3. You can climb onto its balcony from the next room and look in through the glass before you spend the card.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 688,823 Tekniq Alloys. Prices move daily.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card.",
+   "loot": "A Heart of Africa spawn spot and furniture reds (2025 sources, old map).",
+   "verdict": "situational",
+   "why": "Look before you pay: check through the balcony glass. Use the card only if a red item is visible. Rated 5 of 5 for value (2025). The Dorm squad always spawns, so do it early or not at all.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://gl.ali213.net/html/2025-11/1717943.html",
+    "https://www.taptap.cn/moment/686210827665018258"
+   ],
+   "verify": false
+  },
+  {
+   "id": "key-buoyancy-infirmary",
+   "en": "Buoyancy Lab Infirmary",
+   "zh": "浮力室医务间",
+   "area": "a-buoyancy",
+   "x": 0.4553,
+   "y": 0.4473,
+   "door": "The innermost room on the second floor of the Buoyancy Lab.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 339,239 Tekniq Alloys. Prices move daily.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card.",
+   "loot": "An open red spawn spot (2025). The free room next to it has a SATCOM antenna spot (2024).",
+   "verdict": "situational",
+   "why": "The cheapest card on the map, rated 5 of 5 for value (2025). No known way to look in first. Open it only when you are already in the Buoyancy Lab and the building is quiet. The Buoyancy Lab is easy to enter and hard to leave.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "key-central-command-3f",
+   "en": "Central Command Room 3F",
+   "zh": "中控室三楼",
+   "area": "a-central-command",
+   "x": 0.5012,
+   "y": 0.2561,
+   "door": "A room on the third floor of the Central Command Building. On the old map it was marked for Hard (Top Secret) only. Unconfirmed: check whether the door exists on Classified.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 523,645 Tekniq Alloys. Prices move daily.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card.",
+   "loot": "An open red spawn spot (2025). A military information terminal spot by the clothing in this room (2024).",
+   "verdict": "situational",
+   "why": "It can pay a lot or nothing (2025 rating). From the 2F room, Uluru's ultimate may let you see in. Every squad passes Central Command, so do not stay long.",
+   "conf": "low",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://gl.ali213.net/html/2025-11/1717943.html",
+    "https://deltaforcetools.gg/map/space-city"
+   ],
+   "verify": true
+  },
+  {
+   "id": "key-ceo-reception",
+   "en": "CEO Office Reception Room",
+   "zh": "总裁会客厅",
+   "area": "a-ceo-office",
+   "x": 0.5172,
+   "y": 0.4558,
+   "door": "The reception room of the CEO Office in the centre of the core. The CEO Office was rebuilt in the 2.0 rework, so the room position on community maps may be out of date.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 6,185,965 Tekniq Alloys. Prices move daily. 30-day range 4,873,780 to 6,373,420.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card. One open costs about 620,000 at 10 opens, or about 310,000 at 20.",
+   "loot": "Many premium containers, two big safes and a Heart of Africa spawn (2025 source, old map).",
+   "verdict": "skip",
+   "why": "The least recommended card: rated 1 of 5 in 2025 and last in 2026. It rarely pays back, and squads get trapped in the CEO Office. Open it only when a client pays for it or the lobby is already empty.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://www.163.com/dy/article/KU07OIVC0537A7PS.html",
+    "https://gl.ali213.net/html/2025-11/1717943.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "key-test-range-data-center",
+   "en": "Test Range Data Center",
+   "zh": "蓝室数据中心",
+   "area": "a-test-range",
+   "x": 0.5432,
+   "y": 0.4255,
+   "door": "The data centre room inside the Test Range.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 1,223,801 Tekniq Alloys. Prices move daily. It jumped about 350,000 in one day.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card.",
+   "loot": "Electronics containers and three servers (2025 source).",
+   "verdict": "situational",
+   "why": "Rated 3 of 5 in 2025: an average return, but the Test Range is the safest core building on Classified. Worth it on a quiet raid when your squad already holds the Test Range.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "key-test-range-glass-room",
+   "en": "Test Range Glass Room",
+   "zh": "蓝室玻璃房",
+   "area": "a-test-range",
+   "x": 0.5541,
+   "y": 0.4322,
+   "door": "The glass room on the second floor of the Test Range. You can see the table and the sofa through the glass before you use the card.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 1,105,145 Tekniq Alloys. Prices move daily.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card.",
+   "loot": "Poor containers. The value is the open red spawn you can see: the table can spawn a Heart of Africa, the sofa a big red.",
+   "verdict": "situational",
+   "why": "Look through the glass first. Use the card only if a red item is visible. Rated 5 of 5 (2025), and players rarely lose money on it.",
+   "conf": "high",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://gl.ali213.net/html/2025-11/1717943.html",
+    "https://www.163.com/dy/article/KU07OIVC0537A7PS.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "key-test-range-core",
+   "en": "Test Range Core",
+   "zh": "蓝室核心",
+   "area": "a-test-range",
+   "x": 0.5694,
+   "y": 0.4244,
+   "door": "The core room on the third floor of the Test Range. Since an update you can only look in by jumping again and again on the railings on both sides.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 3,367,294 Tekniq Alloys. Prices move daily. The same tracker's wiki marks it Not Tradable, which conflicts with the listing.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card.",
+   "loot": "One big and one small safe, a Heart of Africa spot and an open red spawn (2025 source).",
+   "verdict": "situational",
+   "why": "Rated 3 of 5 (2025): it pays only when a red item spawns. Look in first by jumping on the railings. Use the card only if a red item is visible; otherwise it costs more than it returns.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://gl.ali213.net/html/2025-11/1717943.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "key-black-chamber-server",
+   "en": "Black Chamber Server Room",
+   "zh": "黑室服务器室",
+   "area": "a-black-chamber",
+   "x": 0.5625,
+   "y": 0.4771,
+   "door": "The server room inside the Black Chamber.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 3,346,080 Tekniq Alloys. Prices move daily. 30-day range 2,509,560 to 3,555,210.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card.",
+   "loot": "Electronics containers and three servers; blade servers and high-speed disk arrays can drop (2025 source).",
+   "verdict": "skip",
+   "why": "Rated 2 of 5 (2025). The room is on a dangerous path: Industrial South and Employee Passage 2 squads meet at the Black Chamber stairs in the first minute. Not a card for every raid.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://gl.ali213.net/html/2025-11/1717943.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "key-assembly-2f-lab",
+   "en": "Assembly Workshop 2F Lab",
+   "zh": "组装车间二楼实验室",
+   "area": "a-assembly-room",
+   "x": 0.7205,
+   "y": 0.379,
+   "door": "The lab on the second floor of the Assembly Room in the industrial east. It is not the password door, which is on the same floor.",
+   "price": "Global auction snapshot 2026-12-02 (deltaforcetools.gg): 781,447 Tekniq Alloys. Prices move daily.",
+   "uses": "Wears out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card.",
+   "loot": "Few containers and nothing premium (2025 source).",
+   "verdict": "situational",
+   "why": "Rated 4 of 5 in 2025 as extra loot for squads that spawn in the industrial zone anyway. Not worth a detour from anywhere else.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml"
+   ],
+   "verify": false
+  }
+ ],
+ "threats": [
+  {
+   "id": "th-hudson",
+   "en": "Hudson, Efficiency Director",
+   "zh": "哈德森（效能部长）",
+   "kind": "boss",
+   "area": "a-dock",
+   "x": null,
+   "y": null,
+   "what": "The boss added with the 2.0 rework. He waits in the sealed boss room on the third floor of the Dock. He and Desmoulins never appear in the same raid. Since Season 9 each is equally likely. The overall boss chance is not published.",
+   "how": "Take the gold complete A-level employee card from the escort's bodies or boxes. The blue damaged card that also drops is not the key. Use the card, then stand clear at the side of the door. The door opens after about 30 seconds, but he can blow it open during the wait (at about 14 seconds in one guide) and kill anyone behind it. He then fires rifle and grenades at the doorway. After the door opens you have about 1 minute 50 seconds. Then he escapes by the internal lift and his box is lost. He may have a coughing fit at about 1:30: push then (weak source). Watch the bridge behind you for players.",
+   "drops": "Boss supplies and the room loot. After he is dead, search the safe and the premium storage box in the side room. The official map data has 4 containers that exist only when he is present. No drop table is published.",
+   "tells": "From the Launch Area spawn, a sealed Dock 3F boss room means Hudson is in this raid. A global broadcast at about clock 24:00 (minute 6) also means Hudson: a helicopter brings his escort. A Hudson raid has no Desmoulins.",
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/02092026/130915526.shtml",
+    "https://www.18183.com/gonglue/202603/q5b4cjet.html",
+    "https://deltaforcetools.gg/blog/delta-force-hudson-boss-solo-flawless-guide",
+    "https://news.qq.com/rain/a/20260212A0697B00",
+    "https://deltaforce.garena.com/en/news/all/YVRATP",
+    "https://mp1st.com/news/delta-force-season-morphosis-update-unleashed-via-patch-1-037-110",
+    "https://news.17173.com/content/01212026/123450460.shtml",
+    "https://ol.3dmgame.com/gl/330950.html",
+    "https://gamewith.jp/deltaforce/471100"
+   ],
+   "verify": false
+  },
+  {
+   "id": "th-hudson-escort",
+   "en": "Hudson's escort (task force, bodyguards, support vehicle)",
+   "zh": "加速部队特勤组 / 哈德森亲卫 / 支援战车",
+   "kind": "elite",
+   "area": "a-dock",
+   "x": null,
+   "y": null,
+   "what": "In a Hudson raid a helicopter brings the escort at about clock 24:00 (minute 6), with a global broadcast. It lands near the Dock and patrols around the core. One guide counts 1 Haavk support vehicle, 4 task-force troopers with gun shields and 6 bodyguards. The elite guards dodge, lock on at once and wear double-layer blast-proof face shields.",
+   "how": "Leave them alone unless you want Hudson. They attack only players who attack them, or who stay close after a warning (their face lights turn red). They do not enter buildings, so retreat indoors if a fight goes wrong. The vehicle has an active defence that destroys thrown explosives in its zone. It blows itself up once all elite guards are dead, so kill the guards, not the vehicle. Do not kill guards inside the shutter door, or you cannot reach their box. Unconfirmed tactic: a Sentinel Hive at their exit door, then spider drones.",
+   "drops": "The gold complete A-level employee card that opens Hudson's room, plus a blue damaged card.",
+   "tells": "A fight with the escort is long and loud and pulls other squads in. If you hear one, a squad is spending ammo and armour near the core edge.",
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/02092026/130915526.shtml",
+    "https://www.18183.com/gonglue/202603/q5b4cjet.html",
+    "https://deltaforcetools.gg/blog/delta-force-hudson-boss-solo-flawless-guide",
+    "https://news.17173.com/content/01212026/123450460.shtml",
+    "https://ol.3dmgame.com/gl/330950.html",
+    "https://gamewith.jp/deltaforce/471100"
+   ],
+   "verify": false
+  },
+  {
+   "id": "th-desmoulins",
+   "en": "Desmoulins, Security Director (AI boss)",
+   "zh": "德穆兰（老太）",
+   "kind": "boss",
+   "area": null,
+   "x": null,
+   "y": null,
+   "what": "The older Space City boss, called the old lady (老太) in Chinese voice chat. Kit: M700 sniper rifle and two Haavk automated combat vehicles. A figure of four shots on Classified and five on Top Secret is given; its meaning is not clear. The boss spawns on the garden platform under the CEO Office or at the launcher in the Launch Area. Unconfirmed: check it in a raid.",
+   "how": "Do not walk along the water's edge near the Launch Area and the garden. The garden sniper leaves you at a few hit points, and the next AI shot kills. Keep buildings between you and the garden and the launcher. If the boss spawns at the Launch Area and a squad spawned there, the boss appears about 5 minutes in (clock 25:00).",
+   "drops": "Unknown. Top Secret kills may give an H70 helmet (not confirmed). The AI boss does not drop the Access Card: that comes only from the player Desmoulins in Polaris Patrol.",
+   "tells": "If the Dock boss room is open at spawn, Hudson is probably not in the raid; Desmoulins may be, or no boss at all. A Dock computer's position at spawn may show where the boss appears (unchecked claim).",
+   "conf": "low",
+   "src": [
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://deltaforce.garena.com/en/news/all/YVRATP",
+    "https://gamewith.jp/deltaforce/548751"
+   ],
+   "verify": true
+  },
+  {
+   "id": "th-polaris-desmoulins",
+   "en": "Player-controlled Desmoulins squad (Polaris Patrol)",
+   "zh": "玩家德穆兰小队",
+   "kind": "elite",
+   "area": null,
+   "x": null,
+   "y": null,
+   "what": "Polaris Patrol is a mode on Space City Normal and Hard, open since 2026-10-16 and still in Season 12. A real player squad plays Desmoulins and adjutants. Official kit: a Haavk Neural-Controlled Vehicle, Threat Imaging, a Seeker Bomb Vehicle and the Weakness Analysis passive. Season 12 cut the remote vehicle's range from 150 to 120 metres.",
+   "how": "Treat it as a strong player squad that hunts. Threat Imaging marks nearby enemies. One guide adds: a Comms Guard flare scans for operators now and then, and destroying their vehicle reveals Desmoulins' position. If you kill the player Desmoulins, take the Access Card from the mezzanine. It opens the executive elevator in the Central Garden and the exclusive exit. With a client, avoid them.",
+   "drops": "The Access Card for the garden elevator and exit, plus mezzanine collectibles (official).",
+   "tells": "Haavk AI stay neutral to the Desmoulins squad, except Hudson's units. A squad the AI do not shoot at is the Desmoulins squad.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://allthings.how/delta-force-polaris-patrol-playable-desmoulins-abilities-and-rewards-explained/",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY"
+   ],
+   "verify": false
+  },
+  {
+   "id": "th-ceo-guards",
+   "en": "CEO Office guards",
+   "zh": "总裁室守卫",
+   "kind": "elite",
+   "area": "a-ceo-office",
+   "x": 0.508,
+   "y": 0.474,
+   "what": "On the old map the CEO Office was guarded by a machine gunner with a level-5 helmet and flamethrower elites. The office was rebuilt in 2.0 and no current source restates the guard list.",
+   "how": "Use utility before you enter, and plan your way out before you go in. Since 2.0 a bulletproof glass screen faces the door, so you cannot hold the room from the doorway. Vents from the side rooms lead out to the outer hall: a second exit.",
+   "drops": "For AI in general, not only the CEO guards (old map): machine gunners and flamethrowers carried level-4 helmets, shield and flamethrower soldiers level-4 armour. Worth taking early.",
+   "tells": "Dead guards and no gunfire mean a squad is inside or just left. Four spawns can reach the CEO corridor about 70 seconds after spawn (clock 28:50), so expect company there.",
+   "conf": "low",
+   "src": [
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "th-test-range-snipers",
+   "en": "Test Range roof snipers",
+   "zh": "蓝室楼顶狙击兵",
+   "kind": "ai",
+   "area": "a-test-range",
+   "x": 0.557,
+   "y": 0.418,
+   "what": "AI snipers on the Test Range roof (2024 information). Unconfirmed for the current map: check it in a raid.",
+   "how": "Clear them before you approach the Test Range, from cover, with few shots. Do not climb to the Test Range switch while they are alive.",
+   "drops": "",
+   "tells": "Roof snipers already dead and no shots heard: another squad reached the Test Range first.",
+   "conf": "low",
+   "src": [
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html"
+   ],
+   "verify": true
+  },
+  {
+   "id": "th-launch-bridge-ai",
+   "en": "Launch Bridge AI",
+   "zh": "发射桥人机",
+   "kind": "ai",
+   "area": "a-launch-bridge",
+   "x": 0.47,
+   "y": 0.64,
+   "what": "Shield soldiers and machine gunners are common on the long causeway between the core and the Launch Area. In broken-bridge raids many more AI spawn on it. You can die to them without anyone even seeing it.",
+   "how": "Cross with cover against the machine gunner, smoke the open parts, and clear the AI quickly with few shots before any player fight. In a broken-bridge raid the bridge AI will damage your armour. The Launch zipline to the Centrifuge avoids the bridge.",
+   "drops": "Shield and flamethrower AI carry level-4 armour (old map). AI also drop Bison and UZI SMGs worth taking.",
+   "tells": "Bridge AI already dead: someone crossed, or bridge campers cleared them early so they are not exposed later.",
+   "conf": "medium",
+   "src": [
+    "https://gamewith.jp/deltaforce/548751",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.bilibili.com/video/BV1cCPizeEeA",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "th-central-bridge-sniper",
+   "en": "Central Bridge sniper",
+   "zh": "中控桥狙击兵",
+   "kind": "ai",
+   "area": "a-central-bridge",
+   "x": 0.512,
+   "y": 0.344,
+   "what": "An AI sniper on or behind the Central Bridge shoots you from behind and breaks your legs. Old-map information. Unconfirmed: check it in a raid.",
+   "how": "Cross the Central Bridge with smoke or not at all, and look behind you before you cross. The Employee Passage card route avoids the bridge entirely.",
+   "drops": "",
+   "tells": "",
+   "conf": "low",
+   "src": [
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html"
+   ],
+   "verify": true
+  },
+  {
+   "id": "th-macro-sharks",
+   "en": "Macro Sharks",
+   "zh": "巨型鲨鱼",
+   "kind": "hazard",
+   "area": null,
+   "x": null,
+   "y": null,
+   "what": "Since the 2.0 rework the water around the base is swimmable, and Macro Sharks live in it. Officially they are drawn to players who enter the water with the Wound debuff. A grab starts a quick-time event.",
+   "how": "Heal the Wound before you enter the water. Swim only between the landing platforms: you can only climb out there. Unconfirmed: 2 or 3 sharks per raid, they do little damage, and you can kill them for loot boxes.",
+   "drops": "Loot boxes when executed (not confirmed).",
+   "tells": "",
+   "conf": "high",
+   "src": [
+    "https://mp1st.com/news/delta-force-season-morphosis-update-unleashed-via-patch-1-037-110",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://buffbuff.com/blog/delta-force-space-city"
+   ],
+   "verify": false
+  },
+  {
+   "id": "th-core-soldiers",
+   "en": "Haavk soldiers in the core",
+   "zh": "哈夫克士兵",
+   "kind": "ai",
+   "area": null,
+   "x": null,
+   "y": null,
+   "what": "Regular Haavk soldiers guard the buildings. Core soldiers carry level-3 armour and ammo (2024 information). The elite types are machine gunners, flamethrowers, snipers and shield soldiers. No rocket-launcher AI are known on this map.",
+   "how": "Kill them quickly and quietly on your path or route around them. Never start a player fight with live AI behind you. Shield soldiers and machine gunners are common on the Launch Bridge, so plan that crossing around them.",
+   "drops": "Level-4 helmets from machine gunners and flamethrowers, level-4 armour from shield and flamethrower soldiers (old map): good enough for Classified. Also Bison and UZI SMGs.",
+   "tells": "Dead or alerted AI mean players were here. Gunfire between AI and players gives a squad's position away.",
+   "conf": "medium",
+   "src": [
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "th-ascension-wave",
+   "en": "Operation Ascended defence waves",
+   "zh": "飞升者行动人机",
+   "kind": "ai",
+   "area": "a-launch-area",
+   "x": 0.439,
+   "y": 0.748,
+   "what": "When a squad hacks the computer in Operation Ascended, AI waves attack the launch platform for 270 seconds. A second helicopter wave lands at the far left of the bridge with 2 snipers; flamethrowers and machine gunners walk up onto the platform; many AI gather under it.",
+   "how": "Arrive early. Kill the two snipers before they get out of the helicopter. Do not shoot the AI under the platform unless they climb up. After the hold, smoke and start the extraction early so another squad cannot steal the launch.",
+   "drops": "",
+   "tells": "Long AI gunfire on the Launch platform means a squad is running Operation Ascended and will be tied up there for about 5.5 minutes.",
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html",
+    "https://www.taptap.cn/moment/686210827665018258"
+   ],
+   "verify": false
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-switch-helicopter",
+   "en": "Switches and the helicopter exit",
+   "zh": "拉闸撤离",
+   "what": "Since Season 11 there are three switch points. Two are fixed: in the Test Range and in the Centrifuge Facility. The third appears 15 minutes after the start (clock 15:00) in the Black Chamber or the Buoyancy Lab. Pull any two to open the Helicopter Exit, just south of the core by the Central Garden. A pull sounds an alarm; guides say the whole map is told. Unconfirmed positions: the third switch is by the small free safe in the Black Chamber, or by the stairs in the Buoyancy Lab. The Test Range switch was moved; reports put it on the 1F wall by the glass room, or up a floor (one report: up a ladder). The Centrifuge switch may be on a red-lit staircase landing. Pull time (45 to 60 seconds) and the 5-minute helicopter countdown are pre-Season-11 numbers. Unconfirmed: check them in a raid.",
+   "steps": [
+    "Decide at spawn whether this is your exit, not when the bag is full.",
+    "Before pulling, clear the floor above and the stairs around the switch.",
+    "One player pulls, the others hold the two ways in.",
+    "Pull the second switch. It sounds an alarm; guides say the whole map is told.",
+    "Wait for the countdown inside cover, not on the pad. Best holds (old ranking): grass on the bridge by the zipline, the pipe under the bridge, behind the truck under the bridge.",
+    "Start moving with about 10 seconds left and step in during the last one or two seconds."
+   ],
+   "risk": "Pulling tells everyone where you will be. Campers watch the switch rooms and the helicopter pad, and leaving squads sweep the zipline grass. Anyone can use the open exit, so you share it with every survivor (old information, not confirmed).",
+   "worth": "The default exit for a squad that looted the core. With a client: pull early while the core is still noisy (before clock 25:00 if you finished early), or let the others leave first and pull late. Client in first, one gunner watches until the countdown ends.",
+   "conf": "high",
+   "src": [
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://www.dtgre.com/2026/09/delta-force-season-11-space-city-extraction-guide.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html"
+   ],
+   "verify": true
+  },
+  {
+   "id": "ev-ascension",
+   "en": "Operation Ascended (rocket exit)",
+   "zh": "飞升者行动",
+   "what": "An operation on the Launch Area bridge (official name: Operation Ascended). You can accept it from about 15 minutes after the start (14:40 elapsed, clock about 15:20). Accepting it may trigger a map-wide notice. Then there are two ways. Wait out a 12-minute countdown: everyone on the launch platform extracts when it ends, friend or foe. Or hack the computer and hold 270 seconds against AI waves. Then check the rocket's storage container: the exit countdown drops to 1 minute. That is about 5.5 minutes in total. The 2.0 rework joined the launch bridge to the launch platform. The pickup point still exists in Season 12. Unconfirmed for 2.0: the times. Check them in a raid.",
+   "steps": [
+    "Reach the Launch Area bridge before the pickup time and clear the bridge AI.",
+    "Accept the operation. Expect squads to come once the notice goes out.",
+    "To go fast: hack the computer and hold 270 seconds. Kill the two snipers of the second helicopter wave first.",
+    "Leave the AI under the platform alone unless they climb.",
+    "Check the rocket's storage container, smoke, and start the extraction early."
+   ],
+   "risk": "Squads hide behind the crates next to the operation and strike when one player comes, or jump off the bridge when a full squad comes. Anyone on the platform at launch extracts with you.",
+   "worth": "When your squad is already on the south side with time left and the lobby has thinned. With a client it is a long, loud hold in the open: take it only if the client is parked in cover and you arrived first.",
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY"
+   ],
+   "verify": true
+  },
+  {
+   "id": "ev-broken-bridge",
+   "en": "Broken-bridge raid",
+   "zh": "断桥事件",
+   "what": "In some raids the Launch Bridge is broken. The official map data has a broken-bridge variant for Classified and Top Secret. On Classified it adds one Haavk return capsule container, the container with the best red and gold chance (old guides). Many AI spawn on the broken bridge, and a zipline runs from it to the Dock. Trigger and frequency are unknown.",
+   "steps": [
+    "At spawn, find out whether the bridge is broken. You see it from the Launch Area; West Gate squads also check it in their opening read.",
+    "Launch spawn: expect heavy AI on the bridge; loot the return capsule, or use the zipline to the Dock.",
+    "Industrial South: the spawn then plays like the Launch Area. Use the Eastern Bridge card and go to the Black Chamber.",
+    "Re-read who reaches the core first, because the Launch squad is slower on foot."
+   ],
+   "risk": "Two views on the Centrifuge. 2025: the Launch squad is slow, so the Centrifuge and the Black Chamber stay free longer. July 2026: West Gate squads take only the 1F key items in the Centrifuge, listen at the 2F door and leave by the back door at the first steps.",
+   "worth": "The return capsule is worth a look for a squad already at the Launch Area. For a client, the broken bridge is more AI fire on an open lane: use the zipline or another route.",
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.bilibili.com/read/cv44405408"
+   ],
+   "verify": true
+  },
+  {
+   "id": "ev-polaris-patrol",
+   "en": "Polaris Patrol raid",
+   "zh": "北极星巡逻",
+   "what": "A mode on Space City Normal and Hard, open since 2026-10-16 and still in Season 12. One squad plays Desmoulins with a vehicle and scanning tools. Desmoulins has an executive elevator and an exclusive exit in the Central Garden. A normal player who kills the player-Desmoulins can take the Access Card from the mezzanine and use the same elevator and exit.",
+   "steps": [
+    "Expect a squad that hunts and that the AI leave alone.",
+    "Do not fight them with a client unless you have the angle and the numbers.",
+    "If you win: take the Access Card from the mezzanine.",
+    "Ride the garden elevator up to the CEO Office, then extract from the exclusive exit. Unconfirmed details: the elevator goes one way and runs once; normal players with the card get a 5-minute countdown at the exit."
+   ],
+   "risk": "Threat Imaging and the Comms Guard flare reveal your squad. To open its exit, Desmoulins' own squad hands in 5 dog tags from this raid at a laptop near the Launch Area bridge, then waits 30 seconds. So they come looking for kills.",
+   "worth": "For a squad with a client: avoid. For a strong squad without a client: a second exit and collectibles if you win the fight.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://allthings.how/delta-force-polaris-patrol-playable-desmoulins-abilities-and-rewards-explained/",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY"
+   ],
+   "verify": false
+  },
+  {
+   "id": "ev-hudson-raid",
+   "en": "Hudson raid",
+   "zh": "哈德森对局",
+   "what": "A raid where Hudson spawns in the Dock 3F boss room; its door is closed from the start. At about clock 24:00 (minute 6) a global broadcast goes out and a helicopter brings his escort. The escort lands near the Dock and patrols around the core. The Dock then has 4 extra containers tied to Hudson. A closed main door also means 2 fewer containers to search.",
+   "steps": [
+    "Read it early: a sealed Dock 3F boss room seen from the Launch Area, or the global broadcast at about clock 24:00 (minute 6).",
+    "Decide: hunt Hudson or avoid the Dock and the escort.",
+    "To hunt: kill the escort elite guards outside the shutter door and take the gold complete A-level card.",
+    "Use the card and stand to the side of the door: it opens after about 30 seconds. Survive the breach, push when he coughs, and kill him within about 1 minute 50 seconds.",
+    "Search the side room safe and premium storage box, then reset before the players arrive."
+   ],
+   "risk": "Long, loud fight at the Dock with a bridge behind you. Players who heard it arrive while you are hurt.",
+   "worth": "Only for an assault order with a strong squad and time left. On a safe-extraction order, avoid the Dock and the escort.",
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/02092026/130915526.shtml",
+    "https://www.18183.com/gonglue/202603/q5b4cjet.html",
+    "https://news.qq.com/rain/a/20260212A0697B00",
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://news.17173.com/content/01212026/123450460.shtml",
+    "https://ol.3dmgame.com/gl/330950.html",
+    "https://gamewith.jp/deltaforce/471100"
+   ],
+   "verify": false
+  },
+  {
+   "id": "ev-password-door",
+   "en": "Password door, Assembly Room 2F",
+   "zh": "组装室二楼密码门",
+   "what": "Space City's code door is on the second floor of the Assembly Room in the industrial east, next to the control room. Enter by the main-building entrance and go upstairs. The code changes every day. Inside, high-tier weapons and thermal scopes often spawn, and a satellite dish can sit on the table.",
+   "steps": [
+    "Before queueing, look up today's code for your server.",
+    "Enter the Assembly Room by the main entrance and go to 2F.",
+    "Type the code, loot fast, one player watches the stairs."
+   ],
+   "risk": "The industrial zone has two or three spawns near it, and Printing Room 2F overlooks the area. The code reset time is not clear: 0:00 China time in one guide, 08:00 on a global tool that does not name the time zone.",
+   "worth": "Free loot for squads that spawn in the industrial zone. Not worth a detour from the west.",
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/02062026/174450454.shtml",
+    "https://m.18183.com/gonglue/202607/akfka3ug.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "ev-buoyancy-flood",
+   "en": "Buoyancy Lab flood control",
+   "zh": "浮力室注水",
+   "what": "Since the 2.0 rework the Buoyancy Lab has water-level controllers that flood its deep pool. A flooded pit is easier to loot on a knife run. Where the controllers are and how long the flooding takes are unknown.",
+   "steps": [
+    "When you reach the Buoyancy Lab, look at the pool: flooded or dry changes your way down and up.",
+    "A flooded pit is swum, not climbed: heal any Wound before you enter the water.",
+    "Find the controllers on your scouting raids and note them; this app has no confirmed position."
+   ],
+   "risk": "The Buoyancy Lab is the core building that is easy to enter and hard to leave. A squad in the pit is below everyone else.",
+   "worth": "Worth knowing for any squad that loots the Buoyancy Lab. With a client, the pit is a trap: keep the client above it.",
+   "conf": "medium",
+   "src": [
+    "https://mp1st.com/news/delta-force-season-morphosis-update-unleashed-via-patch-1-037-110",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "ev-bagdrop-counter",
+   "en": "Bag-drop slot counter",
+   "zh": "丢包撤离名额",
+   "what": "The bag-drop exit is at the Horizontal Test Site (official map). Use it with no backpack equipped, and wait about 10 seconds. Guides call it Dock drop-bag, which most likely means loot the Dock first. It opens about 9 or 10 minutes after spawn. Slots: 3 on Classified, 1 on Top Secret. The slot counter falls as players use it. These are old-map numbers. Unconfirmed: check them in a raid.",
+   "steps": [
+    "On your first raids, open the in-raid map and find the bag-drop icon at the Horizontal Test Site.",
+    "Read the counter: falling slots mean players have left the raid.",
+    "Late in the raid with the counter unchanged, many players are still inside: let them leave by the switches first.",
+    "Arrive from the side and hide next to the exit, not in the green smoke. Start the timer, then smoke."
+   ],
+   "risk": "Slots run out: in a raid full of knife runners you can arrive to find none left. Campers wait beside the exit.",
+   "worth": "The standard exit for knife runs with no backpack. For a client with a full backpack it is the wrong exit unless the value sits in the rig, armour and safe box.",
+   "conf": "low",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml"
+   ],
+   "verify": true
+  }
+ ],
+ "routes": [
+  {
+   "id": "rt-dorm-ep1-centrifuge",
+   "name": "Dormitory to the Centrifuge via Employee Passage 1",
+   "kind": "rotation",
+   "from": "sp-dormitory",
+   "to": "a-centrifuge",
+   "path": [
+    [
+     0.297,
+     0.309
+    ],
+    [
+     0.33,
+     0.31
+    ],
+    [
+     0.358,
+     0.316
+    ],
+    [
+     0.374,
+     0.321
+    ],
+    [
+     0.376,
+     0.334
+    ],
+    [
+     0.385,
+     0.336
+    ],
+    [
+     0.404,
+     0.342
+    ],
+    [
+     0.412,
+     0.357
+    ],
+    [
+     0.414,
+     0.375
+    ],
+    [
+     0.415,
+     0.41
+    ],
+    [
+     0.441,
+     0.45
+    ],
+    [
+     0.45,
+     0.462
+    ]
+   ],
+   "steps": [
+    "Loot fast. Building 2 player: check whether the Western Gate opened, about 20 seconds after spawn.",
+    "Gate closed: run to Employee Passage 1 and use the Employee Passage card.",
+    "Cross into the core and go down the west side past the Buoyancy Lab.",
+    "Enter the Centrifuge from the north side.",
+    "Gate open: the West Gate squad is inside. Loot the three dorm blocks or follow them in later."
+   ],
+   "time": null,
+   "notes": "Employee Passage 1 avoids the opening fight with the West Gate squad if you do not loot early. The exact line inside the core is drawn from the map image, not from a source.",
+   "conf": "medium",
+   "src": [
+    "https://gamewith.jp/deltaforce/548751",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "rt-westgate-centrifuge",
+   "name": "Western Gate to the Centrifuge",
+   "kind": "rotation",
+   "from": "sp-western-gate",
+   "to": "a-centrifuge",
+   "path": [
+    [
+     0.298,
+     0.451
+    ],
+    [
+     0.32,
+     0.441
+    ],
+    [
+     0.35,
+     0.433
+    ],
+    [
+     0.375,
+     0.426
+    ],
+    [
+     0.393,
+     0.425
+    ],
+    [
+     0.412,
+     0.432
+    ],
+    [
+     0.428,
+     0.438
+    ],
+    [
+     0.441,
+     0.45
+    ],
+    [
+     0.45,
+     0.462
+    ]
+   ],
+   "steps": [
+    "Use the Western Gate card from the left, back to the shutter. When it opens, step two paces right and smoke.",
+    "Centrifuge 1F: glass-room desk (keycard spot), medical beds, the table on the switch side.",
+    "2F: computer desk, the desk by the door (Heart of Africa spot), the server room.",
+    "Listen at the 2F door for the Launch squad. At the first steps, leave by the 2F back door to the rat path."
+   ],
+   "time": "Squads that rush reach the CEO Office corridor about 70 seconds after spawn (clock 28:50).",
+   "notes": "The Dormitory squad almost always fights you, and Dorm snipers watch the gate. An open gate tells every squad you are inside. Since 2.0 you can also wait in the water under the gate bridge.",
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f",
+    "https://ol.3dmgame.com/review/10099.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "rt-cc-bridge-buoyancy",
+   "name": "Central Command over the Central Bridge to the Buoyancy Lab",
+   "kind": "rotation",
+   "from": "sp-central-command",
+   "to": "a-buoyancy",
+   "path": [
+    [
+     0.481,
+     0.253
+    ],
+    [
+     0.462,
+     0.262
+    ],
+    [
+     0.458,
+     0.29
+    ],
+    [
+     0.462,
+     0.31
+    ],
+    [
+     0.49,
+     0.322
+    ],
+    [
+     0.504,
+     0.333
+    ],
+    [
+     0.505,
+     0.35
+    ],
+    [
+     0.505,
+     0.368
+    ],
+    [
+     0.5,
+     0.385
+    ],
+    [
+     0.482,
+     0.396
+    ]
+   ],
+   "steps": [
+    "Take two quick spots only: the 1F lecture-hall spot and the 2F safe.",
+    "Read the gates: Western Gate open, go to the Test Range; Employee Passage 2 open, go to the Buoyancy Lab; both open, the CEO Office is contested.",
+    "Listen for steps under the bridge, then cross with smoke or strafing. The balcony zipline is the other way over.",
+    "Enter the core and go to the Buoyancy Lab front."
+   ],
+   "time": "Central Command and West Gate squads that both rush meet at the Buoyancy door about 40 seconds after spawn (clock 29:20).",
+   "notes": "The hardest spawn on the old map: every squad passes Central Command and the bridge. Do not stay long. From the balcony you can also watch the bridge and join fights between other squads instead of crossing.",
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f"
+   ],
+   "verify": false
+  },
+  {
+   "id": "rt-ep2-pipe-test-range",
+   "name": "Employee Passage 2 over the pipe to the Test Range",
+   "kind": "rotation",
+   "from": "sp-employee-passage-2",
+   "to": "a-test-range",
+   "path": [
+    [
+     0.593,
+     0.348
+    ],
+    [
+     0.597,
+     0.352
+    ],
+    [
+     0.597,
+     0.366
+    ],
+    [
+     0.592,
+     0.38
+    ],
+    [
+     0.58,
+     0.392
+    ],
+    [
+     0.572,
+     0.398
+    ]
+   ],
+   "steps": [
+    "Use the Employee Passage card at once.",
+    "Smoke the pipe and cross: Central Command and Printing Room 2F can shoot it.",
+    "Skip the aviation crate. Drop off the wall on the right and take the Test Range slope.",
+    "Listen whether the Eastern Suspension Bridge has been lowered.",
+    "Test Range 1F: the pit with the big safe, then the glass room and 2F."
+   ],
+   "time": "Since 2.0 the spawn is indoors and you cross the pipe about 10 seconds after spawn (clock 29:50).",
+   "notes": "Best spawn on the old ranking, and the one others aim at most. Industrial South and Employee Passage 2 squads meet at the Black Chamber stairs about 45 seconds after spawn (clock 29:15). Watch for the Industrial North squad following you. Without the card: go under the bridge to the Buoyancy Lab; you are exposed on the zipline.",
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f",
+    "https://www.3dmgame.com/gl/3971464.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "rt-ind1-ep2-buoyancy",
+   "name": "Industrial North under the Employee Passage 2 bridge to the Buoyancy Lab",
+   "kind": "rotation",
+   "from": "sp-industrial-1",
+   "to": "a-buoyancy",
+   "path": [
+    [
+     0.667,
+     0.246
+    ],
+    [
+     0.655,
+     0.262
+    ],
+    [
+     0.652,
+     0.272
+    ],
+    [
+     0.641,
+     0.273
+    ],
+    [
+     0.627,
+     0.29
+    ],
+    [
+     0.631,
+     0.312
+    ],
+    [
+     0.63,
+     0.322
+    ],
+    [
+     0.612,
+     0.338
+    ],
+    [
+     0.6,
+     0.35
+    ],
+    [
+     0.597,
+     0.37
+    ],
+    [
+     0.57,
+     0.385
+    ],
+    [
+     0.49,
+     0.392
+    ]
+   ],
+   "steps": [
+    "Take the bird nest and painkiller spot, then listen.",
+    "From the rock in front of the small gate onto the sand, check whether the Employee Passage 2 squad has crossed.",
+    "Steps or C4 coming your way: leave. Central Command pushing Employee Passage 2: counter-attack Central Command.",
+    "Quiet: cross under the Employee Passage 2 bridge into the core and loot the Buoyancy Lab.",
+    "Walk the sand path, not the grass, where you are seen."
+   ],
+   "time": null,
+   "notes": "Low-loot spawn. You can no longer shoot the Employee Passage 2 squad from the dirt slope (2026). The line through the small gate, the sand yard and under the Employee Passage 2 bridge is read from the map image, not from a source: it is approximate.",
+   "conf": "low",
+   "src": [
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://news.17173.com/content/03312026/175336038.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "rt-ind2-eastbridge-black-chamber",
+   "name": "Industrial East over the Eastern Suspension Bridge to the Black Chamber",
+   "kind": "rotation",
+   "from": "sp-industrial-2",
+   "to": "a-black-chamber",
+   "path": [
+    [
+     0.73,
+     0.368
+    ],
+    [
+     0.735,
+     0.403
+    ],
+    [
+     0.7,
+     0.41
+    ],
+    [
+     0.672,
+     0.425
+    ],
+    [
+     0.662,
+     0.46
+    ],
+    [
+     0.648,
+     0.49
+    ],
+    [
+     0.632,
+     0.497
+    ],
+    [
+     0.613,
+     0.505
+    ],
+    [
+     0.59,
+     0.5
+    ],
+    [
+     0.58,
+     0.49
+    ]
+   ],
+   "steps": [
+    "Loot the Assembly Room first, or take Printing Room 2F to watch the yard.",
+    "Check whether the Eastern Suspension Bridge is lowered or Employee Passage 2 is open; if so, follow that squad.",
+    "Following Industrial South: let them clear the bridge and the Black Chamber stairs, then cross behind them.",
+    "Do not push too far: the Industrial North squad can attack you from behind."
+   ],
+   "time": null,
+   "notes": "The slowest spawn into the core, but it has loot of its own. If nothing opened, the other option is the Central Bridge. From here you hear fights outside the Test Range early: an early fight there means at least two of Central Command, Employee Passage 2 and Industrial North are fighting.",
+   "conf": "low",
+   "src": [
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.3dmgame.com/gl/3971464.html"
+   ],
+   "verify": true
+  },
+  {
+   "id": "rt-ind3-eastbridge-black-chamber",
+   "name": "Industrial South over the Eastern Suspension Bridge to the Black Chamber",
+   "kind": "rotation",
+   "from": "sp-industrial-3",
+   "to": "a-black-chamber",
+   "path": [
+    [
+     0.687,
+     0.523
+    ],
+    [
+     0.668,
+     0.523
+    ],
+    [
+     0.655,
+     0.515
+    ],
+    [
+     0.645,
+     0.5
+    ],
+    [
+     0.632,
+     0.497
+    ],
+    [
+     0.613,
+     0.505
+    ],
+    [
+     0.59,
+     0.5
+    ],
+    [
+     0.58,
+     0.49
+    ]
+   ],
+   "steps": [
+    "Smoke twice: one toward the Launch Area, one toward the Assembly Room side.",
+    "Break a window from outside so you are not shot while you use the card.",
+    "Use the Eastern Bridge card and cross.",
+    "Drop into the core onto the fence, then the box. Or use a sedative against a broken leg.",
+    "In the Black Chamber, expect the Employee Passage 2 squad at the stairs. Since 2.0 they arrive with you and may aim at the stairs from the Test Range slope."
+   ],
+   "time": "You reach the Black Chamber stairs about 45 to 50 seconds after spawn (clock 29:15 to 29:10), together with the Employee Passage 2 squad.",
+   "notes": "Snipers from the Launch side and the Assembly side watch the crossing. Without a broken bridge, do not use the card (2025). Since 2.0 you can swim out instead, but swimmers cannot enter the core directly. Do not go on to the CEO Office: you get the loot but cannot get out.",
+   "conf": "medium",
+   "src": [
+    "https://gamewith.jp/deltaforce/548751",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://news.17173.com/content/01022026/202023179.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "rt-launch-bridge-black-chamber",
+   "name": "Launch Area up the Launch Bridge to the Black Chamber",
+   "kind": "rotation",
+   "from": "sp-launch",
+   "to": "a-black-chamber",
+   "path": [
+    [
+     0.42,
+     0.727
+    ],
+    [
+     0.405,
+     0.708
+    ],
+    [
+     0.44,
+     0.665
+    ],
+    [
+     0.48,
+     0.624
+    ],
+    [
+     0.52,
+     0.584
+    ],
+    [
+     0.55,
+     0.553
+    ],
+    [
+     0.572,
+     0.53
+    ],
+    [
+     0.583,
+     0.515
+    ],
+    [
+     0.58,
+     0.505
+    ]
+   ],
+   "steps": [
+    "Check whether the bridge is broken and whether the Western Gate squad is watching the bridge.",
+    "Walk the bridge with cover against the shield and machine-gun AI; bring a sniper rifle.",
+    "Be ready to fight when the Eastern Suspension Bridge drops.",
+    "Enter the Black Chamber, expecting the Employee Passage 2 squad there."
+   ],
+   "time": null,
+   "notes": "The aggressive Launch opening. The recommended one is the zipline to the Centrifuge, which has no opening fight. The Launch Area is the safest spawn at the start, and the bridge AI are its main danger.",
+   "conf": "medium",
+   "src": [
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "rt-rat-path-dock",
+   "name": "Centrifuge back door down the rat path to the Dock",
+   "kind": "escape",
+   "from": "a-centrifuge",
+   "to": "a-dock",
+   "path": [
+    [
+     0.455,
+     0.497
+    ],
+    [
+     0.44,
+     0.51
+    ],
+    [
+     0.426,
+     0.525
+    ],
+    [
+     0.425,
+     0.54
+    ],
+    [
+     0.44,
+     0.553
+    ],
+    [
+     0.469,
+     0.561
+    ]
+   ],
+   "steps": [
+    "Leave the Centrifuge by the 2F back door.",
+    "Follow the rat path along the inner planter to the Dock.",
+    "Loot the Dock on the way: guard booth, 1F, 2F, the lounge, then the stairs toward Hudson's office.",
+    "From the Dock, take the zipline up onto the bridge toward the bag-drop exit."
+   ],
+   "time": null,
+   "notes": "The 2.0 Dock replaced the old rat-path ending. It is the standard escape when you hear steps in the Centrifuge. Bridge-camping squads now post a watcher on the Dock. The exact line is drawn from the map image.",
+   "conf": "medium",
+   "src": [
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://news.qq.com/rain/a/20260212A0697B00"
+   ],
+   "verify": false
+  },
+  {
+   "id": "rt-centrifuge-helicopter",
+   "name": "Centrifuge through the Central Garden to the Helicopter Exit",
+   "kind": "escape",
+   "from": "a-centrifuge",
+   "to": "ex-helicopter",
+   "path": [
+    [
+     0.462,
+     0.497
+    ],
+    [
+     0.472,
+     0.512
+    ],
+    [
+     0.482,
+     0.53
+    ],
+    [
+     0.495,
+     0.553
+    ],
+    [
+     0.515,
+     0.562
+    ],
+    [
+     0.533,
+     0.556
+    ]
+   ],
+   "steps": [
+    "Before pulling the Centrifuge switch, clear the stairs and the landing above it.",
+    "Pull; one player watches the door.",
+    "Wait for the countdown inside the Centrifuge, not on the pad.",
+    "Move to a hold by the exit: bridge grass, the pipe under the bridge, or behind the truck under the bridge.",
+    "Step in during the last seconds of the countdown."
+   ],
+   "time": null,
+   "notes": "More campers wait at the Test Range switch than at the Centrifuge (old information). A Top Secret player checks the exit from the Centrifuge stairs with 1:30 left on the clock (2026). Not confirmed: the countdown length after Season 11.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://www.dtgre.com/2026/09/delta-force-season-11-space-city-extraction-guide.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://www.bilibili.com/video/BV1cCPizeEeA"
+   ],
+   "verify": false
+  },
+  {
+   "id": "rt-black-chamber-bagdrop",
+   "name": "Black Chamber by the south-east road to the bag-drop exit",
+   "kind": "escape",
+   "from": "a-black-chamber",
+   "to": "ex-bag-drop",
+   "path": [
+    [
+     0.58,
+     0.505
+    ],
+    [
+     0.598,
+     0.512
+    ],
+    [
+     0.605,
+     0.523
+    ],
+    [
+     0.619,
+     0.545
+    ],
+    [
+     0.618,
+     0.562
+    ],
+    [
+     0.607,
+     0.577
+    ],
+    [
+     0.632,
+     0.572
+    ],
+    [
+     0.655,
+     0.594
+    ],
+    [
+     0.663,
+     0.625
+    ],
+    [
+     0.654,
+     0.661
+    ]
+   ],
+   "steps": [
+    "Leave the core at its south-east corner, past the Eastern Suspension Bridge landing.",
+    "Follow the curved road south to the Horizontal Test Site.",
+    "Check the two ambush spots beside the exit and the building players call Xiaomi Home.",
+    "Drop the backpack, start the timer, then smoke; do not stand in the green smoke."
+   ],
+   "time": null,
+   "notes": "The curved road from the core's south-east gate down to the test site is visible on the map; no source describes this exact walk. Inside the walled test site the gates do not show on the map image, so the last leg along the north-east wall is approximate. Since 2.0 there is also water under the test site, a safer swim to the exit.",
+   "conf": "low",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://ol.3dmgame.com/review/10099.html"
+   ],
+   "verify": true
+  },
+  {
+   "id": "rt-dock-bagdrop",
+   "name": "Dock zipline over the bridge to the bag-drop exit",
+   "kind": "escape",
+   "from": "a-dock",
+   "to": "ex-bag-drop",
+   "path": [
+    [
+     0.469,
+     0.561
+    ],
+    [
+     0.513,
+     0.592
+    ],
+    [
+     0.55,
+     0.553
+    ],
+    [
+     0.583,
+     0.515
+    ],
+    [
+     0.605,
+     0.523
+    ],
+    [
+     0.619,
+     0.545
+    ],
+    [
+     0.618,
+     0.562
+    ],
+    [
+     0.607,
+     0.577
+    ],
+    [
+     0.632,
+     0.572
+    ],
+    [
+     0.655,
+     0.594
+    ],
+    [
+     0.663,
+     0.625
+    ],
+    [
+     0.654,
+     0.661
+    ]
+   ],
+   "steps": [
+    "Finish the Dock loot.",
+    "Take the Dock zipline up onto the bridge.",
+    "Spend as little time on the bridge as you can: it is the bridge campers' lane.",
+    "Walk to the bag-drop exit at the Horizontal Test Site and check the campers' spots first."
+   ],
+   "time": "A whole West Gate knife run ending this way took about 11 minutes (one 2026 test).",
+   "notes": "Guides call this way Dock drop-bag; the exit is at the Horizontal Test Site (official map). The line follows the bridge and the curved road that show on the map. A shorter way down from the bridge may exist, and the last leg inside the walled test site is approximate.",
+   "conf": "low",
+   "src": [
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://df.qq.com/cp/a20240729directory/"
+   ],
+   "verify": true
+  },
+  {
+   "id": "rt-garden-rocket",
+   "name": "Central Garden down the Launch Bridge to the Rocket Exit",
+   "kind": "escape",
+   "from": "a-central-garden",
+   "to": "ex-rocket",
+   "path": [
+    [
+     0.508,
+     0.558
+    ],
+    [
+     0.53,
+     0.562
+    ],
+    [
+     0.535,
+     0.568
+    ],
+    [
+     0.52,
+     0.584
+    ],
+    [
+     0.48,
+     0.624
+    ],
+    [
+     0.44,
+     0.665
+    ],
+    [
+     0.405,
+     0.705
+    ],
+    [
+     0.415,
+     0.725
+    ],
+    [
+     0.439,
+     0.748
+    ]
+   ],
+   "steps": [
+    "Leave the garden onto the Launch Bridge before the pickup time, about 15 minutes after spawn.",
+    "Walk the bridge with cover and clear the bridge AI.",
+    "Accept Operation Ascended on the Launch Area bridge.",
+    "Hold the platform, kill the helicopter snipers, then smoke and start the extraction early."
+   ],
+   "time": null,
+   "notes": "The long open bridge is the risk: AI, bridge campers and in some raids a sniper boss near the garden and the launcher. Do not walk along the water's edge.",
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY"
+   ],
+   "verify": false
+  },
+  {
+   "id": "rt-carry-westgate-ep1",
+   "name": "Carry: Western Gate around to Employee Passage 1",
+   "kind": "carry",
+   "from": "sp-western-gate",
+   "to": "a-buoyancy",
+   "path": [
+    [
+     0.298,
+     0.451
+    ],
+    [
+     0.32,
+     0.441
+    ],
+    [
+     0.35,
+     0.432
+    ],
+    [
+     0.372,
+     0.418
+    ],
+    [
+     0.378,
+     0.39
+    ],
+    [
+     0.378,
+     0.36
+    ],
+    [
+     0.386,
+     0.336
+    ],
+    [
+     0.404,
+     0.342
+    ],
+    [
+     0.412,
+     0.357
+    ],
+    [
+     0.414,
+     0.378
+    ],
+    [
+     0.43,
+     0.395
+    ],
+    [
+     0.437,
+     0.41
+    ]
+   ],
+   "steps": [
+    "Do not use the Western Gate card while the client is in the Dormitory sightline.",
+    "Lead gunner goes first along the moat-side road; the client follows behind cover with the second gunner.",
+    "At Employee Passage 1, the lead checks the door and the crossing, then uses the card.",
+    "The client crosses on your call and waits at the Buoyancy Lab wall while you clear the way in."
+   ],
+   "time": null,
+   "notes": "This avoids the Dormitory fight; the Central Bridge zipline avoids it too. The other low-risk choice from this spawn: wait in the water under the gate bridge. The road line is read from the map image.",
+   "conf": "low",
+   "src": [
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://ol.3dmgame.com/review/10099.html"
+   ],
+   "verify": true
+  },
+  {
+   "id": "rt-carry-launch-centrifuge",
+   "name": "Carry: Launch Area to the Centrifuge",
+   "kind": "carry",
+   "from": "sp-launch",
+   "to": "a-centrifuge",
+   "path": [
+    [
+     0.42,
+     0.727
+    ],
+    [
+     0.405,
+     0.708
+    ],
+    [
+     0.44,
+     0.665
+    ],
+    [
+     0.48,
+     0.624
+    ],
+    [
+     0.52,
+     0.584
+    ],
+    [
+     0.536,
+     0.566
+    ],
+    [
+     0.515,
+     0.562
+    ],
+    [
+     0.495,
+     0.553
+    ],
+    [
+     0.482,
+     0.53
+    ],
+    [
+     0.472,
+     0.512
+    ],
+    [
+     0.462,
+     0.497
+    ]
+   ],
+   "steps": [
+    "First choice: the zipline from the Launch Area to the Centrifuge, then in at the collapse point on 2F. It has no opening fight. Its anchor points are not known, so the map line shows the walking way.",
+    "On foot: keep to the cover side of the bridge against the machine-gun AI and use a long smoke on the open part. Do not walk along the water's edge.",
+    "Before the Centrifuge, check whether the Western Gate is open. If it is, the West Gate squad is inside: take the client to the Dock instead.",
+    "The client enters the Centrifuge only after you call it clear."
+   ],
+   "time": null,
+   "notes": "The Launch Area is the least contested spawn at the start. That makes it the best carry spawn when the bridge is intact. In a broken-bridge raid use the zipline only.",
+   "conf": "low",
+   "src": [
+    "https://gamewith.jp/deltaforce/548751",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml"
+   ],
+   "verify": true
+  }
+ ]
+}

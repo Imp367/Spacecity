@@ -1,0 +1,40 @@
+[
+ {
+  "id": "s-dev1",
+  "stage": 1,
+  "title": "DEV scenario",
+  "tags": [
+   "p:p-dev"
+  ],
+  "setup": {
+   "spawn": "sp-1",
+   "at": "a-central-control-zone",
+   "clock": "6:30",
+   "squad": "you + client",
+   "state": "half armour"
+  },
+  "cue": "DEV cue text.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Best",
+    "score": 2,
+    "why": "w"
+   },
+   {
+    "t": "OK",
+    "score": 1,
+    "why": "w"
+   },
+   {
+    "t": "Bad",
+    "score": 0,
+    "why": "w"
+   }
+  ],
+  "principle": "p-dev",
+  "takeaway": "DEV takeaway",
+  "focus": null,
+  "conf": "low"
+ }
+]

@@ -1,0 +1,82 @@
+{
+ "ms-1-ring": {
+  "sp-dormitory": "South across the car park to the Western Gate spawn, then back north and east past Employee Passage 1 to Central Command. Name the three dorm blocks, the terrace and the gate as you pass.",
+  "sp-western-gate": "North across the car park to the Dormitory, then east past Employee Passage 1 to Central Command. From the gate bridge look south and note whether any land path leads toward the Dock or Launch.",
+  "sp-central-command": "West past Employee Passage 1 to the Dormitory, then back east over the desert to the Employee Passage 2 door. Stay off the Central Bridge: this mission is the outer ring.",
+  "sp-employee-passage-2": "West along the north bank to Central Command, then back east over the desert on the sand path to Industrial North. Name the pipe, the Central Bridge and the rock by the small gate.",
+  "sp-industrial-1": "Over the desert on the sand path to Employee Passage 2, then back east and south to the Printing Room and the Assembly Room. Note the rock by the small gate: from it you can see the pipe.",
+  "sp-industrial-2": "North to Industrial North, then south through the Assembly Room, Hoisting Room and Tank Farm to the Eastern Suspension Bridge (Industrial South). Name each building as you pass.",
+  "sp-industrial-3": "North through the Tank Farm, Hoisting Room and Assembly Room to the Printing Room, then on to Industrial North. Before you leave, note what connects the bridge end to the Horizontal Test Site.",
+  "sp-launch": "Walk to the Horizontal Test Site and back, then find the zipline between the launch bridge and the Dock. No source gives a land path from here to another spawn: find out which neighbour you can reach."
+ },
+ "ms-1-gates": {
+  "sp-dormitory": "Western Gate first (south of you), then Employee Passage 1, the Central Bridge, Employee Passage 2, and last the Eastern Suspension Bridge through the desert and the Tank Farm. Note each state.",
+  "sp-western-gate": "Your own gate first: is it open? Then north to Employee Passage 1, the Central Bridge and Employee Passage 2, and over the desert and the Tank Farm to the Eastern Suspension Bridge.",
+  "sp-central-command": "Central Bridge first, from the north end. Then west to Employee Passage 1 and the Western Gate, back east to Employee Passage 2, and through the industrial zone to the Eastern Suspension Bridge.",
+  "sp-employee-passage-2": "Your own door first, then west to the Central Bridge, Employee Passage 1 and the Western Gate. Come back east through the industrial zone to the Eastern Suspension Bridge last.",
+  "sp-industrial-1": "Over the desert to Employee Passage 2, then the Central Bridge, Employee Passage 1 and the Western Gate. Return east through the industrial zone and finish at the Eastern Suspension Bridge.",
+  "sp-industrial-2": "South through the Tank Farm to the Eastern Suspension Bridge first: up or down? Then north to Employee Passage 2, the Central Bridge, Employee Passage 1 and the Western Gate.",
+  "sp-industrial-3": "Your bridge first: is it lowered? Then north through the industrial zone to Employee Passage 2, the Central Bridge, Employee Passage 1 and the Western Gate.",
+  "sp-launch": "Note whether the launch bridge is broken. No source gives a land route from here to the outer gates: cross the core without looting and check each gate from the inside, Western Gate first."
+ },
+ "ms-1-switch": {
+  "sp-dormitory": "Into the core by the Western Gate if it is open, Employee Passage 1 if not. Centrifuge switch first, then across to Test Range. Before minute 15 only these two exist. Record the three times.",
+  "sp-western-gate": "Use the card on the gate. Pull the Centrifuge switch first, then cross to Test Range. Look at the upper floor before you pull. Record spawn to switch, switch to switch, switch to helicopter.",
+  "sp-central-command": "Cross by the bridge or the zipline. West Gate open: start at Test Range. EP2 open: start at Centrifuge. Then the helicopter just south of the core. Record the three times.",
+  "sp-employee-passage-2": "Use the card and smoke the pipe. Pull the Test Range switch first, then go through the garden to Centrifuge. Record the three times. The Test Range switch moved in Season 11: up a ladder by a yellow staircase, or on the 1F wall by the glass room. Unconfirmed.",
+  "sp-industrial-1": "Cross under the EP2 bridge into the core behind the EP2 squad. Test Range switch first, then Centrifuge. Test Range has more campers, so look before you climb. Record the times.",
+  "sp-industrial-2": "Follow EP2 or Industrial South into the core, or go under the Central Bridge. Test Range first, then Centrifuge. You arrive late, so listen for who is already there. Record the times.",
+  "sp-industrial-3": "East Bridge card to Black Chamber, then the Test Range switch, then across the garden to Centrifuge. From minute 15 a third switch may appear in Black Chamber or Buoyancy. Record the times.",
+  "sp-launch": "Zipline to Centrifuge and in by the 2F collapse point, pull its switch, then cross to Test Range. The helicopter is just south of the core, toward your bridge. Record the three times."
+ },
+ "ms-1-bagdrop": {
+  "sp-dormitory": "Long route: into the core, out by the Centrifuge 2F back door along the rat path to the Dock, then on to the Horizontal Test Site exit. First confirm the bag-drop icon on the in-raid map.",
+  "sp-western-gate": "Centrifuge, 2F back door, rat path, Dock, then to the Horizontal Test Site exit through the water or the Dock zipline onto the bridge. The run takes about 11 minutes.",
+  "sp-central-command": "Cross into the core, through the garden to the Dock, then on to the Horizontal Test Site. Confirm the bag-drop icon on the in-raid map first. Approach from cover and look beside the zone.",
+  "sp-employee-passage-2": "Card and smoke the pipe, Test Range, through the garden past Centrifuge to the Dock, then the Horizontal Test Site exit. Look at both sides of the zone from cover before you step in.",
+  "sp-industrial-1": "Through Employee Passage 2 into the core, then the garden, the Dock and the Horizontal Test Site. A long walk, so watch the clock. Confirm the bag-drop icon on the in-raid map first.",
+  "sp-industrial-2": "Through the core (East Bridge or EP2), then the Dock and the Horizontal Test Site. No source says whether a route south from the Tank Farm reaches the exit: check it on the map.",
+  "sp-industrial-3": "Use the East Bridge card to reach the Black Chamber. Then take the curved road from the core's south-east gate to the Horizontal Test Site (route read from the map only). Confirm the icon first and look at the zone from cover.",
+  "sp-launch": "A small bridge leads to the bag-drop area (old map). Loot the Horizontal Test Site first (few AI), then exit. The water under the test site is a covered approach. Look at both sides of the zone first."
+ },
+ "ms-2-contact": {
+  "sp-dormitory": "West Gate can catch you about 15 s in (clock 29:45) from the car-park canopy. Take the terrace first and stay off the bin and the car park. Hold or go to Employee Passage 1: decide in 5 s.",
+  "sp-western-gate": "The Dorm squad watches you use the gate card. Stay on the left, back to the shutter, step right, smoke. Central Command may meet you at the Buoyancy door about 40 s in (clock 29:20).",
+  "sp-central-command": "EP2 crosses the pipe about 10 s in (clock 29:50). Since 2.0 only a sliding D-Wolf (红狼) reaches them, so let them go. Expect West Gate at the Buoyancy door about 40 s in, or hold 2F over the desert.",
+  "sp-employee-passage-2": "Central Command can shoot the pipe about 10 s in, so smoke it. Industrial South reaches the Black Chamber stairs about 45 s in (clock 29:15): aim at them from the Test Range slope boxes.",
+  "sp-industrial-1": "From the rock by the small gate, see whether EP2 has crossed. Stay on the sand path, not the grass. Central Command 2F covers the desert: never attack it from the sand.",
+  "sp-industrial-2": "From Printing Room 2F at the junction you get one shot at EP2 on the pipe about 10 s in. Industrial South's steps are loud: when you hear them, move. An early fight outside Test Range means two northern squads.",
+  "sp-industrial-3": "Smoke toward Launch and toward Assembly while you cross. EP2 aims at the Black Chamber stairs from about 45 s in (clock 29:15): do not walk onto them blind.",
+  "sp-launch": "The quietest spawn early. West Gate may snipe the launch bridge and hold Centrifuge. Zipline to Centrifuge to skip the opening fight, or, if you know the Western Gate is open, play the Dock."
+ },
+ "ms-2-core": {
+  "sp-dormitory": "Gate open and Centrifuge quiet: follow in and take Centrifuge. Otherwise Buoyancy by Employee Passage 1. One room, then out the way you planned, for example the 2F back door to the rat path.",
+  "sp-western-gate": "Centrifuge only. Read Launch first: broken bridge, take the 1F key items, listen at the 2F door, and leave by the 2F back door to the rat path at the first steps you hear.",
+  "sp-central-command": "Loot two quick spots in Central Command, then one room: Buoyancy if EP2 is open, Test Range if West Gate is open. Choose your way out before you go in.",
+  "sp-employee-passage-2": "Test Range only: the pit, the glass room, 2F. Way out: through the garden past Centrifuge to the Dock. Do not let the raid pull you up to the CEO Office.",
+  "sp-industrial-1": "Wait until you know where EP2 went, then take the core room they did not: Black Chamber taken means Test Range, and the other way round. Leave the way you came in or to the Dock.",
+  "sp-industrial-2": "Follow whoever opened a way in (East Bridge or EP2), take one room they skipped, and leave the way you came or to the Dock. You arrive late: listen at the door first.",
+  "sp-industrial-3": "Black Chamber only, not the CEO Office: squads from your spawn get locked in up there. Out the way you came over the East Bridge, or through the garden to the Dock.",
+  "sp-launch": "Zipline to Centrifuge, in by the 2F collapse point, loot it, out by the 2F back door to the rat path and the Dock. If West Gate is already inside, take the Dock instead."
+ },
+ "ms-3-angle": {
+  "sp-dormitory": "The terrace: you reach it before West Gate. Hold it with a view of the car park and the bin. Clear the parasol and the stairs first; those are the usual ambush spots.",
+  "sp-western-gate": "Climb the car-park canopy and aim through the gap between the dorm platform and the wall. You catch Dorm players on the bin here at about clock 29:45.",
+  "sp-central-command": "The balcony or 2F covers the Central Bridge, the pipe and the desert. Let squads cross into your sights; do not chase them over the bridge.",
+  "sp-employee-passage-2": "Skip the aviation crate, drop off the wall on the right, take the Test Range slope boxes and aim at the Black Chamber stairs for Industrial South at about 29:10.",
+  "sp-industrial-1": "The desert on the Central Command side, aiming at squads heading into the core. Pick cover that also hides you from Central Command 2F.",
+  "sp-industrial-2": "Printing Room 2F. Enemies come through the Tank Farm and the Assembly Room. If the East Bridge lowers, shoot from range and stay put.",
+  "sp-industrial-3": "The Assembly or Hoisting Room walkway, or a fuel-tank top. Watch the Tank Farm and the bridge end, let squads come to you, and shoot first.",
+  "sp-launch": "Clear the bridge AI first, then hold the launch bridge for squads coming south. After clock 25:00, watch for Desmoulins near the launcher (old map)."
+ },
+ "ms-5-safe": {
+  "sp-dormitory": "Keep the client inside Building 1 or 2 while one gunner watches the gate. Cautious route: Employee Passage 1 into the core early, which skips the opening fight and the car park.",
+  "sp-western-gate": "Skip the Dorm fight: go round to Employee Passage 1, or wait with the client in the water under the gate bridge and go in after the rush. Never use the gate card where the Dorm squad can see you.",
+  "sp-central-command": "One gunner on the balcony covers the client while he loots. Do not cross the bridge early, and take a painkiller before any zipline. The client stays inside, away from the front door.",
+  "sp-employee-passage-2": "Card and smoke the pipe; the client crosses inside the smoke behind the lead gunner. In Test Range park him in a cleared room while you hold the stairs. No keyless zipline with a client.",
+  "sp-industrial-1": "Stay on the sand path and wait until you know where EP2 and Central Command are, then cross under the EP2 bridge behind them. Never walk the client into the industrial zone.",
+  "sp-industrial-2": "Keep the client on Printing Room 2F while you place Industrial South through the two small doors. Move only when both neighbour squads are placed.",
+  "sp-industrial-3": "Hold the Assembly or Hoisting Room until Launch and EP2 commit, then cross with two smokes, gunner first, client after. Never take the client up to the CEO Office.",
+  "sp-launch": "Zipline to Centrifuge and in by the 2F collapse point: no opening fight. On the bridge keep the client in cover from the machine-gunner and away from the water edge."
+ }
+}

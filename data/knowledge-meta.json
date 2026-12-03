@@ -1,0 +1,1516 @@
+{
+ "meta": {
+  "asOf": "2026-12-02",
+  "season": "Season 12 Aurora (live since 2026-11-10)",
+  "tier": "Classified (Normal)",
+  "facts": [
+   {
+    "k": "Tier names",
+    "v": "Space City has two tiers. Classified (机密) is called Space City - Normal in the English client. Top Secret (绝密) is called Space City - Hard. Both clients show the same two tiers.",
+    "conf": "high"
+   },
+   {
+    "k": "Unlock",
+    "v": "Operations Level 18 for Classified (Normal) and Level 30 for Top Secret (Hard), by GameWith's current table. Chinese guides still say Level 15, a rule from 2024. Not official: the lobby shows the real requirement.",
+    "conf": "medium",
+    "id": "f-unlock",
+    "verify": true
+   },
+   {
+    "k": "Lobby size",
+    "v": "A full lobby is 6 squads, 18 players. With solo players in the queue it can be 7 squads. 16 to 18 players is typical.",
+    "conf": "medium"
+   },
+   {
+    "k": "Spawns",
+    "v": "8 spawn points: Western Gate, Launch Area, three Industrial spawns (牢大, 牢二, 牢三), Dormitory, Central Command Building and Employee Passage 2. Dormitory and Employee Passage 2 reportedly always get a squad.",
+    "conf": "medium"
+   },
+   {
+    "k": "Raid clock",
+    "v": "A regular raid lasts 30 minutes on both tiers (GameWith's current table; every guide timing fits it). The clock counts down, so 29:50 means 10 seconds after spawn. Not stated officially: glance at the clock when your first raid starts and tick this.",
+    "conf": "medium",
+    "id": "f-raid-clock",
+    "verify": true
+   },
+   {
+    "k": "Entry gear value",
+    "v": "Classified: 187,500 Tekniq Alloys (GameWith's current table; Chinese guides say 18.7万). Top Secret: 600,000 (two 2026 sources; 450,000 was the 2025 value). Not official: the lobby shows the minimum, so glance at it and tick this.",
+    "conf": "medium",
+    "id": "f-gear-value",
+    "verify": true
+   },
+   {
+    "k": "What death costs",
+    "v": "You lose everything you carried except the contents of your safe box and, since Season 11, your EDC Tool Kit.",
+    "conf": "high"
+   },
+   {
+    "k": "Insurance",
+    "v": "There is none. No current official note describes insurance. Gear tickets give free preset kits, a cheap way back in.",
+    "conf": "medium"
+   },
+   {
+    "k": "Exits",
+    "v": "Every exit on Space City is conditional: the helicopter after two switches are pulled, the bag-drop exit (backpack stays behind; official marker at the Horizontal Test Site in the south-east), and the rocket exit tied to Operation Ascended. There is no exit that is simply open.",
+    "conf": "high"
+   },
+   {
+    "k": "Bosses",
+    "v": "Two possible bosses: Hudson (哈德森) in the Dock 3F boss room, and Desmoulins (德穆兰, slang 老太), a sniper reported at the garden platform under the CEO Office or at the Launch Area. They never appear in the same raid. Since Season 9 each is equally likely. The overall boss chance was never published.",
+    "conf": "high"
+   },
+   {
+    "k": "Jammed core",
+    "v": "Inside the signal-jammed core you have no minimap and no teammate markers, so you call by building and floor. Since Season 11 switch points and extraction points can be marked inside jamming zones.",
+    "conf": "medium"
+   },
+   {
+    "k": "Platforms",
+    "v": "Mobile players have their own pool and partly different weapon balance. PC and console share Operations lobbies when the console player leaves crossplay open. Cross-region queueing was announced in September 2026; whether it is live is not confirmed.",
+    "conf": "medium"
+   },
+   {
+    "k": "Space City 2.0",
+    "v": "Season 8 Morphosis (February 2026) rebuilt the map: new Dock area south-west of the core with bridge routes and the boss Hudson, swimmable water with Macro Sharks, water-level controls in the Buoyancy Lab, a rebuilt CEO Office, and Space City - Normal permanently available.",
+    "conf": "high"
+   },
+   {
+    "k": "Season 11 changes",
+    "v": "Since 2026-09-08: three switch points. Test Range and Centrifuge Facility are fixed; a third appears in Black Chamber or Buoyancy Lab 15 minutes after the start. Any two open the helicopter. The Test Range switch moved. Also: Dock cover adjusted, EDC Tool Kit, Polaris Patrol from 2026-10-16, 1v1 Duel mode from 2026-10-09.",
+    "conf": "high"
+   },
+   {
+    "k": "Season 12 changes",
+    "v": "The only Space City change is a zipline fix at the Operation Ascended pickup, the Eastern Suspension Bridge and the Assembly Room. Operations-wide: Loading Plans at Operations Level 35, K416 and AR-57 buffs, AKM Performance Barrel range nerf, new ammo types. Old season safe-box access and trial cards expired.",
+    "conf": "high"
+   }
+  ],
+  "checkFirst": [
+   "f-raid-clock",
+   "f-gear-value",
+   "f-unlock",
+   "ex-bag-drop",
+   "ex-helicopter",
+   "ex-rocket",
+   "m-keycards",
+   "m-gear-value"
+  ]
+ },
+ "mechanics": [
+  {
+   "id": "m-ammo-vs-armor",
+   "topic": "armor",
+   "title": "Ammo tier against armour tier",
+   "body": [
+    "Every round has a penetration level and every helmet and vest has an armour level. Compare the two. If your ammo is below the armour, the shot only damages the armour. It does no health damage until that armour piece breaks.",
+    "If the ammo equals the armour level, the target takes health damage equal to half of the armour damage dealt. If the ammo is above the armour level, health damage is three quarters of the armour damage dealt. This holds against any lower armour, not only one tier lower. Gold level 5 rounds also break armour 10 percent faster than other tiers.",
+    "In the lobby, carry ammo at least equal to the armour you expect. Add a stack of higher-tier rounds for the fight that matters. The numbers come from one player's range test before Space City 2.0 (October 2025). Some sites say 75 percent at equal tier; no test supports that."
+   ],
+   "table": {
+    "head": [
+     "Your ammo against the armour",
+     "Health damage",
+     "Example from the test"
+    ],
+    "rows": [
+     [
+      "Lower tier",
+      "None until the armour breaks",
+      "Level 4 purple on level 5 gold armour: 40 armour damage, 0 health"
+     ],
+     [
+      "Same tier",
+      "50% of the armour damage dealt",
+      "Body and armour both take damage"
+     ],
+     [
+      "Higher tier",
+      "75% of the armour damage dealt",
+      "Level 5 on level 4: 30 health from 40 armour damage"
+     ],
+     [
+      "Level 7 magnum (AWM)",
+      "Full penetration even against level 6",
+      "A head or chest hit kills"
+     ]
+    ]
+   },
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/10272025/140310375.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "m-ammo-tiers",
+   "topic": "damage",
+   "title": "Ammo tiers and what you cannot buy",
+   "body": [
+    "Official patch notes describe every round by penetration level (0 to 7), a damage multiplier, an armour penetration multiplier, armour damage against levels 1 to 6, and body-part multipliers. Level 4 is purple and level 5 is gold.",
+    "Level 6 .50 BMG and level 7 M903 SLAP rounds cannot go into the safe box (Season 9 notice). Level 6 red rounds (slang 仙丹) and level 7 .338 Lap Mag AP are not sold on the market; you craft them in the Black Site. Unconfirmed: check the market.",
+    "Season 12 added new rounds, among them 5.45 SPALL (level 4; hits make enemies take longer to repair helmet and vest) and 9x19 7N30 (level 5). Some rounds are season-limited and disappear later."
+   ],
+   "table": {
+    "head": [
+     "Level",
+     "Colour",
+     "Note"
+    ],
+    "rows": [
+     [
+      "4",
+      "Purple",
+      "Common fight ammo"
+     ],
+     [
+      "5",
+      "Gold",
+      "Breaks armour 10% faster"
+     ],
+     [
+      "6",
+      "Red",
+      "Crafted, not on the market (unconfirmed). .50 BMG level 6 cannot go in the safe box"
+     ],
+     [
+      "7",
+      "-",
+      "AWM magnum and .338 AP. M903 SLAP level 7 cannot go in the safe box"
+     ]
+    ]
+   },
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/10272025/140310375.shtml",
+    "https://news.17173.com/content/04042026/214103268.shtml",
+    "https://www.gamersky.com/handbook/202604/2124234.shtml",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY"
+   ],
+   "verify": true
+  },
+  {
+   "id": "m-limbs",
+   "topic": "damage",
+   "title": "Limbs are never armoured",
+   "body": [
+    "Helmet and vest protect only the head and the torso. Arms and legs never have armour, so a limb hit always does health damage, whatever armour the target wears.",
+    "Body-part multipliers are set per weapon, not globally. Patch notes show limb multipliers around 0.3 to 0.6, chest 1.0 as the reference and headshots around 1.6 to 2.5. Some rounds are built for limbs, for example 4.6x30 CT with 1.85 times limb damage (Season 11, limited).",
+    "Use it: against a target in armour your ammo cannot beat, shoot the legs instead of emptying a magazine into the vest."
+   ],
+   "table": {
+    "head": [
+     "Part",
+     "Armour",
+     "Typical multiplier"
+    ],
+    "rows": [
+     [
+      "Head",
+      "Helmet",
+      "1.6 to 2.5"
+     ],
+     [
+      "Chest",
+      "Vest",
+      "1.0"
+     ],
+     [
+      "Abdomen",
+      "Vest",
+      "0.9 to 1.0"
+     ],
+     [
+      "Arms and legs",
+      "Never",
+      "0.3 to 0.6"
+     ]
+    ]
+   },
+   "conf": "medium",
+   "src": [
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "https://deltaforce.garena.com/en/news/announcement/6JW32E",
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD"
+   ],
+   "verify": false
+  },
+  {
+   "id": "m-sound",
+   "topic": "sound",
+   "title": "How far your sounds carry",
+   "body": [
+    "These distances are without a hearing helmet (one player's test in Operations, January 2026). A helmet with a hearing bonus lets you hear footsteps from farther away. It does not extend attachment and interaction sounds.",
+    "Healing, the rescue beep and the scream of a fracture all carry 29 m, farther than a crouch walk. Heal behind a wall, not in the open. Gunshot range is set per weapon: the MCX LT dropped from 500 m to 350 m in Season 12.",
+    "One player's test: your own check with a friend may differ by a few metres."
+   ],
+   "table": {
+    "head": [
+     "Action",
+     "Heard up to"
+    ],
+    "rows": [
+     [
+      "Run or jump",
+      "50 m"
+     ],
+     [
+      "Standing walk",
+      "34 m"
+     ],
+     [
+      "Healing, eating, painkiller",
+      "29 m"
+     ],
+     [
+      "Rescue beep, fracture scream",
+      "29 m"
+     ],
+     [
+      "Reload",
+      "26 m"
+     ],
+     [
+      "Crouch walk",
+      "19 m"
+     ],
+     [
+      "Standing silent walk",
+      "13 m"
+     ],
+     [
+      "Knife switch, scope toggle, laser on",
+      "about 13 m"
+     ],
+     [
+      "Crawl",
+      "9 m"
+     ],
+     [
+      "Crouch silent walk",
+      "7.5 m"
+     ]
+    ]
+   },
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/01062026/172656723.shtml",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY"
+   ],
+   "verify": false
+  },
+  {
+   "id": "m-heavy-helmets",
+   "topic": "sound",
+   "title": "Heavy helmets that cut your hearing",
+   "body": [
+    "Players call some heavy helmets 自闭头 (closed-off head): the D6 Tactical Helmet (level 4) and the Mask-1 Iron Wall Helmet (level 5). They strongly reduce vision, hearing and movement speed.",
+    "As a carry, wear a lighter helmet so you hear the push. Sound decides fights on this map. Some helmets add about 30 percent hearing with no downside. Unconfirmed: check the helmet stats in game."
+   ],
+   "table": null,
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/04042026/214103268.shtml",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "m-healing",
+   "topic": "health",
+   "title": "Healing and surgery times",
+   "body": [
+    "Each item takes time to use, and every second you are healing you are not shooting. Use the times below to decide who heals while the other one watches.",
+    "Since Season 9 surgery kits first fix the debuffs that lower your maximum health. With pain relief active, med boxes no longer waste durability re-applying it. Only the DEK and tactical surgery times have two sources. Unconfirmed: time the others in game."
+   ],
+   "table": {
+    "head": [
+     "Item",
+     "Treats",
+     "Use time"
+    ],
+    "rows": [
+     [
+      "CAT tourniquet",
+      "Bleeding",
+      "2.5 s"
+     ],
+     [
+      "Elastic bandage",
+      "Bleeding",
+      "3 s"
+     ],
+     [
+      "Potent injector",
+      "Health",
+      "3 s"
+     ],
+     [
+      "Field med box (金包)",
+      "Health",
+      "3.5 s"
+     ],
+     [
+      "Outdoor med box",
+      "Health, pain, wounds",
+      "4 s"
+     ],
+     [
+      "Field first-aid kit",
+      "Health",
+      "6 s"
+     ],
+     [
+      "DEK field surgery kit",
+      "Fracture, red wound",
+      "5 s per body part"
+     ],
+     [
+      "Tactical quick surgery kit",
+      "Fracture, red wound",
+      "7 s per body part"
+     ],
+     [
+      "Simple surgery kit",
+      "Fracture, red wound",
+      "10 s"
+     ],
+     [
+      "DVE painkiller",
+      "Pain",
+      "3 s, lasts 6 min"
+     ]
+    ]
+   },
+   "conf": "medium",
+   "src": [
+    "https://www.18183.com/gonglue/202603/evmhdi4n.html",
+    "https://www.gamersky.com/handbook/202604/2124234.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "m-knock-revive",
+   "topic": "health",
+   "title": "Knocks and revives",
+   "body": [
+    "The first time you are knocked (一倒), a teammate can revive you within a time limit. You get one revive only. If you are knocked again after it (二倒), you die when the timer ends or when an enemy finishes you. So a revived player moves to the back of the squad.",
+    "Since Season 9 the rescue takes longer only after a headshot knock. In Operations only the Desmoulins squad in Polaris Patrol can drag a downed player; normal squads cannot. Stinger revives faster and with more health. Vlinder can revive from a distance with a drone and lengthen downed timers. Rover can lengthen downed time.",
+    "Two players fire at the same moment, and the server decides you went down first: your bullets still in flight are voided, but thrown items still count. The exact rescue timers are not known."
+   ],
+   "table": null,
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/04042026/214103268.shtml",
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+    "https://news.17173.com/content/03242026/112633710.shtml",
+    "https://deltaforce.garena.com/en/news/all/YVRATP"
+   ],
+   "verify": false
+  },
+  {
+   "id": "m-death-safebox",
+   "topic": "economy",
+   "title": "Death loss, safe box and EDC kit",
+   "body": [
+    "Death costs everything you carry except your safe box and your EDC Tool Kit. There is no insurance.",
+    "The base safe box is free and permanent. Bigger boxes from the season pass and season tasks expire when the season ends, together with all trial cards. Sizes reported: 1x2 base, then 2x2, 2x3 and 3x3. Some items cannot go in the safe box: rocket fuel, level 6 .50 BMG and level 7 M903 SLAP rounds, and some season items.",
+    "The EDC Tool Kit (Operations Level 17 and a Portable Tool item) keeps its contents when you die. Its items cannot be taken out during a raid and do not count toward your gear value. Put the single most valuable small item of each raid in the safe box."
+   ],
+   "table": null,
+   "conf": "high",
+   "src": [
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "https://www.gamersky.com/handbook/202604/2124234.shtml",
+    "https://news.17173.com/content/06162026/230708646.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "m-gear-value",
+   "topic": "economy",
+   "title": "Gear value and what counts toward it",
+   "body": [
+    "Each tier asks for a minimum value of the kit you bring (战备值, Entry Loadout Value). Weapons, armour, helmet, rig, backpack and attachments count. Meds and ammo reportedly do not. EDC Tool Kit items officially do not.",
+    "Classified needs 187,500 Tekniq Alloys (Chinese guides: 18.7万). Top Secret needs 600,000 (450,000 was the 2025 value). Not official: the lobby shows the minimum, so read it there.",
+    "Classified kits usually cost from the 187,500 minimum to at most 500,000. About four or five small gold items pay such a kit back."
+   ],
+   "table": null,
+   "conf": "medium",
+   "src": [
+    "https://m.sohu.com/a/983475681_122001004",
+    "https://news.qq.com/rain/a/20260616A01XAM00",
+    "https://news.17173.com/z/lzyd/content/09242025/162048201.shtml",
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+    "https://gamewith.jp/deltaforce/475537",
+    "https://news.17173.com/content/05202026/170403472.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "m-auction",
+   "topic": "economy",
+   "title": "Auction fees and bound items",
+   "body": [
+    "The auction house keeps a fee of about 10 percent of the sale. It rises to 11 or 12 percent when your price is far from the suggested one. You also pay a deposit (保证金); it is not known whether you get it back. Unconfirmed: other rates are reported, so check the fee screen.",
+    "You start with 5 listing slots and get 15 with the Command Center in the Black Site maxed out. Items you bought at the auction and most merchant items are bound and cannot be listed again. Sell white and green items to the merchant and list blue and above. Ammo lists 200 rounds per slot."
+   ],
+   "table": null,
+   "conf": "medium",
+   "src": [
+    "https://www.sohu.com/a/1107089332_122588926",
+    "https://news.17173.com/content/06192026/081800006.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "m-keycards",
+   "topic": "economy",
+   "title": "Keycards: pass cards and room cards",
+   "body": [
+    "Space City has 12 keycards. Three are pass cards that open a way into the core: Western Gate, Employee Passage 2 and Eastern Suspension Bridge. Strong players always carry Western Gate and Employee Passage. Instead of the Eastern Suspension Bridge card, you can now swim in for free.",
+    "The other cards open rooms. In some rooms you can look in before you use the card. Test Range Glass Room and No.3 Dormitory Back Room: through glass. Central Command Room 3F: only in theory, reportedly with Uluru from the 2F room. Test Range Core: only by jumping on the railings. Look first and open only when you see a red item. The big core cards (CEO Office Reception Room, Black Chamber Server Room, Test Range Core) cost the most and open the most contested rooms.",
+    "Prices below are global-server auction prices on 2026-12-02. Cards wear out: 40 durability, and a Top Secret open costs 4, so about 10 opens there and about 20 on Classified. Not confirmed: read the durability bar on your card."
+   ],
+   "table": {
+    "head": [
+     "Card",
+     "Type",
+     "Price (Tekniq Alloys)"
+    ],
+    "rows": [
+     [
+      "CEO Office Reception Room",
+      "Core room",
+      "6,185,965"
+     ],
+     [
+      "Test Range Core",
+      "Core room",
+      "3,367,294"
+     ],
+     [
+      "Black Chamber Server Room",
+      "Core room",
+      "3,346,080"
+     ],
+     [
+      "Eastern Suspension Bridge",
+      "Pass",
+      "2,650,000"
+     ],
+     [
+      "Test Range Data Center",
+      "Room",
+      "1,223,801"
+     ],
+     [
+      "Test Range Glass Room",
+      "Peek first",
+      "1,105,145"
+     ],
+     [
+      "Western Gate",
+      "Pass",
+      "960,000"
+     ],
+     [
+      "Employee Passage 2",
+      "Pass",
+      "925,000"
+     ],
+     [
+      "Assembly Workshop 2F Lab",
+      "Room",
+      "781,447"
+     ],
+     [
+      "No.3 Dormitory Back Room",
+      "Peek first",
+      "688,823"
+     ],
+     [
+      "Central Command Room 3F",
+      "Peek hard",
+      "523,645"
+     ],
+     [
+      "Buoyancy Lab Infirmary",
+      "Room",
+      "339,239"
+     ]
+    ]
+   },
+   "conf": "medium",
+   "src": [
+    "https://deltaforcetools.gg/auction-house/keycards",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://news.17173.com/content/01042026/132118531.shtml",
+    "https://gl.ali213.net/html/2025-11/1717943.html",
+    "https://www.163.com/dy/article/KU07OIVC0537A7PS.html",
+    "https://gamewith.jp/deltaforce/471100"
+   ],
+   "verify": true
+  },
+  {
+   "id": "m-water-sharks",
+   "topic": "movement",
+   "title": "Water and sharks",
+   "body": [
+    "Since Space City 2.0 the water is swimmable. Before that it killed you on contact. Swimming gives new routes, for example from the Launch Area through the water under the Horizontal Test Site and the Dock. Reportedly you can climb out only at landing platforms, and from 牢三 you cannot swim straight into the core (pre-release information).",
+    "Macro Sharks live in the water and are drawn to players who enter it with the Wound debuff. When one grabs you there is a quick-time prompt. Treat bleeding before you swim."
+   ],
+   "table": null,
+   "conf": "high",
+   "src": [
+    "https://mp1st.com/news/delta-force-season-morphosis-update-unleashed-via-patch-1-037-110",
+    "https://ol.3dmgame.com/review/10099.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "m-jammed-core",
+   "topic": "rules",
+   "title": "The jammed core",
+   "body": [
+    "The core is a signal-jamming zone. Inside it you have no minimap and no teammate markers. Call positions by building and floor and keep teammates within sight.",
+    "Since Season 11 you can mark switch points and extraction points inside jamming zones on all maps. If you lose a fight with Hudson's escort squad, go indoors: the escort does not enter buildings."
+   ],
+   "table": null,
+   "conf": "medium",
+   "src": [
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://news.17173.com/content/02092026/130915526.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "m-platforms",
+   "topic": "rules",
+   "title": "Platform differences",
+   "body": [
+    "Mobile players are matched only with mobile players; progress syncs across a linked account. PC and console share Operations lobbies when the console player leaves crossplay open, and a console player on mouse and keyboard is put with PC players.",
+    "Balance differs: Season 11 raised M250 and QJB201 recoil on mobile and lowered M14 recoil on mobile. Build and recoil advice from mobile guides does not transfer to PC, and the other way round. Some Chinese escort clubs serve mobile only."
+   ],
+   "table": null,
+   "conf": "medium",
+   "src": [
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+    "https://deltaforce.garena.com/en/news/announcement/6JW32E",
+    "https://www.bilibili.com/read/cv53340363"
+   ],
+   "verify": false
+  },
+  {
+   "id": "m-loading-plans",
+   "topic": "damage",
+   "title": "Loading Plans (Season 12)",
+   "body": [
+    "From Operations Level 35 you can set the order of rounds in a magazine, for example armour-piercing rounds on top, then a repeating sequence. You can switch plans during a raid from the radial menu.",
+    "For a carry: put high-penetration rounds first so the opening shots break armour, and keep the cheaper rounds for the rest of the magazine."
+   ],
+   "table": null,
+   "conf": "high",
+   "src": [
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY"
+   ],
+   "verify": false
+  },
+  {
+   "id": "m-sniper-spread",
+   "topic": "movement",
+   "title": "Sniper spread when moving (Season 11)",
+   "body": [
+    "Since Season 11, sniper rifles in Operations get a large spread if you move while aiming down sights. Standing still has no spread penalty, and bolt-action rifles recover faster.",
+    "Stop before you take the shot. Strafing peeks with a sniper rifle miss."
+   ],
+   "table": null,
+   "conf": "high",
+   "src": [
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD"
+   ],
+   "verify": false
+  },
+  {
+   "id": "m-flash-stun",
+   "topic": "utility",
+   "title": "Flash and stun damage",
+   "body": [
+    "Since Season 11 flashbangs and stun gadgets do 0.01 damage instead of 1, so they no longer chip health. They only blind or stun. The Morse and Nox flashbangs blind only players who face them. The Nox flash fuse went from 0.4 to 0.6 seconds.",
+    "Deployables thrown past their maximum range now fall with gravity (Season 9). A flash is entry utility, not damage: follow it in at once."
+   ],
+   "table": null,
+   "conf": "high",
+   "src": [
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+    "https://deltaforce.garena.com/en/news/announcement/BBT8MK",
+    "https://deltaforce.garena.com/en/news/all/YVRATP"
+   ],
+   "verify": false
+  },
+  {
+   "id": "m-range",
+   "topic": "settings",
+   "title": "Practice tool: the firing range",
+   "body": [
+    "Open the firing range from the Gunsmith. It has four shooting windows at increasing distance (the fourth set lower for crouched fire), adjustable target distance and health, targets that can wear any helmet and vest, an ammo locker to swap rounds, damage numbers, a melee dummy and every operator.",
+    "Use it to count bullets to kill against each armour tier with your real ammo. Season 12 reportedly brought a new range (靶场 2.0). Its new features are not known yet."
+   ],
+   "table": null,
+   "conf": "medium",
+   "src": [
+    "https://www.taptap.cn/moment/555488055432054519",
+    "https://deltaforce.garena.com/en/news/announcement/XZSNPX"
+   ],
+   "verify": true
+  },
+  {
+   "id": "m-duel",
+   "topic": "settings",
+   "title": "Practice tool: 1v1 Duel and custom rooms",
+   "body": [
+    "Since 2026-10-09 Operations has a 1v1 Duel mode. You choose the operator, bring your own loadout and invite a friend, and it consumes no gear. It is the cheapest real gunfight practice with real armour and ammo.",
+    "Since Season 12 room codes for 1v1, Free Battlefield and Detonation can be shared in chat, and Free Battlefield custom rooms need only 2 players. In Detonation a crouched silent walk makes no sound at all, unlike Operations, so do not train your sound habits there."
+   ],
+   "table": null,
+   "conf": "high",
+   "src": [
+    "https://deltaforce.garena.com/en/news/announcement/6JW32E",
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY"
+   ],
+   "verify": false
+  },
+  {
+   "id": "m-pc-settings",
+   "topic": "settings",
+   "title": "Recommended PC settings",
+   "body": [
+    "Set a high field of view, for example 120 (90 to 120). Turn on auto magnification adaptation so scope zoom scales with your field of view. Set the vertical sensitivity multiplier while aiming to about 1.2 to 1.3, because most guns kick upward.",
+    "Lower shadows, volumetric fog and animation quality to see enemies better. For sound: wired headphones, system spatial audio off, music off, low bass boost. A laser attachment gives a tactical hip-fire stance that helps in close rooms.",
+    "No pro sensitivity numbers are known. These are player recommendations from Chinese guides: test them in the range."
+   ],
+   "table": null,
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/04272026/135204372.shtml",
+    "https://news.17173.com/content/03232026/143523479.shtml"
+   ],
+   "verify": true
+  }
+ ],
+ "operators": [
+  {
+   "id": "op-stinger",
+   "en": "Stinger",
+   "zh": "蜂医",
+   "class": "Support",
+   "kit": [
+    "Hive-Tech Pistol: homing heal and pain relief, 3 charges since Season 11",
+    "Smokescreen: drone lays a smoke line",
+    "Hive-Tech Smoke: shoot it to make a heal zone",
+    "Expertly Rescue: faster revive with more health, clears max-health debuffs in Operations"
+   ],
+   "role": "Keeps the client and the second gunner alive: heals from range, smokes crossings and revives fast.",
+   "carryFit": 5,
+   "why": "Recommended for beginners on Classified and rated top tier. The usual core is one intel operator plus Stinger. Some players prefer Uluru plus Shepherd (May 2026).",
+   "conf": "medium",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml"
+   ]
+  },
+  {
+   "id": "op-hackclaw",
+   "en": "Hackclaw",
+   "zh": "骇爪",
+   "class": "Recon",
+   "kit": [
+    "Signal Decoder: shows up to 6 enemies within 60 m ahead and their trails, 90 s cooldown in Operations",
+    "Flash Drone: flying flash",
+    "Data Knife: melee tool",
+    "Silent Step: quieter crouch and silent walk"
+   ],
+   "role": "Finds the squads around the client before they find you, so the carry chooses every fight.",
+   "carryFit": 5,
+   "why": "The intel half of the usual core. Rated top tier; strong for intel but weak in gunfights.",
+   "conf": "medium",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml"
+   ]
+  },
+  {
+   "id": "op-luna",
+   "en": "Luna",
+   "zh": "露娜",
+   "class": "Recon",
+   "kit": [
+    "Detection Arrow: reveals enemies",
+    "Volt Arrow: electric arrow",
+    "GE2 Frag: grenade strong against armour and limbs",
+    "Enemy Analysis: intel trait"
+   ],
+   "role": "Scouts rooms and corridors with arrows before the client moves in.",
+   "carryFit": 4,
+   "why": "Intel operator that fits the usual core and is rated top tier. Her skills can give away your position.",
+   "conf": "medium",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml"
+   ]
+  },
+  {
+   "id": "op-shepherd",
+   "en": "Shepherd",
+   "zh": "牧羊人",
+   "class": "Engineer",
+   "kit": [
+    "Sonic Paralysis drone: suppresses, lowers enemy fire rate",
+    "Sonic Trap: sticks to surfaces, slows and damages, makes a sound when placed since Season 11, no longer blocks bullets since Season 12",
+    "GE2 Frag: grenade",
+    "Sonic Defense: less explosive damage"
+   ],
+   "role": "Traps the doors around the client's room so every push is heard and slowed.",
+   "carryFit": 4,
+   "why": "Chinese players rate him the best Space City operator, because traps reveal pushes. One English tier list puts him only in B tier.",
+   "conf": "medium",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY"
+   ]
+  },
+  {
+   "id": "op-uluru",
+   "en": "Uluru",
+   "zh": "乌鲁鲁",
+   "class": "Engineer",
+   "kit": [
+    "Loitering Munition: camera-guided cluster missile",
+    "Quickset Cover: instant cover",
+    "Composite Incendiary: fire grenade",
+    "Battle Hardened: resists fracture slow"
+   ],
+   "role": "Clears a held room from outside and builds cover for the client on open ground.",
+   "carryFit": 4,
+   "why": "Called the strongest Space City pair with Shepherd for indoor fights (May 2026). One English tier list rates him B tier. Unconfirmed: try the pair in a raid.",
+   "conf": "low",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list"
+   ],
+   "verify": true
+  },
+  {
+   "id": "op-vlinder",
+   "en": "Vlinder",
+   "zh": "",
+   "class": "Support",
+   "kit": [
+    "Flutter Rescue UAVs: remote revive, 50 health in Operations since Season 11",
+    "Med Drones: healing drones",
+    "Windmill Smoke: steerable smoke",
+    "Bio Scan: lengthens downed and dying timers in Operations"
+   ],
+   "role": "Revives a knocked client from cover without walking into the line of fire.",
+   "carryFit": 4,
+   "why": "A strong second support for protecting a client. Rated A tier on one English list; no Chinese Space City rating.",
+   "conf": "medium",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD"
+   ]
+  },
+  {
+   "id": "op-nox",
+   "en": "Nox",
+   "zh": "无名",
+   "class": "Assault",
+   "kit": [
+    "Silent Assault: lowers your own sound and disrupts recon gadgets, 25 s with one Nox, 15 s with two or three",
+    "Whirlwind Disc: lock-on disc, bleed and slow",
+    "Tactical Flashbang: blinds those facing it",
+    "Deep Trauma: enemy healing reduced"
+   ],
+   "role": "The quiet entry gunner who reaches a held room before the enemy hears him.",
+   "carryFit": 3,
+   "why": "Top tier on the English shop list; Chinese Space City sources do not rate him.",
+   "conf": "medium",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "https://deltaforce.garena.com/en/news/announcement/BBT8MK"
+   ]
+  },
+  {
+   "id": "op-toxik",
+   "en": "Toxik",
+   "zh": "蛊",
+   "class": "Support",
+   "kit": [
+    "Dragonfly Swarm: allies get adrenaline, enemies lose hearing, vision and max health",
+    "Adreno-Boost: handling, less flinch, speed, 20 m range and 25 s since Season 11",
+    "Blinding Gas: vision denial",
+    "Swift Healing: squadmates use consumables faster in Operations"
+   ],
+   "role": "Speeds up the whole squad's healing and blinds the push on the client.",
+   "carryFit": 3,
+   "why": "A tier on the English shop list as a support; not named by Chinese Space City sources.",
+   "conf": "medium",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD"
+   ]
+  },
+  {
+   "id": "op-rover",
+   "en": "Rover",
+   "zh": "",
+   "class": "Support",
+   "kit": [
+    "Man's Best Friend: the dog Clover hunts and marks enemies, detects by sound since Season 12",
+    "Dart Rifle: mist heals allies' injured limbs and lowers enemy max health in Operations",
+    "Irritant smoke: makes enemies cough",
+    "Guard Drive: longer downed time, rescue removes limb injuries"
+   ],
+   "role": "Mixes intel from the dog with limb healing and longer downed time for the client.",
+   "carryFit": 3,
+   "why": "New in Season 11 and adjusted three times since (Operations cooldown cut, then two nerfs); no source rates Rover for carrying yet.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+    "https://deltaforce.garena.com/en/news/announcement/NDXE4K",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "https://deltaforce.garena.com/en/news/announcement/BBT8MK"
+   ]
+  },
+  {
+   "id": "op-morse",
+   "en": "Morse",
+   "zh": "",
+   "class": "Recon",
+   "kit": [
+    "Advanced Sonar Device: detection",
+    "Throwable Jammer: jamming",
+    "Delayed Flashbang: blinds those facing it",
+    "Sonic Sense: Operations trait, better hearing and rough marks on nearby shooters"
+   ],
+   "role": "Hears and marks shooters around the squad, an intel option next to Hackclaw.",
+   "carryFit": 3,
+   "why": "A tier on the English shop list. Sonic Sense is the trait's official name; the shop lists it differently.",
+   "conf": "medium",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://deltaforce.garena.com/en/news/all/YVRATP"
+   ]
+  },
+  {
+   "id": "op-raptor",
+   "en": "Raptor",
+   "zh": "银翼",
+   "class": "Recon",
+   "kit": [
+    "Wing Cam: camera",
+    "Silver Wing drone: marks enemies up to 90 m, EMP",
+    "EMP Grenade: disables gadgets",
+    "Threat Detection: intel trait"
+   ],
+   "role": "Drone intel on the next building before the client crosses open ground.",
+   "carryFit": 3,
+   "why": "A tier on the English shop list as an intel option; no Chinese Space City rating found.",
+   "conf": "medium",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list"
+   ]
+  },
+  {
+   "id": "op-n-two",
+   "en": "N-Two",
+   "zh": "",
+   "class": "Engineer",
+   "kit": [
+    "Frost Launcher: freezing shot",
+    "Cryo-Flask: freeze zone that can freeze doors shut",
+    "Homing Stun Grenade: 40 s cooldown in Operations",
+    "Permafrost: trait"
+   ],
+   "role": "Freezes doors and corridors shut behind the squad to protect the client's flank.",
+   "carryFit": 3,
+   "why": "A tier on the English shop list; door freezing suits Space City corridors, but no Chinese source rates it.",
+   "conf": "medium",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY"
+   ]
+  },
+  {
+   "id": "op-martelo",
+   "en": "Martelo",
+   "zh": "",
+   "class": "Assault",
+   "kit": [
+    "Ariete: shield charge, less frontal damage, heavy strike knocks down",
+    "Smoke Halo: ring of smoke or aimed smokescreen, audible to 50 m",
+    "HE Grenade: explosive",
+    "Guerreira: faster moving and reloading after a down or at low health"
+   ],
+   "role": "Smokes a crossing for the client and charges the first defender behind a shield.",
+   "carryFit": 3,
+   "why": "New in Season 12; no tier list rates Martelo yet.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "https://deltaforce.garena.com/en/news/announcement/XZSNPX"
+   ]
+  },
+  {
+   "id": "op-d-wolf",
+   "en": "D-Wolf",
+   "zh": "红狼",
+   "class": "Assault",
+   "kit": [
+    "Motorized Exoskeleton: sprint boost",
+    "Triple Blaster: explosive grenades, 2 charges in Operations",
+    "Tactical Smoke Grenade: fast smoke",
+    "Tactical Slide: slide"
+   ],
+   "role": "Fast entry gunner with quick smoke to break a line of sight.",
+   "carryFit": 2,
+   "why": "A tier on one English list. Chinese players call him outdated on Space City (May 2026); in 2025 he was rated middle. Unconfirmed: try him in a raid.",
+   "conf": "low",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "op-vyron",
+   "en": "Vyron",
+   "zh": "威龙",
+   "class": "Assault",
+   "kit": [
+    "QLL32 Crouching Tiger: air-burst knockback shell",
+    "Dynamic Propulsion: dash",
+    "Magnetic Bomb: sticky bomb",
+    "Dynamic Auxiliary System: trait"
+   ],
+   "role": "Aggressive entry with explosives; little that protects a client.",
+   "carryFit": 2,
+   "why": "His skills reveal your position on Space City, and Chinese players call him outdated there.",
+   "conf": "low",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "op-sineva",
+   "en": "Sineva",
+   "zh": "深蓝",
+   "class": "Engineer",
+   "kit": [
+    "EOD Set: blast shield with less damage and less armour wear",
+    "Grapple Gun: climb",
+    "Razor Wire Grenade: area denial",
+    "Rear Guard: back shield"
+   ],
+   "role": "Tanky blocker who can wire a corridor behind the squad.",
+   "carryFit": 2,
+   "why": "No source rates Sineva for Space City or for carrying.",
+   "conf": "low",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list"
+   ],
+   "verify": true
+  },
+  {
+   "id": "op-gizmo",
+   "en": "Gizmo",
+   "zh": "比特",
+   "class": "Engineer",
+   "kit": [
+    "T.I.M: net drone",
+    "Crawler Nest: corrosion makes bullets do more damage",
+    "Smoke Mine: slows",
+    "Firewall: barrier"
+   ],
+   "role": "Area control and gadget answers, for example against Hudson's escort vehicle.",
+   "carryFit": 2,
+   "why": "Not rated for carrying. The kit is suggested against Hudson's escort vehicle.",
+   "conf": "low",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://news.17173.com/content/02092026/130915526.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "op-tempest",
+   "en": "Tempest",
+   "zh": "",
+   "class": "Assault",
+   "kit": [
+    "Emergency Evasion Device: recall anchor",
+    "Combat Roll: roll",
+    "Drill Charge: through-wall stun",
+    "Auxiliary Surge Spine: trait"
+   ],
+   "role": "Solo escape artist; nothing in the kit protects a third player.",
+   "carryFit": 1,
+   "why": "Low tier in every source found.",
+   "conf": "low",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list"
+   ],
+   "verify": true
+  }
+ ],
+ "loadouts": [
+  {
+   "id": "lo-knife-run",
+   "name": "Knife run (跑刀)",
+   "budget": "As cheap as the lobby lets you queue. Classified asks for a minimum gear value of 187,500, so in practice this is the minimum-value kit below.",
+   "weapon": "None or the cheapest gun. Pick up the SMGs that AI drop (Bison, UZI).",
+   "ammo": "Whatever the picked-up gun holds.",
+   "armor": "Flight cap and a damaged HMP vest.",
+   "notes": "No backpack, or only a small cheap one. Put loot in a 20-slot chest rig and the safe box, and leave by the bag-drop exit, where the backpack stays behind anyway. Carry the Western Gate and Employee Passage cards in the safe box. Together they cost far more than the kit, and you keep the safe box when you die. Check once that the gate accepts a card from the safe box. Keep each run under about 12 minutes and think in value per minute. Two 9-minute runs at 800,000 each are about the same as one 20-minute run worth 2 million.",
+   "conf": "medium",
+   "src": [
+    "https://wap.gamersky.com/gl/Content-2189686.html",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html"
+   ]
+  },
+  {
+   "id": "lo-min-value",
+   "name": "Minimum-value kit (卡战备)",
+   "budget": "187,500 Tekniq Alloys (18.7万), the Classified minimum. Read the real minimum in the lobby.",
+   "weapon": "KC17 (called the civilian assault gun). Builds start at about 188,000. A cheaper M249 build under 100,000 is also reported.",
+   "ammo": "Level 4.",
+   "armor": "Level 4 armour of 50 to 55 durability, taken from shield or flamethrower AI, was enough (old-map figure). Check your lobby.",
+   "notes": "Green surgery kit and painkillers. The KC17 stays accurate to about 35 to 55 m depending on the build. Four or five small gold items pay this kit back.",
+   "conf": "low",
+   "src": [
+    "https://gamewith.jp/deltaforce/475537",
+    "https://m.sohu.com/a/983475681_122001004",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml",
+    "https://news.17173.com/z/lzyd/content/09242025/162048201.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "lo-fight",
+   "name": "Standard Classified fight kit",
+   "budget": "Typical Classified kits cost up to about 500,000.",
+   "weapon": "A 6.8 rifle such as the M7 for all ranges, or the K416 or AR57 (both buffed in Season 12). The most copied Operations builds on one site are the AUG long-range build and the M7 value build. The KC17 is the cheaper option.",
+   "ammo": "Level 4 as the base, with level 5 armour-piercing rounds for the fights that matter. After a Season 10 nerf the M7 still needed 4 chest or abdomen hits on level 5 heavy armour.",
+   "armor": "There is no known Classified armour standard. Carry ammo that beats what you meet, and avoid the heavy helmets that cut hearing.",
+   "notes": "Newest known tier list, Season 9 (May 2026): Barrett M82A1, AR57 and M7 at the top; K416, AS Val and MP7 next; KC17 a level lower. No Season 12 tier list is known yet. Test your gun in the range each season.",
+   "conf": "medium",
+   "src": [
+    "https://news.17173.com/content/05182026/131228136.shtml",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "https://deltaforcetools.gg/weapon-builds",
+    "https://m.sohu.com/a/983475681_122001004"
+   ]
+  },
+  {
+   "id": "lo-escort",
+   "name": "Escort kit for protecting a client",
+   "budget": "Fight-kit level, up to about 500,000. You spend extra on utility, not on the gun.",
+   "weapon": "Your fight-kit rifle. Play Stinger or an intel operator (Hackclaw, Luna), so the squad has one intel operator plus Stinger.",
+   "ammo": "A Loading Plan with high-penetration rounds on top (Operations Level 35), level 4 and level 5 rounds.",
+   "armor": "Your usual vest and a helmet that does not cut hearing. Armour repair kits.",
+   "notes": "Utility for two: smoke for every open crossing, flashes for entries, tourniquets, injectors and a surgery kit for the client as well as yourself. Pass cards for the routes into the core. Leave space so the best small items can go to the client.",
+   "conf": "medium",
+   "src": [
+    "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "https://news.17173.com/content/10272025/140310375.shtml"
+   ]
+  },
+  {
+   "id": "lo-solo-trios",
+   "name": "Solo-into-trios practice kit (单三)",
+   "budget": "A kit you can afford to lose five times in a row.",
+   "weapon": "KC17 or another cheap rifle you know well.",
+   "ammo": "Level 4, with a few level 5 rounds on top of the magazine.",
+   "armor": "Whatever meets the lobby minimum.",
+   "notes": "Top Chinese escorts use solo into trios as training. The goal is one squad wipe or one clean disengage per raid, not profit.",
+   "conf": "low",
+   "src": [
+    "https://www.bilibili.com/read/cv51060443"
+   ],
+   "verify": true
+  }
+ ],
+ "carry": {
+  "rules": [
+   {
+    "title": "Global server: paying for a carry is punishable",
+    "body": "The official anti-cheat page lists being boosted by cheaters, paying for carry services and illegal teaming as negative behaviour. The penalty is a game-mode ban or an account ban, depending on severity. On the global server, a client who pays you is breaking the rules, and so is the squad that takes the money.",
+    "risk": "high",
+    "src": [
+     "https://www.playdeltaforce.com/en/m/anti-cheat.html"
+    ]
+   },
+   {
+    "title": "Global server: selling services counts as real-money trading",
+    "body": "The same page defines real-money trading as trying to amass and sell accounts, items or services. The penalty is an account ban or a leaderboard ban of up to 10 years, plus rollback of accounts, resources, items and progress. Selling carries for money on the global server falls under this.",
+    "risk": "high",
+    "src": [
+     "https://www.playdeltaforce.com/en/m/anti-cheat.html",
+     "https://deltaforce.garena.com/en/news/announcement/F27QZN"
+    ]
+   },
+   {
+    "title": "Sharing or renting an account",
+    "body": "The global Code of Conduct asks players not to share accounts; penalties hit the account, whoever played on it. Renting out accounts is black-market activity, with resource confiscation and up to a 10-year account ban. A piloted boost, where the booster logs into the client's account, is account sharing.",
+    "risk": "high",
+    "src": [
+     "https://deltaforce.garena.com/en/news/announcement/F27QZN"
+    ]
+   },
+   {
+    "title": "Chinese server: user agreement clause 2.6",
+    "body": "The Tencent agreement forbids giving your account to anyone in any way, including transfer, renting or lending for commercial use such as streaming, recording or paid boosting (代打代练). Penalties go from a warning up to closing the account. The same agreement bans account trading and unauthorised trading of in-game currency and items, and lets Tencent roll back abnormal data, including taking back items transferred to others.",
+    "risk": "high",
+    "src": [
+     "https://jiazhang.qq.com/zk/smallProtocol.html"
+    ]
+   },
+   {
+    "title": "Riding with cheaters (坐挂车)",
+    "body": "If you repeatedly queue in a squad with an account later banned for cheating, you are punished even if you never cheated. Random fill teammates are exempt. Since late November 2025 the penalties include clawback of coins, account suspension and bans of up to 10 years; one player lost 40 million coins. In one week of March 2026 more than 120,000 player-instances were penalised for riding with cheaters and for meeting other squads to hand over loot.",
+    "risk": "high",
+    "src": [
+     "https://news.17173.com/z/lzyd/content/04152024/231703936.shtml",
+     "https://cj.sina.com.cn/articles/view/5617041192/14ecd3f2802001ld3g",
+     "https://news.17173.com/content/03152026/100547914.shtml"
+    ]
+   },
+   {
+    "title": "Cheat escorts: arrests and clawbacks",
+    "body": "In December 2025 Tencent helped police break two cheat-escort cases, with 13 suspects arrested; it was the first cheat-escort studio shut down for this game. A lawyer quoted in the report says cheat escorts risk criminal liability. Cheaters get 10-year and device bans, and clubs promise to repay clients whose items are clawed back, which shows clawbacks happen.",
+    "risk": "high",
+    "src": [
+     "https://cj.sina.com.cn/articles/view/5617041192/14ecd3f2802001ld3g",
+     "https://news.17173.com/content/05112026/233104322.shtml"
+    ]
+   },
+   {
+    "title": "Clean escorting in the same squad",
+    "body": "No known official Chinese text bans a clean escort as such, where everyone plays their own account in the same squad. Promotional posts claim support staff called escorting forbidden, and a lawyer says clean escorts mainly breach the agreement's ban on paid services and account sharing. The global page names paid carries directly. Treat it as a grey zone on the Chinese server and as forbidden for money on the global server.",
+    "risk": "medium",
+    "src": [
+     "https://cj.sina.com.cn/articles/view/5617041192/14ecd3f2802001ld3g",
+     "https://www.playdeltaforce.com/en/m/anti-cheat.html",
+     "https://www.bilibili.com/read/cv53934589"
+    ]
+   },
+   {
+    "title": "Account-safety habits",
+    "body": "Never give or take a password or a QR-code login; proper escorts play in the same squad on their own accounts. Never queue with anyone who might cheat, and never hand loot over by meeting another squad. Do not privately add clients, keep all talk in the team channel, and keep your statistics normal. Pay and get paid only through a platform, with the terms written in the order.",
+    "risk": "low",
+    "src": [
+     "https://www.bilibili.com/read/cv53934589",
+     "https://www.bilibili.com/read/cv51060443",
+     "https://www.bilibili.com/read/cv53340363"
+    ]
+   }
+  ],
+  "market": [
+   {
+    "title": "How the Chinese trade is organised",
+    "body": "A club (俱乐部, usually named XX电竞) takes orders online and sends gunners (打手) to the client (老板). Orders come through platforms such as 比心, 东东, 闲鱼, WeChat mini-programs and KOOK voice servers. The standard squad is two gunners plus the client (双护); one gunner is 单护. Gunners go in front and the client stays behind, sometimes without a gun. 绿护 is a clean escort, 红护 a cheat escort, and 绿演 is a club that advertises as clean but secretly uses cheats.",
+    "src": [
+     "https://cj.sina.com.cn/articles/view/5617041192/14ecd3f2802001ld3g",
+     "https://www.lanjinger.com/d/1765976094303025415"
+    ]
+   },
+   {
+    "title": "Order types",
+    "body": "Trial order (体验单); guaranteed-value order (保底单), written X保Y: pay X yuan, extract at least Y coins; fun order (趣味单) with a special goal such as a named red item; clear-the-map order (清图单); hourly orders; knife-run farming (跑刀单); season safe-box unlock tasks (3x3); and piloted grinding (代肝) by QR login, which breaks the user agreement. The client picks safe extraction (稳撤离) or assault (攻坚) up front.",
+    "src": [
+     "https://www.bilibili.com/read/cv51157013",
+     "https://www.bilibili.com/read/cv53340363"
+    ]
+   },
+   {
+    "title": "Prices with dates",
+    "body": "December 2025 club ads: 100 yuan for 6 million coins, 128 for 4.28 million, 168 for 5.5 million, 238 for 12.88 million. Strong clean gunners earned about 300 to 400 yuan per hour, cheat escorts under 100. 2026 sellers: July, 20 yuan for 1 million, 60 for 4.8 million, 188 for 12 million; August, 120 for 10 million; October (a mobile-only club), 68 for 4.88 million and 99 for 10 million. Coins per yuan roughly doubled from 2025 to 2026. Coins here are Tekniq Alloys (哈夫币).",
+    "src": [
+     "https://cj.sina.com.cn/articles/view/5617041192/14ecd3f2802001ld3g",
+     "https://www.bilibili.com/read/cv51157013",
+     "https://www.bilibili.com/read/cv52031934",
+     "https://www.bilibili.com/read/cv53340363"
+    ]
+   },
+   {
+    "title": "Top Secret is the product, Classified the training ground",
+    "body": "Guaranteed-value orders are advertised almost only for Top Secret Space City and Top Secret Brakkesh. Classified escorts appear only in video titles, at about 9 to 12 yuan (unconfirmed). The community treats a paid Classified escort as unusual. Learn the craft on Classified, where it is cheap; clients pay for Top Secret.",
+    "src": [
+     "https://www.bilibili.com/read/cv51157013",
+     "https://www.bilibili.com/read/cv53340363"
+    ]
+   },
+   {
+    "title": "What clients are promised",
+    "body": "Loot goes to the client first and all of it belongs to the client. A gunner joins within about 5 minutes and keeps the microphone on. A clean order takes about an hour. If the run fails (炸单) the club gives a free replacement run or pays back in coins, and if the publisher claws back items the club pays. One platform refunds in full when keycard rooms are not opened, loot priority is not given or a gunner disconnects, and adds a voucher after three failed extractions in a row.",
+    "src": [
+     "https://www.bilibili.com/read/cv53340363",
+     "https://news.sina.cn/sx/2026-06-04/detail-iniafrtq3660765.d.html",
+     "https://cj.sina.com.cn/articles/view/5617041192/14ecd3f2802001ld3g"
+    ]
+   },
+   {
+    "title": "How clubs test gunners",
+    "body": "The usual test is a live solo or duo raid on Top Secret Space City with a kill target, often streamed; one posted standard is solo, six kills. Tests have got harder, and some now forbid the AWM sniper. One platform ranks gunners in three tiers by kills, rank and KD, checks for cheats, interviews 1v1 and re-tests every three months. Club rules ask gunners to know the exits, play clean, never skip an order and never privately add a client. Some clubs take deposits or skip the test.",
+    "src": [
+     "https://news.sina.cn/sx/2026-06-04/detail-iniafrtq3660765.d.html",
+     "https://www.bilibili.com/read/cv51060443",
+     "https://www.bilibili.com/video/BV1yc4H6KELK"
+    ]
+   },
+   {
+    "title": "Global boosting shops",
+    "body": "Skycoach (checked 2026-12-02): base 5.66 EUR before VAT, plus 4.86 for Normal, 13.77 for Hard and 69.66 for the Easter Egg, 20 to 30 minutes per clear, piloted or self-play. BlazingBoost: Hard plus 10.99 EUR, Easter Egg plus 79.99 EUR, piloted through a VPN or self-play. Prices change with region and time. Piloted runs break both the global rules and the Chinese agreement.",
+    "src": [
+     "https://skycoach.gg/delta-force-hawk-ops-boost/products/space-city-6546",
+     "https://blazingboost.com/delta-force-hawk-ops/space-city-boost"
+    ]
+   },
+   {
+    "title": "How strong players learn, and who teaches",
+    "body": "The order players recommend: knife runs to learn routes, then minimum-value kits on Classified, then fights on Classified, then Top Secret with good gear. Review your own recordings (复盘) and play solo into trios. Chinese creators on bilibili who teach Space City: 慕夏FPS-露娜教官 (2.0 utility lineups), 汉堡包脆薯鼠 (2.0 openings and exits), 北极星跑刀课堂 (knife-run routes), 老飞宇66 (Classified run series), 风笙颂 (Season 12 Space City spots), 杨未满 and 有点硬核电竞-三角洲 (reviews), 秋梦三角洲 (aim). English on YouTube: Caffrey, MarksmanGames, the Delta Force Updates channel, TheGrindrr; BeardGuysBen's map guide is pre-2.0.",
+    "src": [
+     "https://www.bilibili.com/video/BV1m9TyzzEaJ",
+     "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "url": "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+   "title": "S12 Version Patch Notes, Aurora (official, Garena)",
+   "date": "2026-11-10",
+   "note": "Current season; Space City zipline fix, Loading Plans, weapon changes, safe-box expiry."
+  },
+  {
+   "url": "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+   "title": "S11 Reorientation patch notes (official, Garena)",
+   "date": "2026-09-04",
+   "note": "Three switch points, jamming-zone marking, EDC kit, Polaris Patrol, sniper spread, flash damage."
+  },
+  {
+   "url": "https://deltaforce.garena.com/en/news/all/YVRATP",
+   "title": "S9 Echo patch notes (official, Garena)",
+   "date": "2026-04-20",
+   "note": "Equal boss chance, spawn tweaks, headshot rescue time."
+  },
+  {
+   "url": "https://deltaforce.garena.com/en/news/announcement/6JW32E",
+   "title": "Update of 2026-10-09 (official, Garena)",
+   "date": "2026-10-09",
+   "note": "1v1 Duel mode in Operations, mobile recoil changes."
+  },
+  {
+   "url": "https://deltaforce.garena.com/en/news/announcement/XZSNPX",
+   "title": "S12 hotfix (official, Garena)",
+   "date": "2026-11-12",
+   "note": "Martelo Smoke Halo sound range, firing-range fixes."
+  },
+  {
+   "url": "https://deltaforce.garena.com/en/news/announcement/F27QZN",
+   "title": "Code of Conduct (official, Garena)",
+   "date": "2024-12-12",
+   "note": "Account sharing, renting accounts, teaming with cheaters, ban ladder."
+  },
+  {
+   "url": "https://www.playdeltaforce.com/en/m/anti-cheat.html",
+   "title": "Anti-cheat page (official)",
+   "date": "undated, read 2026-12-02",
+   "note": "Paying for carry services listed as punishable; RMT bans up to 10 years."
+  },
+  {
+   "url": "https://jiazhang.qq.com/zk/smallProtocol.html",
+   "title": "腾讯游戏许可及服务协议 (Tencent user agreement)",
+   "date": "undated, read 2026-12-02",
+   "note": "Clause 2.6 bans lending accounts for paid boosting."
+  },
+  {
+   "url": "https://www.gamersky.com/handbook/202604/2124234.shtml",
+   "title": "S9 update notice, Chinese server (official text reprinted)",
+   "date": "2026-04-14",
+   "note": "Boss balance, safe-box season rules, items barred from the safe box."
+  },
+  {
+   "url": "https://mp1st.com/news/delta-force-season-morphosis-update-unleashed-via-patch-1-037-110",
+   "title": "Morphosis patch 1.037.110 notes (official text via mp1st)",
+   "date": "2026-02-02",
+   "note": "Space City 2.0 change list."
+  },
+  {
+   "url": "https://df.qq.com/cp/a20240729directory/",
+   "title": "三角洲行动 map tool (official, Tencent)",
+   "date": "data 2026-10-12",
+   "note": "Official markers for spawns, exits and containers on the reworked map."
+  },
+  {
+   "url": "https://news.17173.com/content/10272025/140310375.shtml",
+   "title": "17173: ammo and armour mechanics range test",
+   "date": "2025-10-27",
+   "note": "Ammo tier against armour tier; pre-2.0 test."
+  },
+  {
+   "url": "https://news.17173.com/content/01062026/172656723.shtml",
+   "title": "17173: how far sounds carry",
+   "date": "2026-01-06",
+   "note": "Single-player sound distance test."
+  },
+  {
+   "url": "https://www.18183.com/gonglue/202603/evmhdi4n.html",
+   "title": "18183: medical items and use times",
+   "date": "2026-03-05",
+   "note": "Healing and surgery times."
+  },
+  {
+   "url": "https://news.17173.com/content/04042026/214103268.shtml",
+   "title": "17173: Delta Force glossary",
+   "date": "2026-04-04",
+   "note": "Knock rules, slang, heavy helmets, ammo tiers."
+  },
+  {
+   "url": "https://news.17173.com/content/05182026/131228136.shtml",
+   "title": "17173: Season 9 weapon tier list",
+   "date": "2026-05-18",
+   "note": "Newest tier list found; no Season 12 list exists in the research."
+  },
+  {
+   "url": "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+   "title": "18183: Space City knife-run guide",
+   "date": "2026-07-26",
+   "note": "Spawns, lobby size, gate reading, knife-run principle."
+  },
+  {
+   "url": "https://wap.gamersky.com/gl/Content-2189686.html",
+   "title": "gamersky: Classified Space City fast knife-run guide",
+   "date": "2026-08-15",
+   "note": "Per-spawn loot routes on the 2.0 map, 12-minute rule."
+  },
+  {
+   "url": "https://news.17173.com/content/02092026/130915526.shtml",
+   "title": "17173: Hudson boss guide",
+   "date": "2026-02-09",
+   "note": "Hudson tells, card, kill window, boss exclusivity."
+  },
+  {
+   "url": "https://news.17173.com/content/03312026/175336038.shtml",
+   "title": "17173: Space City 2.0 opening rushes",
+   "date": "2026-03-31",
+   "note": "Opening timings per spawn on the 2.0 map."
+  },
+  {
+   "url": "https://gamewith.jp/deltaforce/548751",
+   "title": "GameWith JP: Space City opening moves",
+   "date": "updated 2026-11-02",
+   "note": "Maintained per-spawn openings."
+  },
+  {
+   "url": "https://deltaforcetools.gg/auction-house/keycards",
+   "title": "deltaforcetools.gg keycard prices",
+   "date": "2026-12-02",
+   "note": "Global-server auction prices."
+  },
+  {
+   "url": "https://news.17173.com/content/08182025/003601594.shtml",
+   "title": "17173: which Space City keycards pay off",
+   "date": "2025-08-18",
+   "note": "Per-card ratings; old map."
+  },
+  {
+   "url": "https://m.sohu.com/a/983475681_122001004",
+   "title": "sohu: why Classified Space City is the best choice",
+   "date": "2026-02-04",
+   "note": "Gear-value figures 18.7万 (Classified) and 600,000 (Top Secret), kit costs."
+  },
+  {
+   "url": "https://www.sohu.com/a/1107089332_122588926",
+   "title": "sohu: auction price-gap logic",
+   "date": "2026-11-27",
+   "note": "Auction fee about 10 percent."
+  },
+  {
+   "url": "https://skycoach.gg/blog/delta-force-hawk-ops/articles/delta-force-operator-tier-list",
+   "title": "Skycoach operator tier list",
+   "date": "updated 2026-11-16",
+   "note": "Operator kits; ranking is one shop author's opinion, written for Season 10."
+  },
+  {
+   "url": "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml",
+   "title": "17173: a strong Classified Space City player's notes",
+   "date": "2025-07-01",
+   "note": "Operator picks and kit tips for Classified; old map."
+  },
+  {
+   "url": "https://cj.sina.com.cn/articles/view/5617041192/14ecd3f2802001ld3g",
+   "title": "Lanjing Finance report on the escort trade (Sina reprint)",
+   "date": "2025-12-17",
+   "note": "Prices, clean versus cheat escorts, arrests, riding-with-cheaters penalties."
+  },
+  {
+   "url": "https://news.17173.com/content/03152026/100547914.shtml",
+   "title": "17173: weekly security report",
+   "date": "2026-03-15",
+   "note": "Penalties for riding with cheaters and loot transfer."
+  },
+  {
+   "url": "https://news.17173.com/z/lzyd/content/04152024/231703936.shtml",
+   "title": "17173: G.T.I. Security on riding with cheaters",
+   "date": "2024-04-15",
+   "note": "Official rule text; fill teammates exempt."
+  },
+  {
+   "url": "https://www.bilibili.com/read/cv53340363",
+   "title": "bilibili: escort club advertorial",
+   "date": "2026-10-08",
+   "note": "Order types, prices, compensation; promotional."
+  },
+  {
+   "url": "https://news.sina.cn/sx/2026-06-04/detail-iniafrtq3660765.d.html",
+   "title": "Sina: escort platform tiers and compensation",
+   "date": "2026-06-04",
+   "note": "Gunner vetting and refund rules; reads as sponsored."
+  },
+  {
+   "url": "https://skycoach.gg/delta-force-hawk-ops-boost/products/space-city-6546",
+   "title": "Skycoach Space City boost offer",
+   "date": "read 2026-12-02",
+   "note": "Global shop prices; seller claims about level and gear value."
+  },
+  {
+   "url": "https://gamewith.jp/deltaforce/475537",
+   "title": "GameWith JP: Space City overview table",
+   "date": "updated 2026-11-26",
+   "note": "Raid length 30 minutes, unlock levels 18 and 30, entry value 187,500 and 600,000."
+  },
+  {
+   "url": "https://news.17173.com/content/05202026/170403472.shtml",
+   "title": "17173: Top Secret Space City entry rules",
+   "date": "2026-05-20",
+   "note": "Top Secret entry value 600,000 and level limit 30."
+  },
+  {
+   "url": "https://gamewith.jp/deltaforce/471100",
+   "title": "GameWith JP: Space City map guide",
+   "date": "updated 2026-11-26",
+   "note": "Keycard durability 40, Top Secret open costs 4; Hudson arrival at clock 24:00."
+  }
+ ]
+}

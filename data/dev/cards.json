@@ -1,0 +1,30 @@
+[
+ {
+  "id": "c-dev1",
+  "deck": "rules",
+  "stage": 1,
+  "q": "DEV multiple choice?",
+  "a": "Right",
+  "choices": [
+   "Wrong A",
+   "Wrong B",
+   "Wrong C"
+  ],
+  "why": "DEV why",
+  "ref": "",
+  "conf": "low",
+  "verify": false
+ },
+ {
+  "id": "c-dev2",
+  "deck": "mechanics",
+  "stage": 1,
+  "q": "DEV reveal card?",
+  "a": "The answer",
+  "choices": null,
+  "why": "DEV why",
+  "ref": "",
+  "conf": "low",
+  "verify": false
+ }
+]

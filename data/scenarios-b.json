@@ -1,0 +1,2082 @@
+[
+ {
+  "id": "s-1-launch-broken-bridge",
+  "stage": 1,
+  "title": "The launch bridge is broken",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-launch-area",
+   "p:p-pve"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-launch-area",
+   "clock": "at spawn (clock 30:00)",
+   "squad": "You and one teammate",
+   "state": "Cheap scouting kit"
+  },
+  "cue": "You spawn at the Launch Area. The long bridge toward the core is broken this raid, and you can see many AI soldiers on it. Your teammate asks which way to go.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Take the zipline to the Dock and carry on from there",
+    "score": 2,
+    "why": "Since 2.0 a zipline runs from the broken bridge to the Dock. You skip the bridge AI and reach the Dock early."
+   },
+   {
+    "t": "Loot the Horizontal Test Site first, then decide where to go",
+    "score": 1,
+    "why": "Few AI and an antenna spot, so it is safe loot. But you stay at the edge while other squads take the core."
+   },
+   {
+    "t": "Fight your way along the broken bridge",
+    "score": 0,
+    "why": "Old guides say the many bridge AI strip your armour before you meet a player, and you can die there without anyone seeing it."
+   }
+  ],
+  "principle": "p-pve",
+  "takeaway": "Broken launch bridge: do not walk it. Take the zipline to the Dock or play the edge.",
+  "focus": {
+   "x": 0.47,
+   "y": 0.64,
+   "k": 2.4
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-1-bagdrop-counter",
+  "stage": 1,
+  "title": "The bag-drop counter just moved",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-horizontal-test",
+   "exit:ex-bag-drop",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-horizontal-test",
+   "clock": "minute 11 of the raid (clock 19:00)",
+   "squad": "Solo",
+   "state": "No backpack: chest rig, armour and safe box full"
+  },
+  "cue": "You approach the bag-drop exit at the Horizontal Test Site. Two minutes ago the slot counter showed 3. Now it shows 2. You heard no shots on the way.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Stop in cover, check beside the zone, then start the timer",
+    "score": 2,
+    "why": "A falling counter means someone just left by this exit, so it is known to be in use. Old guides put two ambush spots beside the zone: clear them first, or you die 10 seconds from safety with a full rig."
+   },
+   {
+    "t": "Wait at range for another minute and watch whether the count keeps falling",
+    "score": 1,
+    "why": "Safe for now, but the slots are limited and can run out in a crowded raid, and each minute brings more players here."
+   },
+   {
+    "t": "Run straight into the green smoke and start the timer at once",
+    "score": 0,
+    "why": "Someone used the exit seconds ago. Squads arrive early and wait beside the zone, and a player standing in the smoke is the target."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "A counter that just dropped means someone left here: clear the spots beside the zone, then start the timer. Slot numbers come from old-map guides; check them.",
+  "focus": {
+   "x": 0.654,
+   "y": 0.661,
+   "k": 2.8
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-1-which-exit-knife",
+  "stage": 1,
+  "title": "Which exit for a knife run?",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-dock",
+   "exit:ex-bag-drop",
+   "exit:ex-helicopter",
+   "exit:ex-rocket",
+   "exit:ex-executive-elevator",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-dock",
+   "clock": "minute 10 of the raid (clock 20:00)",
+   "squad": "Solo",
+   "state": "No backpack. Rig, armour and safe box full; armour half broken"
+  },
+  "cue": "You looted Centrifuge and left by the 2F back door along the rat path to the Dock. Nobody has pulled a switch yet. This is a regular raid, not Polaris Patrol.",
+  "ask": "Which exit do you take?",
+  "options": [
+   {
+    "t": "The bag-drop exit at the Horizontal Test Site",
+    "score": 2,
+    "why": "A knife run is built for this exit: rig, armour and safe box all leave with you. A 2026 guide times the Centrifuge, Dock and bag-drop run at about 11 minutes."
+   },
+   {
+    "t": "Pull Test Range and Centrifuge, then take the helicopter",
+    "score": 1,
+    "why": "It works, but before minute 15 you need both fixed switches, the pulls are loud, and the core is where the squads are."
+   },
+   {
+    "t": "Go to the Launch bridge and take Operation Ascended",
+    "score": 0,
+    "why": "It opens only about 15 minutes in, then means a 12-minute wait or a 270-second hold against AI waves, on an open platform with broken armour."
+   },
+   {
+    "t": "Ride the garden executive elevator",
+    "score": 0,
+    "why": "That exit exists only in Polaris Patrol raids, for Desmoulins' squad or a player holding the Access Card."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "No backpack means the bag-drop exit. The helicopter is for a backpack worth two switch pulls.",
+  "focus": {
+   "x": 0.55,
+   "y": 0.6,
+   "k": 2.0
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-1-polaris-card",
+  "stage": 3,
+  "title": "You hold Desmoulins' Access Card",
+  "tags": [
+   "spawn:sp-central-command",
+   "area:a-central-garden",
+   "exit:ex-executive-elevator",
+   "exit:ex-helicopter",
+   "exit:ex-bag-drop",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-central-command",
+   "at": "a-central-garden",
+   "clock": "minute 17 of the raid (clock 13:00)",
+   "squad": "You and two teammates",
+   "state": "Polaris Patrol raid; full backpacks"
+  },
+  "cue": "Your squad killed the player-controlled Desmoulins and picked up the Access Card in the mezzanine area. Your backpacks are full. You are now in the Central Garden.",
+  "ask": "Which exit do you take?",
+  "options": [
+   {
+    "t": "Use the card on the garden elevator and leave there",
+    "score": 2,
+    "why": "In Polaris Patrol the Access Card opens the one-way elevator up from the garden and its exit. You keep your backpacks and need no switches. One guide gives card holders a 5-minute countdown: hold it like any exit."
+   },
+   {
+    "t": "Pull two switches and wait for the helicopter to arrive",
+    "score": 1,
+    "why": "You also keep the backpacks, but you add two loud pulls and the busiest exit to a raid you have already won."
+   },
+   {
+    "t": "Walk to the bag-drop exit",
+    "score": 0,
+    "why": "You would leave the full backpacks at the exit. The bag-drop exit is for runs without a backpack."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "In Polaris Patrol, Desmoulins' Access Card opens the garden elevator exit. In a regular raid that exit does not exist.",
+  "focus": {
+   "x": 0.508,
+   "y": 0.54,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-1-sealed-boss-door",
+  "stage": 1,
+  "title": "The Dock boss room is sealed",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-dock",
+   "p:p-pve"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-launch-area",
+   "clock": "at spawn (clock 30:00)",
+   "squad": "You and two teammates",
+   "state": "Cheap scouting kit"
+  },
+  "cue": "You spawn at the Launch Area. Looking toward the Dock you see the boss room on its third floor sealed shut. A teammate asks what that means for this raid.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Note that Hudson is here, and loot as planned",
+    "score": 2,
+    "why": "Hudson and Desmoulins never spawn in the same raid, and a sealed 3F room at spawn means Hudson. His escort patrols outside later, attacks players who attack it or linger near it, and does not enter buildings."
+   },
+   {
+    "t": "Skip the Dock for the whole raid",
+    "score": 1,
+    "why": "You lose the Dock loot. The danger is his escort, which patrols outside buildings later, not the sealed room."
+   },
+   {
+    "t": "Go up to Dock 3F now and try to open the boss room",
+    "score": 0,
+    "why": "It opens only with the gold A-level card from Hudson's escort, which comes out later in the raid. You spend the quiet early minutes at a locked door."
+   }
+  ],
+  "principle": "p-pve",
+  "takeaway": "A sealed Dock 3F boss room at spawn means Hudson, and so no Desmoulins this raid.",
+  "focus": {
+   "x": 0.462,
+   "y": 0.565,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-1-launch-gate-open",
+  "stage": 1,
+  "title": "From Launch: the Western Gate is open",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-launch-area",
+   "area:a-western-gate",
+   "area:a-dock",
+   "p:p-info-first"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-launch-area",
+   "clock": "about 20 seconds after spawn (clock 29:40)",
+   "squad": "You and one teammate",
+   "state": "Cheap scouting kit"
+  },
+  "cue": "Twenty seconds in, you learn that the Western Gate is already open, so the West Gate squad is inside the core. The launch bridge is intact. Your teammate wants to zipline straight to Centrifuge.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Loot the Dock first and listen toward Centrifuge",
+    "score": 2,
+    "why": "An open Western Gate means the West Gate squad is in Centrifuge. A 2026 guide sends Launch to the Dock in that case: loot it while you listen, and go to Centrifuge only when it is quiet."
+   },
+   {
+    "t": "Zipline to Centrifuge anyway and go in from above",
+    "score": 1,
+    "why": "The zipline skips the bridge, but you drop onto the floor above a squad that is already inside and set."
+   },
+   {
+    "t": "Race over the bridge to beat them to the Centrifuge safe",
+    "score": 0,
+    "why": "They swiped seconds ago and are inside. You arrive after them, loud and out of breath, into the room they hold."
+   }
+  ],
+  "principle": "p-info-first",
+  "takeaway": "From Launch, an open Western Gate means Centrifuge is taken: loot the Dock and listen first. How Launch sees the gate is unconfirmed.",
+  "focus": {
+   "x": 0.45,
+   "y": 0.55,
+   "k": 2.2
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-1-switch-count",
+  "stage": 1,
+  "title": "Is there a switch in Black Chamber?",
+  "tags": [
+   "spawn:sp-employee-passage-2",
+   "area:a-black-chamber",
+   "exit:ex-helicopter",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-employee-passage-2",
+   "at": "a-black-chamber",
+   "clock": "minute 12 of the raid (clock 18:00)",
+   "squad": "You and one teammate",
+   "state": "Scouting run; you pulled the Test Range switch"
+  },
+  "cue": "Your teammate says Black Chamber has a switch too and it is closer than Centrifuge. You stand at the Black Chamber door. The map shows no switch marked here.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Go on to Centrifuge for the second switch",
+    "score": 2,
+    "why": "Since S11 a random third switch appears 15 minutes in, in Black Chamber or Buoyancy. Before that only Test Range and Centrifuge exist, and you need both."
+   },
+   {
+    "t": "Wait at Black Chamber until minute 15 in case it appears here",
+    "score": 1,
+    "why": "The third switch appears in Black Chamber or in Buoyancy. You wait three minutes, and it may appear in Buoyancy."
+   },
+   {
+    "t": "Search Black Chamber floor by floor for the switch",
+    "score": 0,
+    "why": "There is no switch here before minute 15. You spend minutes inside a core building for nothing."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "Before minute 15 the helicopter needs Test Range and Centrifuge. From minute 15, any two of three switches.",
+  "focus": {
+   "x": 0.553,
+   "y": 0.475,
+   "k": 2.6
+  },
+  "conf": "high"
+ },
+ {
+  "id": "s-1-c4-sounds",
+  "stage": 1,
+  "title": "C4 and steps near Industrial North",
+  "tags": [
+   "spawn:sp-industrial-1",
+   "area:a-desert",
+   "p:p-info-first"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-1",
+   "at": "a-desert",
+   "clock": "about 40 seconds after spawn (clock 29:20)",
+   "squad": "You and two teammates",
+   "state": "Cheap scouting kit, at the bird nest spot on the sand"
+  },
+  "cue": "You are looting the bird nest spot on the sand near your spawn. C4 goes off to the west, toward Central Command and Employee Passage 2. Then you hear running steps coming your way.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Move away from the steps now and keep listening",
+    "score": 2,
+    "why": "A 2026 guide reads C4 and steps near this spawn as Central Command or EP2 coming for you, and says leave. You learn where they are without paying for it."
+   },
+   {
+    "t": "Take cover at the bird nest and wait for them to show",
+    "score": 1,
+    "why": "You might win from cover, but they come on purpose and know roughly where you are. On a scouting run that fight costs you the raid."
+   },
+   {
+    "t": "Walk toward the explosion to see who set it off",
+    "score": 0,
+    "why": "You walk into a squad that is already moving and loud on purpose, with cheap kit and no plan."
+   }
+  ],
+  "principle": "p-info-first",
+  "takeaway": "C4 and running steps coming your way at Industrial North mean a squad is hunting you: move away and keep listening.",
+  "focus": {
+   "x": 0.64,
+   "y": 0.27,
+   "k": 2.4
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-4-one-sentence-plan",
+  "stage": 4,
+  "title": "The call at spawn",
+  "tags": [
+   "spawn:sp-employee-passage-2",
+   "area:a-employee-passage-2",
+   "p:p-clock"
+  ],
+  "setup": {
+   "spawn": "sp-employee-passage-2",
+   "at": "a-employee-passage-2",
+   "clock": "at spawn (clock 30:00)",
+   "squad": "You lead a trio; one teammate is new to the map",
+   "state": "Budget kits, Employee Passage card, two smokes"
+  },
+  "cue": "You have ten seconds before your squad moves. Since the rework you cross the pipe about 10 seconds in; any later and Central Command gets shots at it. Both teammates wait for your call.",
+  "ask": "Which call do you make?",
+  "options": [
+   {
+    "t": "Card, smoke the pipe, Test Range; out at 800k or minute 12",
+    "score": 2,
+    "why": "Where to, what for and when you leave, in one breath. The pipe is the first danger, so the smoke is part of the plan."
+   },
+   {
+    "t": "Card, smoke the pipe, Test Range, and see how it goes",
+    "score": 1,
+    "why": "The route is right, but nobody knows when to stop. At minute 20 the squad argues about the exit with full bags."
+   },
+   {
+    "t": "Everyone loots what they like; we meet in the core",
+    "score": 0,
+    "why": "Three players, three plans. In the signal-jammed core you lose each other and fight three separate fights."
+   }
+  ],
+  "principle": "p-clock",
+  "takeaway": "At spawn say where you go, what value is enough and when you leave. Obey whichever comes first.",
+  "focus": {
+   "x": 0.592,
+   "y": 0.34,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-4-ceo-temptation",
+  "stage": 4,
+  "title": "Target reached, CEO Office tempting",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-buoyancy",
+   "area:a-ceo-office",
+   "exit:ex-helicopter",
+   "p:p-clock"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-buoyancy",
+   "clock": "minute 13 of the raid (clock 17:00)",
+   "squad": "You lead a trio, everyone healthy",
+   "state": "Plan at spawn: 1M or minute 14, then the switches. Bags now hold about 1M."
+  },
+  "cue": "You have just reached the value you named at spawn. A teammate says the CEO Office sounds quiet and wants to go up for its big safe. There was a fight near the CEO corridor at the start of the raid, nothing since.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Call it: target reached, we go to the switches now",
+    "score": 2,
+    "why": "The target came first, so the plan says leave. Squads in the CEO Office often get trapped, and quiet at minute 13 means squads are looting, not gone."
+   },
+   {
+    "t": "Give the CEO Office two minutes, then leave whatever happens",
+    "score": 1,
+    "why": "Better than open-ended greed, but you carry a full bag into the room squads get locked in, for a safe you did not need."
+   },
+   {
+    "t": "Split: two go up to the CEO Office, you start the switches alone",
+    "score": 0,
+    "why": "Now you have two fights instead of one, nobody to trade a knock, and the full bags spread across the core."
+   }
+  ],
+  "principle": "p-clock",
+  "takeaway": "When the value target is reached, leave. Put the extra room in the next raid's plan.",
+  "focus": {
+   "x": 0.49,
+   "y": 0.44,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-4-pipe-straggler",
+  "stage": 4,
+  "title": "One player is behind at the pipe",
+  "tags": [
+   "spawn:sp-employee-passage-2",
+   "area:a-employee-passage-2",
+   "p:p-stay-together"
+  ],
+  "setup": {
+   "spawn": "sp-employee-passage-2",
+   "at": "a-employee-passage-2",
+   "clock": "about 8 seconds after spawn (clock 29:52)",
+   "squad": "You lead a trio",
+   "state": "Card swiped, door open, one smoke ready"
+  },
+  "cue": "You and one teammate stand at the open door to the pipe. Your third player, new to the map, took a wrong turn in the spawn building and is ten metres behind. Central Command may already be watching the pipe.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Hold the door, call him in, cross all three in one smoke",
+    "score": 2,
+    "why": "A squad crosses a watched gap together or not at all. One smoke covers all three, and nobody is left alone on either side."
+   },
+   {
+    "t": "Send your other teammate back to fetch him",
+    "score": 1,
+    "why": "He gets a guide, but your squad is now in three places, and the seconds you lose let Central Command set up on the pipe."
+   },
+   {
+    "t": "Smoke and cross with two; he can catch up",
+    "score": 0,
+    "why": "Your smoke thins before he crosses. He runs the pipe alone in Central Command's sights, and you are too far away to trade."
+   }
+  ],
+  "principle": "p-stay-together",
+  "takeaway": "Before any crossing, everyone is at the start line. One smoke, one crossing, the whole squad.",
+  "focus": {
+   "x": 0.578,
+   "y": 0.365,
+   "k": 2.7
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-4-centrifuge-push",
+  "stage": 4,
+  "title": "A squad is looting Centrifuge 2F",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-centrifuge",
+   "p:p-entry"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-centrifuge",
+   "clock": "minute 3 of the raid (clock 27:00)",
+   "squad": "You lead a trio, full health",
+   "state": "One grenade or flash each, no smoke left"
+  },
+  "cue": "You are on Centrifuge 1F. Upstairs on 2F at least two players are opening containers. The stairs lead up from the front. Your teammates want to rush before the enemy finishes looting.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Grenade the landing, up as a pair, third holds the 1F door",
+    "score": 2,
+    "why": "Utility first, then two players on the same target so the first knock is traded at once. The third keeps the door you came in by, where a third squad would arrive."
+   },
+   {
+    "t": "Set up on 1F and wait for them to come down to you",
+    "score": 1,
+    "why": "A fair prepared angle, but they can leave by the 2F back door to the rat path, and waiting lets the Launch squad arrive behind you."
+   },
+   {
+    "t": "Run up the stairs one after another before they finish",
+    "score": 0,
+    "why": "They hear you on the stairs and only need to aim at one landing. Each of you arrives alone, so no knock gets traded."
+   }
+  ],
+  "principle": "p-entry",
+  "takeaway": "No push without utility and a partner: throw first, enter as a pair, one player keeps your back.",
+  "focus": {
+   "x": 0.463,
+   "y": 0.482,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-4-trade-the-knock",
+  "stage": 4,
+  "title": "Your entry player goes down",
+  "tags": [
+   "spawn:sp-employee-passage-2",
+   "area:a-test-range",
+   "p:p-entry"
+  ],
+  "setup": {
+   "spawn": "sp-employee-passage-2",
+   "at": "a-test-range",
+   "clock": "minute 2 of the raid (clock 28:00)",
+   "squad": "You lead a trio",
+   "state": "You are two metres behind your entry player"
+  },
+  "cue": "Your first player steps into the Glass Room doorway in Test Range and is knocked by a shot from the left corner inside. You saw the muzzle flash. You have your gun up.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Shoot into the left corner now, then revive",
+    "score": 2,
+    "why": "This is the trade: the shooter still aims at the doorway and you know where he is. Answer within three seconds, then revive."
+   },
+   {
+    "t": "Throw smoke in the doorway and revive him behind it",
+    "score": 1,
+    "why": "Smoke blocks the line, but the shooter is alive two metres away. He can spray through the smoke or wait for you to stand."
+   },
+   {
+    "t": "Step back and call the third player",
+    "score": 0,
+    "why": "The shooter gets time to finish your teammate or move, and the knock goes untraded."
+   }
+  ],
+  "principle": "p-entry",
+  "takeaway": "A knock on your side is answered within three seconds by the partner behind. Kill first, revive second.",
+  "focus": {
+   "x": 0.557,
+   "y": 0.416,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-4-bridge-revive",
+  "stage": 4,
+  "title": "Knocked on the Central Bridge",
+  "tags": [
+   "spawn:sp-dormitory",
+   "area:a-central-bridge",
+   "p:p-cover-moves"
+  ],
+  "setup": {
+   "spawn": "sp-dormitory",
+   "at": "a-central-bridge",
+   "clock": "minute 5 of the raid (clock 25:00)",
+   "squad": "You lead a trio crossing south",
+   "state": "One smoke left in the squad"
+  },
+  "cue": "Halfway across the Central Bridge, your teammate is knocked by a shot from Central Command 2F behind you. He lies in the open. You and the third player are behind cover a few metres ahead.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Smoke the line, suppress the window, revive in the smoke",
+    "score": 2,
+    "why": "No revive in a live line of sight. The smoke breaks the line, the suppression keeps the shooter down, and the revived player goes to the back."
+   },
+   {
+    "t": "Both shoot back at the window and revive when the shooter stops",
+    "score": 1,
+    "why": "You may win it, but the shooter has height and cover, and the downed timer runs while you trade shots."
+   },
+   {
+    "t": "Run back and drag him behind the bridge cover",
+    "score": 0,
+    "why": "In normal raids you cannot drag a downed player; only Desmoulins' squad in Polaris Patrol can. You end up standing in the open beside him."
+   }
+  ],
+  "principle": "p-cover-moves",
+  "takeaway": "Smoke the line, push back the shooter, then revive. Never revive in a line of sight that is still live.",
+  "focus": {
+   "x": 0.512,
+   "y": 0.357,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-4-protect-east-bridge",
+  "stage": 4,
+  "title": "Your protected player wants to go first",
+  "tags": [
+   "spawn:sp-industrial-3",
+   "area:a-east-bridge",
+   "p:p-cover-moves"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-3",
+   "at": "a-east-bridge",
+   "clock": "about 30 seconds after spawn (clock 29:30)",
+   "squad": "You lead a trio; a new player on cheap kit is the teammate you keep alive",
+   "state": "Eastern Suspension Bridge lowered, two smokes"
+  },
+  "cue": "You have lowered the Eastern Suspension Bridge. Players on the Launch side and in the Assembly Room can shoot anyone crossing here. Your new player wants to run across first because he is the fastest.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Smoke both sides, then cross: you, him, the third player",
+    "score": 2,
+    "why": "Both sniper lines are covered, and the protected player crosses in the middle, never first or alone. Whoever waits on the far side meets you, not him."
+   },
+   {
+    "t": "One smoke toward Launch, then all three cross together",
+    "score": 1,
+    "why": "Faster, but the Assembly side stays open and the whole squad stands in one line of fire."
+   },
+   {
+    "t": "Let him go first, since he is the fastest runner",
+    "score": 0,
+    "why": "Speed does not beat a set sniper. He lands on the far side alone, and the first knock hits the player you meant to keep alive."
+   }
+  ],
+  "principle": "p-cover-moves",
+  "takeaway": "The protected player never crosses first or alone. Smoke every line that sees the crossing, then go: leader, protected player, rear guard.",
+  "focus": {
+   "x": 0.628,
+   "y": 0.492,
+   "k": 2.7
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-4-split-to-loot",
+  "stage": 4,
+  "title": "'I'll loot Black Chamber alone'",
+  "tags": [
+   "spawn:sp-industrial-2",
+   "area:a-test-range",
+   "area:a-black-chamber",
+   "p:p-stay-together"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-2",
+   "at": "a-test-range",
+   "clock": "minute 6 of the raid (clock 24:00)",
+   "squad": "You lead a trio",
+   "state": "Test Range half looted"
+  },
+  "cue": "One teammate suggests he runs across to Black Chamber alone and loots it while you two finish Test Range, to save time. Two minutes ago you heard a squad somewhere in the south of the core.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "No split: finish here, then all three move to Black Chamber",
+    "score": 2,
+    "why": "A spread squad fights separate one-against-three fights. Together you trade every knock; the minute saved by splitting is not worth a teammate."
+   },
+   {
+    "t": "Let him go, and follow as soon as Test Range is done",
+    "score": 1,
+    "why": "You catch up in the end, but for that minute he is alone in a building the south squad may already hold."
+   },
+   {
+    "t": "Split all three: everyone takes a building and we meet at the exit",
+    "score": 0,
+    "why": "Three players in three buildings with no markers in the jammed core. Any squad you meet fights one of you at a time."
+   }
+  ],
+  "principle": "p-stay-together",
+  "takeaway": "Stay within one sprint of each other. Time saved by splitting is paid back in untraded knocks.",
+  "focus": {
+   "x": 0.555,
+   "y": 0.445,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-4-spawn-rule-read",
+  "stage": 4,
+  "title": "Two squads seen: where now?",
+  "tags": [
+   "spawn:sp-dormitory",
+   "area:a-western-gate",
+   "area:a-centrifuge",
+   "area:a-dock",
+   "p:p-info-first"
+  ],
+  "setup": {
+   "spawn": "sp-dormitory",
+   "at": "a-western-gate",
+   "clock": "minute 3 of the raid (clock 27:00)",
+   "squad": "You lead a trio",
+   "state": "You beat the West Gate squad at the dorms; a Central Command squad was seen on the bridge"
+  },
+  "cue": "You have now fought the West Gate squad and seen the Central Command squad on the bridge. Nobody has seen the Launch squad. Your teammates ask where to rotate.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Rotate south to Centrifuge and the Dock",
+    "score": 2,
+    "why": "Old spawn rule: of Launch, Central Command and West Gate only two squads spawn. You have seen two, so Launch is probably empty, and the West Gate squad is no longer in Centrifuge."
+   },
+   {
+    "t": "Stay north and loot Central Command once its squad leaves",
+    "score": 1,
+    "why": "Possible, but you stay where the squads are, in the building every squad can reach."
+   },
+   {
+    "t": "Hold the gate and wait for the Launch squad to show",
+    "score": 0,
+    "why": "You wait for a squad that is most likely not in this raid, while others loot the quiet south."
+   }
+  ],
+  "principle": "p-info-first",
+  "takeaway": "Two of Launch, Central Command and West Gate seen means the third is probably empty. Old rule, not confirmed since 2.0.",
+  "focus": {
+   "x": 0.43,
+   "y": 0.47,
+   "k": 2.2
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-4-safe-duty",
+  "stage": 4,
+  "title": "Who opens the Central Command safe?",
+  "tags": [
+   "spawn:sp-central-command",
+   "area:a-central-command",
+   "p:p-loot-security"
+  ],
+  "setup": {
+   "spawn": "sp-central-command",
+   "at": "a-central-command",
+   "clock": "about 30 seconds after spawn (clock 29:30)",
+   "squad": "You lead a trio",
+   "state": "At the Central Command 2F big safe"
+  },
+  "cue": "Your squad reaches the 2F big safe. Industrial North can come over the desert on the east side, and the building can be entered by the front, the west back door and the east 2F window. Everyone wants to open the safe.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "One opens it; one watches the east windows, one the stairs",
+    "score": 2,
+    "why": "Name the cracker and give each watcher one angle: the desert side through the east windows, and the stairs. Searching a safe takes time."
+   },
+   {
+    "t": "One opens it while both others watch the front door",
+    "score": 1,
+    "why": "Two guns on one door and none on the desert side, where Industrial North comes from."
+   },
+   {
+    "t": "Everyone loots the rest of the floor while one opens the safe",
+    "score": 0,
+    "why": "Three players in bags and nobody watching the desert or the stairs: the squad coming over the sand finds you blind."
+   }
+  ],
+  "principle": "p-loot-security",
+  "takeaway": "Before anyone opens a safe, say out loud who loots and who watches which angle.",
+  "focus": {
+   "x": 0.505,
+   "y": 0.28,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-4-third-switch",
+  "stage": 4,
+  "title": "A squad holds the Centrifuge switch",
+  "tags": [
+   "spawn:sp-central-command",
+   "area:a-centrifuge",
+   "exit:ex-helicopter",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-central-command",
+   "at": "a-centrifuge",
+   "clock": "minute 14 of the raid (clock 16:00)",
+   "squad": "You lead a trio",
+   "state": "Test Range switch pulled; full backpacks"
+  },
+  "cue": "You pulled the Test Range switch and reached Centrifuge. A squad holds the stairs up to the Centrifuge switch: you hear them reload and move above you.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Back off into cover and pull the third switch when it appears",
+    "score": 2,
+    "why": "From minute 15 a third switch appears in Black Chamber or Buoyancy, and any two of three open the helicopter. One minute of waiting replaces a fight uphill."
+   },
+   {
+    "t": "Wait outside Centrifuge until they leave, then pull it",
+    "score": 1,
+    "why": "It may work, but they can hold it all raid, and you wait at their door with full bags."
+   },
+   {
+    "t": "Push up the held stairs now and take the switch before minute 15",
+    "score": 0,
+    "why": "You fight up a held staircase with full bags for a switch you will not need a minute from now."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "From minute 15 any two of three switches open the helicopter: never fight up a held staircase for one switch.",
+  "focus": {
+   "x": 0.463,
+   "y": 0.482,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-4-ascension-call",
+  "stage": 4,
+  "title": "Rocket exit with an empty squad",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-launch-area",
+   "exit:ex-rocket",
+   "exit:ex-helicopter",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-launch-area",
+   "clock": "minute 15 of the raid (clock 15:00)",
+   "squad": "You lead a trio",
+   "state": "Backpacks half full; little ammo left; one teammate has no armour"
+  },
+  "cue": "Operation Ascended is now offered on the Launch bridge. Your squad wants the rocket exit. The fast way is a 270-second hold against AI waves with machine-gunners and flamethrowers. One old guide says accepting sends a notice to the whole map.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Skip it and head for the switches and the helicopter",
+    "score": 2,
+    "why": "The hold is a defensive fight that needs ammo, armour and three guns. Choose the exit by what the squad can still do, not by which one is closest."
+   },
+   {
+    "t": "Accept it and wait out the 12-minute countdown in hiding",
+    "score": 1,
+    "why": "No AI fight, but the notice tells squads where you are, and you sit near the platform until about minute 27, beside crates where squads hide."
+   },
+   {
+    "t": "Accept it and start the 270-second hold against the waves now",
+    "score": 0,
+    "why": "The waves eat ammo and armour you do not have, and squads wait by the crates to take the platform from the winner."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "Choose the exit by your squad's state: no ammo and no armour means no rocket hold.",
+  "focus": {
+   "x": 0.439,
+   "y": 0.748,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-pick-the-order",
+  "stage": 5,
+  "title": "A first-time client says 'whatever'",
+  "tags": [
+   "carry:safe",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": null,
+   "at": null,
+   "clock": "before the queue",
+   "squad": "You, a second gunner and the client",
+   "state": "First-time client, cheap kit, never played Space City"
+  },
+  "cue": "The client says: 'Whatever, just make it fun, fight if you want.' You have not yet agreed a value target or the order type.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Make it safe extraction, value target in writing, roles said",
+    "score": 2,
+    "why": "A first-time client gets safe extraction: loot and leave, no needless fights. The target agreed now is what you are measured against, and what any make-up run is based on."
+   },
+   {
+    "t": "Agree a value target now, but decide on fights as they come",
+    "score": 1,
+    "why": "The target is fixed, but deciding as you go turns into a fight you did not need, with a client who does not know the map."
+   },
+   {
+    "t": "Take it as an assault order, since that is what he half asked for",
+    "score": 0,
+    "why": "'Fight if you want' is not an order. A new client dies in core fights, and a dead client is a failed run whatever your kills."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "First-time client: safe extraction, the value target in writing, the roles said out loud before you queue.",
+  "focus": null,
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-pipe-with-client",
+  "stage": 5,
+  "title": "Who crosses the pipe first?",
+  "tags": [
+   "spawn:sp-employee-passage-2",
+   "area:a-employee-passage-2",
+   "carry:safe",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": "sp-employee-passage-2",
+   "at": "a-employee-passage-2",
+   "clock": "about 8 seconds after spawn (clock 29:52)",
+   "squad": "You, a second gunner and the client",
+   "state": "Safe-extraction order; card swiped; two smokes"
+  },
+  "cue": "The pipe to Test Range is the one exposed stretch of your route: you cross about 10 seconds in, and any later Central Command gets shots at it. The client asks who goes first.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Smoke; you first, client in the smoke, partner last",
+    "score": 2,
+    "why": "The client never crosses open ground first or without cover. The lead gunner meets anyone waiting, the client is in the middle, the second gunner closes the back."
+   },
+   {
+    "t": "All three sprint across, no smoke, before they set up",
+    "score": 1,
+    "why": "Often fast enough, but if Central Command is already set you lose the client in the open with no cover at all."
+   },
+   {
+    "t": "The client goes first so both gunners cover him from behind",
+    "score": 0,
+    "why": "Covering from behind cannot stop the first shot. The client becomes the first target on the most exposed stretch of your route."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "Crossings with a client: smoke, lead gunner, client, second gunner. Always in that order.",
+  "focus": {
+   "x": 0.578,
+   "y": 0.365,
+   "k": 2.7
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-park-the-client",
+  "stage": 5,
+  "title": "Where does the client wait?",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-centrifuge",
+   "carry:assault",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-centrifuge",
+   "clock": "minute 3 of the raid (clock 27:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Assault order: the client wants Centrifuge 2F"
+  },
+  "cue": "You have cleared Centrifuge 1F. You hear at least one player moving on 2F, so you must push the stairs. The client stands next to you at the foot of the stairs.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Park him in the cleared side room, then push with your partner",
+    "score": 2,
+    "why": "A cleared room with one way in is the safest place for the client while two guns go up. Tell him exactly when to follow: stay until I call clear."
+   },
+   {
+    "t": "Keep the client right behind you on the stairs as you push",
+    "score": 1,
+    "why": "He is close if you need him, but a grenade on the landing or a spray down the stairs hits him too."
+   },
+   {
+    "t": "Let him wait outside by the front door, ready for a quick escape",
+    "score": 0,
+    "why": "Outside is open ground on the Western Gate and Launch side. Any squad arriving there finds him alone."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "Before a push, park the client in a cleared room with one way in and tell him when to follow.",
+  "focus": {
+   "x": 0.463,
+   "y": 0.482,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-client-loots-first",
+  "stage": 5,
+  "title": "Your partner reaches the safe first",
+  "tags": [
+   "spawn:sp-employee-passage-2",
+   "area:a-test-range",
+   "carry:safe",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": "sp-employee-passage-2",
+   "at": "a-test-range",
+   "clock": "minute 4 of the raid (clock 26:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Safe-extraction order; the Test Range pit is cleared"
+  },
+  "cue": "You cleared the Test Range pit and its big safe. Your partner gunner is already crouched at the safe and says he will crack it fast and hand things over later. The client waits by the stairs.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Stop him: the client opens it, both gunners watch the ways in",
+    "score": 2,
+    "why": "The client loots first and everything taken is his. A gunner in the safe looks like skimming, and platforms list it as a refund reason."
+   },
+   {
+    "t": "Let your partner crack it, as long as he hands it all straight over",
+    "score": 1,
+    "why": "The client still gets the loot, but he watches a gunner in his safe, and nobody holds the second angle."
+   },
+   {
+    "t": "Your partner keeps what he finds; the client gets the next room",
+    "score": 0,
+    "why": "All loot is the client's. Gunners keeping finds is the complaint clients and platforms punish first."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "The client loots first and owns all the loot. Gunners watch the doors.",
+  "focus": {
+   "x": 0.557,
+   "y": 0.416,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-client-knocked",
+  "stage": 5,
+  "title": "The client is down in a doorway",
+  "tags": [
+   "spawn:sp-central-command",
+   "area:a-buoyancy",
+   "carry:safe",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": "sp-central-command",
+   "at": "a-buoyancy",
+   "clock": "minute 3 of the raid (clock 27:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Safe-extraction order; one smoke each"
+  },
+  "cue": "As you reach the Buoyancy door, the client is knocked by a shot from inside. You did not see the shooter. The client lies in the doorway and your partner wants to run in and revive.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Smoke the door, push back the shooter, then revive",
+    "score": 2,
+    "why": "Smoke first, deal with the shooter, revive last. After a revive the next knock is final, so the client then goes to the back."
+   },
+   {
+    "t": "Grenade inside and revive while it goes off",
+    "score": 1,
+    "why": "The grenade may move the shooter, but you revive in his line of sight without knowing where he went."
+   },
+   {
+    "t": "Run in through the door and revive him at once",
+    "score": 0,
+    "why": "The shooter is waiting for exactly that. You get two knocks instead of one, and the client may be finished."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "Client down: smoke, clear or push back the shooter, then revive and put the client at the back.",
+  "focus": {
+   "x": 0.468,
+   "y": 0.425,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-client-wanders",
+  "stage": 5,
+  "title": "The client walks off to a crate",
+  "tags": [
+   "spawn:sp-dormitory",
+   "area:a-dormitory",
+   "carry:safe",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": "sp-dormitory",
+   "at": "a-dormitory",
+   "clock": "about 25 seconds after spawn (clock 29:35)",
+   "squad": "You, a second gunner and the client",
+   "state": "Safe-extraction order; you hold the dorm terrace"
+  },
+  "cue": "You hold the terrace and expect the West Gate squad any moment. The client spots a crate on the open car park south of the dorms and starts walking down to it without a word.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Order him back inside in one line and cover the car park",
+    "score": 2,
+    "why": "Short, clear orders: stop, back inside, wait for my call. The car park is watched by the West Gate squad and snipers, and no crate is worth the order."
+   },
+   {
+    "t": "Let him go, but send your partner down with him",
+    "score": 1,
+    "why": "He gets a guard, but now two of you stand on the open car park, the ground the West Gate squad watches."
+   },
+   {
+    "t": "Keep watching your angle; he will be quick",
+    "score": 0,
+    "why": "A client alone on the car park as West Gate arrives is the easiest kill on the map, and your order dies with him."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "When the client wanders, give one short order and cover him until he is back in cover.",
+  "focus": {
+   "x": 0.33,
+   "y": 0.36,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-loot-after-fight",
+  "stage": 5,
+  "title": "The client runs to the boxes",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-central-garden",
+   "carry:assault",
+   "p:p-reset"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-central-garden",
+   "clock": "minute 6 of the raid (clock 24:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Assault order; you killed two of a squad of three"
+  },
+  "cue": "Two enemy boxes lie in the open garden. The client runs toward them to loot. The gunfire was loud, and the third enemy escaped toward Black Chamber.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Stop him, reset in cover, then bring him to the boxes",
+    "score": 2,
+    "why": "Gunfire brings third squads. Reset first, in cover; then the client loots while both gunners watch."
+   },
+   {
+    "t": "Let him loot fast while both of you watch toward Black Chamber",
+    "score": 1,
+    "why": "You cover the way the survivor ran, but not the squads the noise brings from the other sides, and nobody has healed."
+   },
+   {
+    "t": "Chase the third enemy and let the client loot alone",
+    "score": 0,
+    "why": "The client is alone in the open, and the survivor may lead you into his friends or a fresh squad."
+   }
+  ],
+  "principle": "p-reset",
+  "takeaway": "After a fight, reset in cover first. Then the client loots with two guns watching.",
+  "focus": {
+   "x": 0.508,
+   "y": 0.54,
+   "k": 2.7
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-enemy-escort",
+  "stage": 5,
+  "title": "Another escort squad passes",
+  "tags": [
+   "spawn:sp-industrial-1",
+   "area:a-test-range",
+   "carry:safe",
+   "area:a-central-garden",
+   "p:p-choose-fights"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-1",
+   "at": "a-test-range",
+   "clock": "minute 5 of the raid (clock 25:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Safe-extraction order; the client has half the value target"
+  },
+  "cue": "From the Test Range doorway you see an escort squad crossing the garden toward Black Chamber: two players in heavy kit and a third with no gun. They have not seen you.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Let them pass and finish Test Range quietly",
+    "score": 2,
+    "why": "A safe-extraction order has no kill target. Two geared gunners fight like a real squad, and a fight here puts your client in it."
+   },
+   {
+    "t": "Hold the doorway and fight only if they turn toward you",
+    "score": 1,
+    "why": "Fine as a fallback, but holding the spot they will pass invites the fight you want to avoid."
+   },
+   {
+    "t": "Ambush them: their client is unarmed",
+    "score": 0,
+    "why": "Shooting their client starts a fight with two geared gunners right next to yours. You risk your order for loot nobody paid you to get."
+   }
+  ],
+  "principle": "p-choose-fights",
+  "takeaway": "On a safe-extraction order, a fight you can avoid is a fight you skip, even a good one.",
+  "focus": {
+   "x": 0.53,
+   "y": 0.47,
+   "k": 2.5
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-bagdrop-backpack",
+  "stage": 5,
+  "title": "The value is in the client's backpack",
+  "tags": [
+   "spawn:sp-launch",
+   "area:a-dock",
+   "carry:safe",
+   "exit:ex-bag-drop",
+   "exit:ex-helicopter",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": "sp-launch",
+   "at": "a-dock",
+   "clock": "minute 11 of the raid (clock 19:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Safe-extraction order; planned exit: bag-drop"
+  },
+  "cue": "On the way to the bag-drop exit you check the client's kit. Most of the value sits in his backpack, which stays behind at this exit. His safe box and chest rig have room for nearly all the small high-value items.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Stop in cover and move his best items to safe box and rig",
+    "score": 2,
+    "why": "At this exit the backpack stays. Packing the best small items into the safe box and rig keeps most of the value, and the client knows the rule before the zone."
+   },
+   {
+    "t": "Switch to the helicopter exit so he can keep the whole backpack",
+    "score": 1,
+    "why": "He keeps everything if he survives, but a safe order now takes two switch pulls in the core and the most camped exit."
+   },
+   {
+    "t": "Walk him into the exit and let him sort it out there",
+    "score": 0,
+    "why": "He has to drop the backpack in the zone and loses the value you promised, learning the rule at the worst moment."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "Bag-drop with a client: tell him the backpack stays, and pack his best small items into safe box and rig first.",
+  "focus": {
+   "x": 0.462,
+   "y": 0.565,
+   "k": 2.4
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-two-slots-left",
+  "stage": 5,
+  "title": "Two exit places for three players",
+  "tags": [
+   "spawn:sp-industrial-3",
+   "area:a-horizontal-test",
+   "carry:safe",
+   "exit:ex-bag-drop",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-3",
+   "at": "a-horizontal-test",
+   "clock": "minute 12 of the raid (clock 18:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Knife-run order: nobody carries a backpack"
+  },
+  "cue": "You reach the bag-drop exit. The counter shows 2 places left and your squad is three. You checked the hiding spots beside the zone and found nobody.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Client and second gunner go; you watch, then leave another way",
+    "score": 2,
+    "why": "The client goes into the exit first with a gun beside him, and you watch until they are gone. The gunner who stays pays the risk, not the client."
+   },
+   {
+    "t": "The client takes a place alone; both gunners leave by another exit",
+    "score": 1,
+    "why": "The client leaves, but he stands in the zone for the timer with nobody watching his back."
+   },
+   {
+    "t": "Both gunners go first to check the far side; the client waits",
+    "score": 0,
+    "why": "The paid player waits alone at a known camping spot for a place that may never come."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "When exit places are short, the client takes the first one, with a gunner watching. Check the slot count in game.",
+  "focus": {
+   "x": 0.654,
+   "y": 0.661,
+   "k": 2.8
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-5-heli-boarding",
+  "stage": 5,
+  "title": "The client wants to stand on the pad",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-launch-bridge",
+   "carry:safe",
+   "exit:ex-helicopter",
+   "p:p-exit-protocol"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-launch-bridge",
+   "clock": "minute 19 of the raid (clock 11:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Helicopter countdown running; camping spots cleared"
+  },
+  "cue": "You cleared the grass, the pipe and the truck spots around the helicopter exit and are hiding nearby. The client wants to stand on the pad now so he is sure to make it.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Keep him hidden; at the end he steps in first, you watch",
+    "score": 2,
+    "why": "Nobody waits on the open pad. In the last seconds the client steps in first while a gunner watches until the countdown ends."
+   },
+   {
+    "t": "He waits on the pad with both gunners guarding him",
+    "score": 1,
+    "why": "He makes it if nobody comes, but three players on the pad are what every squad that heard the switches is looking for."
+   },
+   {
+    "t": "Gunners step in first, then wave the client in",
+    "score": 0,
+    "why": "The client ends up last, alone in the open while you are already in. The paid player is never the last one out."
+   }
+  ],
+  "principle": "p-exit-protocol",
+  "takeaway": "At the exit, hide until the end. Then the client goes in first and a gunner watches until the countdown ends.",
+  "focus": {
+   "x": 0.533,
+   "y": 0.556,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-failed-run",
+  "stage": 5,
+  "title": "The client died. What do you owe?",
+  "tags": [
+   "carry:after",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": null,
+   "at": null,
+   "clock": "after the raid",
+   "squad": "You, a second gunner and the client",
+   "state": "Paid order with a value target agreed in writing; the client died at minute 9"
+  },
+  "cue": "A third squad caught the client while you two were fighting at Buoyancy. He lost his kit and nothing was extracted. He asks what happens now.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Say it failed and give what the order promises for a failure",
+    "score": 2,
+    "why": "A dead client is a failed order. Clean escorts own it and deliver what was written: a free replacement run or the agreed compensation."
+   },
+   {
+    "t": "Apologise and offer him a discount on his next order",
+    "score": 1,
+    "why": "Polite, but it swaps the terms you agreed for a new sale. The client expects what the order says."
+   },
+   {
+    "t": "Explain it was bad luck and the third squad's fault, so nothing is owed",
+    "score": 0,
+    "why": "Escort norms count a dead client as a failed run. Refusing the agreed make-up loses the client, and platforms pay him back anyway."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "When a paid run fails, say so and deliver what the order promised: a replacement run or the agreed compensation.",
+  "focus": null,
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-account-offer",
+  "stage": 5,
+  "title": "The client offers his login",
+  "tags": [
+   "carry:rules",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": null,
+   "at": null,
+   "clock": "before the queue",
+   "squad": "You and a new client",
+   "state": "The client is busy tonight and wants the run done anyway"
+  },
+  "cue": "The client offers to send you his login so you can run Space City on his account while he is away. He says other boosters do it all the time and he will pay extra.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Refuse; offer the run in one squad, each on his own account",
+    "score": 2,
+    "why": "Proper escorts play in the same squad on their own logins. Using his account is account sharing, which both publishers punish. On the global server paying for carries is itself on the punishable list."
+   },
+   {
+    "t": "Refuse and tell him to find another booster",
+    "score": 1,
+    "why": "You stay inside the rules, but you lose a client you could have served the legal way."
+   },
+   {
+    "t": "Take the login, but only for one quick run",
+    "score": 0,
+    "why": "One run is still account sharing. Tencent's agreement and Garena's rules ban it, with penalties up to a 10-year ban, and his account carries the risk."
+   },
+   {
+    "t": "Farm on your account and hand him the loot in a raid",
+    "score": 0,
+    "why": "Meeting to hand over loot is resource transfer. In one week of March 2026 the CN server issued over 120,000 penalties for it and for riding with cheaters."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "Never play on a client's account. Escort in the same squad, each on his own login, and know your server's rule on paid carries.",
+  "focus": null,
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-cheater-partner",
+  "stage": 5,
+  "title": "Your new partner 'has tech'",
+  "tags": [
+   "carry:rules",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": null,
+   "at": null,
+   "clock": "before the queue",
+   "squad": "You, a club gunner you have not met, and the client",
+   "state": "Club order dispatched tonight"
+  },
+  "cue": "The club pairs you with a second gunner. In private voice he tells you he 'has tech' and will keep his kills low so nobody notices. He says the run will go three times faster.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Refuse to queue with him and ask the club for a clean gunner",
+    "score": 2,
+    "why": "Queueing with a cheater makes you and the client cheater-riders, and both publishers punish the riders, not only the cheater. A clean squad keeps all talk in the team channel."
+   },
+   {
+    "t": "Turn him down and run it as a one-gunner escort (单护) yourself",
+    "score": 1,
+    "why": "Clean, but one gunner guards the client less well than two. Tell the club and the client before you queue, so the order says 单护."
+   },
+   {
+    "t": "Queue this once, but report him to the club right after the run",
+    "score": 0,
+    "why": "Reporting afterwards undoes nothing: the penalty for teaming with a cheater falls on everyone who queued with him, you and the client included."
+   },
+   {
+    "t": "Queue with him anyway; his cheats are his risk, not yours",
+    "score": 0,
+    "why": "Riding with a cheater is punished on both servers: warnings, clawed-back loot, and since late 2025 on the CN server bans of up to 10 years."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "Never queue with a cheater, for speed or for money. The penalty reaches everyone in the squad.",
+  "focus": null,
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-value-vs-clock",
+  "stage": 5,
+  "title": "60 percent of the target at leave-by time",
+  "tags": [
+   "spawn:sp-industrial-1",
+   "area:a-buoyancy",
+   "carry:safe",
+   "area:a-ceo-office",
+   "p:p-clock"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-1",
+   "at": "a-buoyancy",
+   "clock": "minute 17 of the raid (clock 13:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Guaranteed-value order; leave-by minute 18 agreed; client has about 60 percent of the target"
+  },
+  "cue": "The client wants to go up to the CEO Office for its big safe to close the gap. A minute ago you heard a squad moving around Black Chamber.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Leave on time, name the gap, make it up next raid",
+    "score": 2,
+    "why": "Most late deaths are greed. A live client with 60 percent is an order you can still complete in the next raid; a dead client extracts nothing."
+   },
+   {
+    "t": "One more room on the way to the exit, hard stop at minute 19",
+    "score": 1,
+    "why": "Some extra value at small risk, but you break the leave-by you agreed, and the exit fills up each minute."
+   },
+   {
+    "t": "Go up to the CEO Office for the safe",
+    "score": 0,
+    "why": "Squads that go up there often get trapped, and a squad was heard next door. A dead client turns 60 percent into nothing."
+   }
+  ],
+  "principle": "p-clock",
+  "takeaway": "Value target against the clock: the clock wins. Close the gap in the next raid, never in the CEO Office.",
+  "focus": {
+   "x": 0.49,
+   "y": 0.44,
+   "k": 2.6
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-east-bridge-jump",
+  "stage": 5,
+  "title": "The client wants to jump first",
+  "tags": [
+   "spawn:sp-industrial-3",
+   "area:a-east-bridge",
+   "carry:assault",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-3",
+   "at": "a-east-bridge",
+   "clock": "about 40 seconds after spawn (clock 29:20)",
+   "squad": "You, a second gunner and the client",
+   "state": "Assault order; East Bridge lowered and crossed in smoke"
+  },
+  "cue": "You crossed the Eastern Suspension Bridge in smoke. The way down into the core is a drop that breaks legs if you jump straight down. The client wants to jump first to get out of the open.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "You go down first by the fence and box; he follows the same way",
+    "score": 2,
+    "why": "Gunner first, client second, and the drop done the safe way: onto the fence, then the box. A 2026 guide also suggests a sedative before the jump."
+   },
+   {
+    "t": "Let him jump straight down and fix his leg with a surgery kit after",
+    "score": 1,
+    "why": "He lives, but a fracture scream carries about 29 metres and surgery takes 5 to 10 seconds, in the open beside Black Chamber."
+   },
+   {
+    "t": "Let him go first any way he likes; you follow behind him",
+    "score": 0,
+    "why": "First down means first seen: EP2 aims at Black Chamber from Test Range at this time, and a client with a broken leg cannot run."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "The client never lands first. Gunner down first, then show the client the safe drop.",
+  "focus": {
+   "x": 0.628,
+   "y": 0.492,
+   "k": 2.7
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-finish-the-knocks",
+  "stage": 5,
+  "title": "Two knocked in your doorway",
+  "tags": [
+   "spawn:sp-employee-passage-2",
+   "area:a-test-range",
+   "carry:safe",
+   "p:p-reset"
+  ],
+  "setup": {
+   "spawn": "sp-employee-passage-2",
+   "at": "a-test-range",
+   "clock": "minute 6 of the raid (clock 24:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Safe-extraction order; the client is parked in the cleared side room"
+  },
+  "cue": "A trio pushed the room you hold in the Test Range. You and your partner knocked two of them in the doorway. The third ran back down the corridor, and the two knocked players are crawling after him.",
+  "ask": "What do you do in the next five seconds?",
+  "options": [
+   {
+    "t": "Finish both knocked players, then hold the door again",
+    "score": 2,
+    "why": "A knocked player can be revived, and then the fight is three against two again. Finishing takes seconds and you never leave the room or the client."
+   },
+   {
+    "t": "Stay behind cover and wait; nobody can reach the client",
+    "score": 0,
+    "why": "Waiting hands the third player two revives, and the shots have already told other squads where you are. The quiet choice makes the next push stronger."
+   },
+   {
+    "t": "Chase the third player down the corridor with your partner",
+    "score": 0,
+    "why": "Both guns leave the client, the knocked players get up behind you, and the runner is waiting at a corner he chose."
+   },
+   {
+    "t": "Throw a grenade at the doorway from cover",
+    "score": 1,
+    "why": "It can finish them without showing yourself, but it is slower and less sure than bullets, and you may want that grenade for the next push."
+   }
+  ],
+  "principle": "p-reset",
+  "takeaway": "A fight is over when the knocked players are finished, not when they fall. Finish, hold, reset; never chase.",
+  "focus": {
+   "x": 0.557,
+   "y": 0.416,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-nobody-pulled",
+  "stage": 5,
+  "title": "Late raid, no exit open",
+  "tags": [
+   "spawn:sp-dormitory",
+   "area:a-buoyancy",
+   "area:a-centrifuge",
+   "exit:ex-helicopter",
+   "carry:safe",
+   "p:p-clock"
+  ],
+  "setup": {
+   "spawn": "sp-dormitory",
+   "at": "a-buoyancy",
+   "clock": "about 9 minutes left on the raid clock (clock 9:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Value target reached; the client carries a full backpack he wants to keep"
+  },
+  "cue": "You have pulled no switch, and nothing you heard says another squad has. The core has been quiet for minutes. The client asks to stay in the cleared room until someone else opens the helicopter exit.",
+  "ask": "What do you call?",
+  "options": [
+   {
+    "t": "Go together and pull two switches yourselves",
+    "score": 2,
+    "why": "Every exit on this map needs a condition. If nobody has met it, waiting only shortens the time left to meet it yourselves."
+   },
+   {
+    "t": "Wait in the cleared room and listen for the helicopter",
+    "score": 0,
+    "why": "If no squad pulls, no helicopter comes and all three of you are still inside when the raid ends. Hoping another squad does the work is not a plan."
+   },
+   {
+    "t": "Send your partner alone to pull while you guard the client",
+    "score": 1,
+    "why": "The client stays still, but a lone puller has nobody on the door, and you split the two guns for the most dangerous minutes of the raid."
+   },
+   {
+    "t": "Give up the backpack and run for the bag-drop exit",
+    "score": 0,
+    "why": "Late in a raid its places may be gone (a 2026 guide), and the backpack holds the value the client paid for."
+   }
+  ],
+  "principle": "p-clock",
+  "takeaway": "Nobody owes you an exit. If its condition is not met with ten minutes left, go and meet it yourself.",
+  "focus": {
+   "x": 0.468,
+   "y": 0.46,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-looter-on-the-route",
+  "stage": 5,
+  "title": "A looter at the door you need",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-centrifuge",
+   "carry:safe",
+   "p:p-choose-fights"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-centrifuge",
+   "clock": "minute 8 of the raid (clock 22:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Safe-extraction order; your way out is the 2F back door to the rat path"
+  },
+  "cue": "A lone player is searching a container right beside the 2F back door, with his back to you. He has not noticed you. The client is behind you on the stairs, and you hear no other steps.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Shoot him now, both gunners at once, then move on",
+    "score": 2,
+    "why": "This is a fight you chose: your angle, two guns on one back, the client behind cover. It removes the one player who would otherwise be behind you on the way out."
+   },
+   {
+    "t": "Walk the client past him while he is in the container",
+    "score": 0,
+    "why": "You pass within arm's reach of an armed player. When he looks up, his first shot goes into the middle of a line of three, where the client is."
+   },
+   {
+    "t": "Wait on the stairs until he has gone",
+    "score": 1,
+    "why": "It can work, but it burns clock, you do not know which way he will walk, and a solo who meets you face to face later shoots first."
+   }
+  ],
+  "principle": "p-choose-fights",
+  "takeaway": "Skip fights you can avoid. An enemy on the route you must take is not one of them: take him from the angle you hold, before he picks the moment.",
+  "focus": {
+   "x": 0.463,
+   "y": 0.482,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-buoyancy-after-rush",
+  "stage": 5,
+  "title": "Race to Buoyancy with a client?",
+  "tags": [
+   "spawn:sp-central-command",
+   "area:a-central-command",
+   "area:a-buoyancy",
+   "carry:safe",
+   "p:p-timing"
+  ],
+  "setup": {
+   "spawn": "sp-central-command",
+   "at": "a-central-command",
+   "clock": "about 20 seconds after spawn (clock 29:40)",
+   "squad": "You, a second gunner and the client",
+   "state": "Safe-extraction order; plan: the 2F big safe, then Buoyancy"
+  },
+  "cue": "You are on Central Command 2F by the big safe. Your partner wants to skip the safe, take the balcony zipline now and reach the Buoyancy door first. The client has never been in the core.",
+  "ask": "What do you call?",
+  "options": [
+   {
+    "t": "Open the safe with the client first, then go in after the rush",
+    "score": 2,
+    "why": "The Central Command and West Gate squads meet at the Buoyancy door about 40 seconds in. You arrive after that fight, not in it, with the client behind you."
+   },
+   {
+    "t": "Zipline now, but wait in cover outside Buoyancy until it is quiet",
+    "score": 1,
+    "why": "You stay out of the door fight, but the client waits in the jammed core next to two squads that are shooting."
+   },
+   {
+    "t": "Zipline now and race the West Gate squad to the Buoyancy door",
+    "score": 0,
+    "why": "You meet them at the door at about 29:20, in the core building that is hardest to leave, with a client who does not know the map."
+   }
+  ],
+  "principle": "p-timing",
+  "takeaway": "With a client, know who reaches each door in the first minute, and arrive after them, not with them.",
+  "focus": {
+   "x": 0.49,
+   "y": 0.35,
+   "k": 2.2
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-2-ceo-corridor-rush",
+  "stage": 2,
+  "title": "Fifteen seconds before the CEO rush",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-buoyancy",
+   "area:a-ceo-office",
+   "p:p-timing"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-buoyancy",
+   "clock": "about 55 seconds after spawn (clock 29:05)",
+   "squad": "Trio, you lead",
+   "state": "Budget kit, one smoke, one flash"
+  },
+  "cue": "You came in by the Western Gate and up through the Buoyancy Lab. The stairs ahead lead to the CEO Office corridor. You hear nothing yet.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Hold the top of the Buoyancy stairs, aimed at the corridor",
+    "score": 2,
+    "why": "One 2026 video: squads from four spawns can reach that corridor at about 28:50. You are set before then, and whoever arrives walks into your angle."
+   },
+   {
+    "t": "Run up now to be first into the CEO Office",
+    "score": 0,
+    "why": "You reach the open corridor at the same moment as up to three squads, with a budget kit. Luck decides that fight, not your angle."
+   },
+   {
+    "t": "Loot the Buoyancy Lab and go up after the shooting",
+    "score": 1,
+    "why": "Playable: you skip the rush and can third-party later. But you give up a ready angle and let others decide when you meet."
+   }
+  ],
+  "principle": "p-timing",
+  "takeaway": "Several spawns reach the CEO corridor at about the same time, a little over a minute in. Be set on an angle before then, or come later from the side.",
+  "focus": {
+   "x": 0.49,
+   "y": 0.44,
+   "k": 2.8
+  },
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "s-2-run-vs-crouch",
+  "stage": 2,
+  "title": "Running steps above you",
+  "tags": [
+   "area:a-buoyancy",
+   "p:p-info-first"
+  ],
+  "setup": {
+   "spawn": null,
+   "at": "a-buoyancy",
+   "clock": "minute 5 of the raid (clock 25:00)",
+   "squad": "Duo",
+   "state": "Budget kit, both crouch-walking"
+  },
+  "cue": "You and your partner crouch-walk through the Buoyancy Lab. Running steps come from the floor above and get closer to the stairs.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Stop and both aim at the stairs they must come down",
+    "score": 2,
+    "why": "A run carries about 50 m and a crouch walk about 19 m. They are loud and you are much quieter, so you shoot first from a set angle."
+   },
+   {
+    "t": "Sprint out before they reach the stairs",
+    "score": 0,
+    "why": "A run is heard from about 50 m. You tell them and every squad nearby where you are."
+   },
+   {
+    "t": "Keep crouch-walking and finish the room",
+    "score": 1,
+    "why": "They may not hear you, but your eyes are on containers and they choose where you meet."
+   }
+  ],
+  "principle": "p-info-first",
+  "takeaway": "When they run and you creep, you know more than they do: stop, aim where they must appear, and let them come.",
+  "focus": {
+   "x": 0.468,
+   "y": 0.425,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-heal-behind-wall",
+  "stage": 3,
+  "title": "A med kit behind the wall",
+  "tags": [
+   "area:a-test-range",
+   "p:p-choose-fights"
+  ],
+  "setup": {
+   "spawn": null,
+   "at": "a-test-range",
+   "clock": "minute 3 of the raid (clock 27:00)",
+   "squad": "Duo",
+   "state": "Full kit, one flash each, both at full health"
+  },
+  "cue": "You finished one player of a duo in the Test Range. The other ran into the next room. Seconds later you hear a med kit being used behind the wall, about 15 metres away.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Flash the doorway and push with your partner now",
+    "score": 2,
+    "why": "Healing is heard from about 29 m and a surgery takes about 5 seconds per body part. He cannot shoot while he heals, so a flash and a partner make this a fight you chose."
+   },
+   {
+    "t": "Hold the doorway and wait for him to come out",
+    "score": 1,
+    "why": "Safe, but he heals to full and picks the moment. You lose the window his healing gave you."
+   },
+   {
+    "t": "Loot the body first, then deal with him",
+    "score": 0,
+    "why": "You go blind in the bag ten metres from a live enemy who is about to be healthy."
+   }
+  ],
+  "principle": "p-choose-fights",
+  "takeaway": "Healing is heard from about 29 m and takes seconds. An enemy you hear healing is busy: push him with utility and a partner.",
+  "focus": {
+   "x": 0.557,
+   "y": 0.416,
+   "k": 3.0
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-3-black-chamber-mirror",
+  "stage": 3,
+  "title": "Landing at the Black Chamber at 29:18",
+  "tags": [
+   "spawn:sp-industrial-3",
+   "area:a-black-chamber",
+   "area:a-test-range",
+   "p:p-timing"
+  ],
+  "setup": {
+   "spawn": "sp-industrial-3",
+   "at": "a-black-chamber",
+   "clock": "about 50 seconds after spawn (clock 29:10)",
+   "squad": "Trio, you lead",
+   "state": "Full kit, one smoke, two flashes; you crossed the East Bridge in smoke"
+  },
+  "cue": "You dropped into the core by the Black Chamber. The stairs are ahead. You have not seen or heard the Employee Passage 2 squad.",
+  "ask": "What do you call?",
+  "options": [
+   {
+    "t": "Stay off the stairs, hold cover here and aim at them",
+    "score": 2,
+    "why": "They are probably set first. Do not walk onto their angle: hold your side and let them come down into yours."
+   },
+   {
+    "t": "Run up the stairs now to reach the top first",
+    "score": 0,
+    "why": "Employee Passage 2 crosses its pipe at about 29:50 and can aim at these stairs from the Test Range slope boxes by about 29:15. You walk into a prepared angle, one by one."
+   },
+   {
+    "t": "Smoke toward the Test Range slope, then go up",
+    "score": 1,
+    "why": "Smoke blocks the pre-aim, but you still meet a set squad at the top inside the smoke."
+   }
+  ],
+  "principle": "p-timing",
+  "takeaway": "If the other squad can be set on a choke before you, do not walk onto it. Hold your side and make them come to you.",
+  "focus": {
+   "x": 0.553,
+   "y": 0.475,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-uav-revive",
+  "stage": 5,
+  "title": "The client is down in the open",
+  "tags": [
+   "area:a-central-garden",
+   "carry:safe",
+   "p:p-client-first"
+  ],
+  "setup": {
+   "spawn": null,
+   "at": "a-central-garden",
+   "clock": "minute 9 of the raid (clock 21:00)",
+   "squad": "You on Vlinder, a second gunner and the client",
+   "state": "Safe-extraction order; Flutter Rescue UAV ready; one smoke"
+  },
+  "cue": "The client is knocked in the open garden by a shot from Black Chamber 2F. He lies 20 metres from your cover. The shooter is still there, and your partner is pinned behind a container. Normal squads cannot drag a knocked player.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Smoke the line, then revive him with the UAV from cover",
+    "score": 2,
+    "why": "Since S11 the UAV revives from range with 50 HP. Smoke hides the client while he gets up, and nobody steps into the line."
+   },
+   {
+    "t": "Smoke the line, then run out and revive him by hand",
+    "score": 1,
+    "why": "Smoke helps, but you stand in the open for the whole revive while the shooter can still fire into the smoke."
+   },
+   {
+    "t": "Run out now and revive him by hand",
+    "score": 0,
+    "why": "The shooter still has the line. You become the second knock and the order fails."
+   }
+  ],
+  "principle": "p-client-first",
+  "takeaway": "With a remote revive in the squad, nobody walks into a live line: smoke, revive from cover, then move the client behind cover.",
+  "focus": {
+   "x": 0.508,
+   "y": 0.54,
+   "k": 2.8
+  },
+  "conf": "medium"
+ },
+ {
+  "id": "s-5-ceo-vent-exit",
+  "stage": 5,
+  "title": "Steps at the CEO Office door",
+  "tags": [
+   "spawn:sp-western-gate",
+   "area:a-ceo-office",
+   "carry:assault",
+   "p:p-choose-fights"
+  ],
+  "setup": {
+   "spawn": "sp-western-gate",
+   "at": "a-ceo-office",
+   "clock": "minute 4 of the raid (clock 26:00)",
+   "squad": "You, a second gunner and the client",
+   "state": "Assault order; the CEO safe is in the client's bag; your partner is at 40 health; one smoke"
+  },
+  "cue": "Steps of at least two players come up toward the CEO Office main door. Your partner is hurt and the client carries the loot.",
+  "ask": "What do you do?",
+  "options": [
+   {
+    "t": "Take the client out through the side-room vent",
+    "score": 2,
+    "why": "Since 2.0 a vent leads from a side room to the outer hall. The loot leaves with the client and you skip a fight with a hurt partner."
+   },
+   {
+    "t": "Hold behind the glass screen and fight at the door",
+    "score": 1,
+    "why": "Since 2.0 a glass screen faces the door, so they cannot aim straight in and holding is playable. With a hurt partner and a loaded client you may lose that fight."
+   },
+   {
+    "t": "Push out of the main door to meet them on the stairs",
+    "score": 0,
+    "why": "You give up the room's cover and walk into a squad that chose the angle."
+   }
+  ],
+  "principle": "p-choose-fights",
+  "takeaway": "In the CEO Office know both ways out. With a loaded client and a hurt partner, leave by the vent instead of holding the door.",
+  "focus": {
+   "x": 0.507,
+   "y": 0.458,
+   "k": 3.0
+  },
+  "conf": "medium"
+ }
+]

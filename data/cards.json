@@ -1,0 +1,2472 @@
+[
+ {
+  "id": "c-rules-tier-names",
+  "deck": "rules",
+  "stage": 1,
+  "q": "In the English client, what is Classified (机密) Space City called?",
+  "a": "Space City - Normal",
+  "choices": [
+   "Space City - Hard",
+   "Space City - Easy",
+   "Space City - Classified"
+  ],
+  "why": "Space City has two tiers: Classified is Normal and Top Secret (绝密) is Hard. Guides in Chinese and English name the same lobby differently.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-rules-gear-value",
+  "deck": "rules",
+  "stage": 1,
+  "q": "What is the minimum gear value to enter Classified Space City?",
+  "a": "187,500 Tekniq Alloys",
+  "choices": [
+   "87,500 Tekniq Alloys",
+   "450,000 Tekniq Alloys",
+   "600,000 Tekniq Alloys"
+  ],
+  "why": "Chinese guides write it 18.7万. Not official: glance at the minimum in the lobby once.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false,
+  "fact": "f-gear-value"
+ },
+ {
+  "id": "c-rules-what-counts",
+  "deck": "rules",
+  "stage": 1,
+  "q": "Which of these counts toward your entry gear value?",
+  "a": "Your weapon attachments",
+  "choices": [
+   "Your meds and painkillers",
+   "The ammo in your rig",
+   "Items in the EDC Tool Kit"
+  ],
+  "why": "Weapons, armour, helmet, rig, backpack and attachments count. Meds and ammo do not, and since S11 neither do EDC Tool Kit items.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-rules-lobby-size",
+  "deck": "rules",
+  "stage": 1,
+  "q": "How many squads spawn in a full Classified Space City lobby of trios?",
+  "a": "Six squads, 18 players",
+  "choices": [
+   "Eight squads, 24 players",
+   "Five squads, 15 players",
+   "Four squads, 12 players"
+  ],
+  "why": "There are 8 spawn areas but only 6 are used, so two spawns are empty every raid. Plan for five enemy squads.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-rules-solo-squad",
+  "deck": "rules",
+  "stage": 1,
+  "q": "What changes when a squad with a solo player is in the lobby?",
+  "a": "Seven squads spawn instead of six",
+  "choices": [
+   "Only five squads spawn",
+   "The solo spawns inside the core",
+   "Nothing: six squads as usual"
+  ],
+  "why": "One 2026 guide states this. With seven squads only one spawn area is empty, so expect more company.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-rules-always-occupied",
+  "deck": "rules",
+  "stage": 2,
+  "q": "Which two spawn areas hold a squad in every raid?",
+  "a": "Dormitory and Employee Passage 2",
+  "choices": [
+   "Western Gate and Launch Area",
+   "Central Command and Employee Passage 2",
+   "Launch Area and Industrial South"
+  ],
+  "why": "A 2025 and a 2026 guide both say 宿舍 and 二员 always spawn. Assume both squads are live.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-rules-two-of-three",
+  "deck": "rules",
+  "stage": 2,
+  "q": "Under the 八刷六 rule, how many of Launch Area, Central Command and Western Gate hold a squad?",
+  "a": "Two of the three",
+  "choices": [
+   "All three",
+   "One of the three",
+   "None: those spawns are random"
+  ],
+  "why": "The three Industrial spawns work the same way. Only a 2025 guide gives this grouping; it is not confirmed since 2.0. Note which spawns show in your raids and mark the card.",
+  "ref": "",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-rules-two-of-three-read",
+  "deck": "rules",
+  "stage": 2,
+  "q": "You have seen squads from Central Command and from the Western Gate. What does the 八刷六 rule tell you?",
+  "a": "Launch Area is empty, so the south is quiet early",
+  "choices": [
+   "Dormitory is empty, so the west is quiet early",
+   "Employee Passage 2 is empty, so the pipe is free early",
+   "Industrial North is empty, so the east is quiet early"
+  ],
+  "why": "Only two of those three spawns are used, per a 2025 guide not re-checked since 2.0. With both others seen, nobody came from Launch, so the Dock and the launch bridge are free early. Check it whenever you see both squads.",
+  "ref": "",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-rules-clock",
+  "deck": "rules",
+  "stage": 1,
+  "q": "How long is a regular raid on Space City, and how does the clock run?",
+  "a": "30 minutes, counting down from 30:00",
+  "choices": [
+   "30 minutes, counting up from 0:00",
+   "40 minutes, counting down from 40:00",
+   "35 minutes, counting down from 35:00"
+  ],
+  "why": "A regular raid lasts 30 minutes on both tiers, and the clock counts down. So a clock of 29:50 means 10 seconds after spawn.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false,
+  "fact": "f-raid-clock"
+ },
+ {
+  "id": "c-rules-death-loss",
+  "deck": "rules",
+  "stage": 1,
+  "q": "You die in a raid. What do you keep?",
+  "a": "Safe box and EDC Tool Kit contents",
+  "choices": [
+   "Your backpack and everything in it",
+   "Your armour, helmet and chest rig",
+   "Your weapon, its ammo and attachments"
+  ],
+  "why": "Everything else you carried is lost, so small high-value finds belong in the safe box at once.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-rules-edc",
+  "deck": "rules",
+  "stage": 1,
+  "q": "What does the EDC Tool Kit (S11) do for the items in it?",
+  "a": "They survive a failed extraction",
+  "choices": [
+   "They double your safe-box space",
+   "They repair your armour each raid",
+   "They can be swapped mid-raid"
+  ],
+  "why": "EDC items are not lost on death, do not count toward gear value and cannot be taken out during a raid. It unlocks at Operations level 17 with a Portable Tool.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-rules-rework-season",
+  "deck": "rules",
+  "stage": 1,
+  "q": "Which season brought Space City 2.0: the Dock, swimming and Hudson?",
+  "a": "S8 Morphosis, February 2026",
+  "choices": [
+   "S9 Echo, April 2026",
+   "S11 Reorientation, September 2026",
+   "S12 Aurora, November 2026"
+  ],
+  "why": "Guides older than February 2026 describe the old map: no Dock, deadly water, a different CEO Office. Treat their routes with care.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-rules-ep2-indoors",
+  "deck": "rules",
+  "stage": 2,
+  "q": "What did the 2.0 rework change about the Employee Passage 2 spawn?",
+  "a": "It moved indoors, so that squad crosses sooner",
+  "choices": [
+   "It moved out to the Dock, so it starts later",
+   "It was removed, so only seven spawns remain",
+   "It moved onto the pipe, so it is exposed"
+  ],
+  "why": "That squad now crosses the pipe about 10 seconds after spawn (clock 29:50), so few spawns can still catch it there.",
+  "ref": "sp-employee-passage-2",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-rules-jammed-core",
+  "deck": "rules",
+  "stage": 1,
+  "q": "What do you lose inside the signal-jammed core?",
+  "a": "The minimap and teammate markers",
+  "choices": [
+   "Voice chat with your squad",
+   "The ability to open containers",
+   "Access to your safe box"
+  ],
+  "why": "Call positions by building and floor and stay close. Since S11 you can still mark switch points and exits in the jammed zone.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-rules-gate-read-full",
+  "deck": "rules",
+  "stage": 2,
+  "q": "Say the gate read from Central Command: Western Gate open, Employee Passage 2 open, both open.",
+  "a": "West Gate open: you take Test Range. EP2 open: you take Buoyancy. Both open: CEO Office.",
+  "choices": null,
+  "why": "Each open gate shows where a squad went in, so you take the building nobody is in. With both open, up to four squads can reach the CEO corridor at once (one video).",
+  "ref": "a-central-command",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-rules-polaris",
+  "deck": "rules",
+  "stage": 1,
+  "q": "What is Polaris Patrol, added in S11?",
+  "a": "A mode where a player squad plays Desmoulins",
+  "choices": [
+   "A Top Secret boss rush with no other players",
+   "A solo ranked queue on Space City Normal",
+   "A night version of Space City Normal and Hard"
+  ],
+  "why": "It runs on Space City Normal and Hard. A Security Director badge costs 250,000 Tekniq Alloys to play the boss side.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-rules-ts-gear",
+  "deck": "rules",
+  "stage": 5,
+  "q": "What is the minimum gear value to enter Top Secret Space City?",
+  "a": "600,000 Tekniq Alloys",
+  "choices": [
+   "187,500 Tekniq Alloys",
+   "450,000 Tekniq Alloys",
+   "2,000,000 Tekniq Alloys"
+  ],
+  "why": "450,000 was the 2025 value. Top Secret also needs Operations level 30. Paid orders run on Top Secret, so know both before you sell one.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-exits-no-open-exit",
+  "deck": "exits",
+  "stage": 1,
+  "q": "How many always-open exits does Space City have?",
+  "a": "None: every exit has a condition",
+  "choices": [
+   "One, at the helicopter pad south of the core",
+   "Two, one on each side of the core",
+   "One, at the Launch Area rocket pad"
+  ],
+  "why": "Official map data marks only the switch, bag-drop and rocket exits. Every plan needs a condition you can meet.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-exits-third-switch",
+  "deck": "exits",
+  "stage": 1,
+  "q": "When does the third switch point appear?",
+  "a": "15 minutes after spawn (clock 15:00)",
+  "choices": [
+   "9 minutes after spawn (clock 21:00)",
+   "At spawn (clock 30:00)",
+   "20 minutes after spawn (clock 10:00)"
+  ],
+  "why": "Official S11 notes. A squad that wants to leave early must pull both fixed switches, which puts it at Test Range and Centrifuge.",
+  "ref": "ex-helicopter",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-exits-test-range-moved",
+  "deck": "exits",
+  "stage": 1,
+  "q": "What did Season 11 do to the Test Range switch?",
+  "a": "Moved it: old positions are wrong",
+  "choices": [
+   "Removed it from the map",
+   "Moved it into Black Chamber",
+   "Made it Top Secret only"
+  ],
+  "why": "Official notes say its position was adjusted. Reports put it on the 1F wall by the glass room, or one floor up. Find it yourself in a scouting raid.",
+  "ref": "a-test-range",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-exits-centrifuge-switch",
+  "deck": "exits",
+  "stage": 1,
+  "q": "Where in the Centrifuge Facility is the helicopter switch?",
+  "a": "On the upper landing of a red-lit staircase",
+  "choices": [
+   "Down by the 1F hospital beds in the hall",
+   "On the roof above the 2F loot rooms",
+   "Behind the server room on the 2F floor"
+  ],
+  "why": "Only an unsourced blog says this, and official notes do not say this switch moved. Treat the staircase as a choke and check it before you pull.",
+  "ref": "a-centrifuge",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-exits-heli-countdown",
+  "deck": "exits",
+  "stage": 1,
+  "q": "Before S11, how long was the helicopter countdown after the second switch?",
+  "a": "About 5 minutes",
+  "choices": [
+   "About 1 minute",
+   "About 2 minutes",
+   "About 10 minutes"
+  ],
+  "why": "An old-map number with no 2026 source. Time it yourself and correct the note.",
+  "ref": "ex-helicopter",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-exits-pull-time",
+  "deck": "exits",
+  "stage": 1,
+  "q": "How long does one switch pull take?",
+  "a": "45 to 60 seconds",
+  "choices": [
+   "5 to 10 seconds",
+   "2 to 3 minutes",
+   "15 to 20 seconds"
+  ],
+  "why": "Pre-S11 figure from one 2026 article that recycles old-map material. Time your own pull in a raid. Either way the puller is busy and needs a teammate on the door.",
+  "ref": "ex-helicopter",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-exits-heli-shared",
+  "deck": "exits",
+  "stage": 1,
+  "q": "A squad has pulled two switches. Who can board the helicopter?",
+  "a": "Any player who reaches it in time",
+  "choices": [
+   "Only the squad that pulled",
+   "Only squads that pulled a switch",
+   "Nobody until the third switch"
+  ],
+  "why": "Old guides describe the opened exit as usable by all, which is why pulls draw campers. Confirm on the current map.",
+  "ref": "ex-helicopter",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-exits-heli-holds",
+  "deck": "exits",
+  "stage": 1,
+  "q": "Name the three spots where campers hide at the helicopter exit, best first.",
+  "a": "Grass on the bridge, the pipe under the bridge, behind the truck under the bridge",
+  "choices": null,
+  "why": "The bridge cover did not change in 2.0, so the old ranking still fits. Check all three before your client steps in.",
+  "ref": "ex-helicopter",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-exits-dock-zipline",
+  "deck": "exits",
+  "stage": 1,
+  "q": "What 2.0 addition makes bridge campers at the helicopter exit post a watcher?",
+  "a": "The zipline from the Dock up to the bridge",
+  "choices": [
+   "A lift from the Central Garden up to the bridge",
+   "A new spawn point right beside the exit",
+   "A tunnel from the Launch Area under the pad"
+  ],
+  "why": "A 2026 review says squads can now come up from the Dock behind the bridge holds. Watch the Dock side as well as the core.",
+  "ref": "a-dock",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-exits-bagdrop-open",
+  "deck": "exits",
+  "stage": 1,
+  "q": "When does the bag-drop exit open?",
+  "a": "About 9 or 10 minutes after spawn",
+  "choices": [
+   "At spawn, with the raid",
+   "About 3 minutes after spawn",
+   "About 15 minutes after spawn"
+  ],
+  "why": "Chinese guides say 9 minutes (clock 21:00) and GameWith says 10, all from the old map. Note the real time in your first raid.",
+  "ref": "ex-bag-drop",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-exits-bagdrop-wait",
+  "deck": "exits",
+  "stage": 1,
+  "q": "At the bag-drop exit, after you drop the backpack, how long do you wait?",
+  "a": "About 10 seconds",
+  "choices": [
+   "About 3 seconds",
+   "About 30 seconds",
+   "About 60 seconds"
+  ],
+  "why": "Old-map figure, single source: count the wait yourself in a raid. Ten seconds in one spot is long, so clear the ambush spots beside it first.",
+  "ref": "ex-bag-drop",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-exits-bagdrop-slots",
+  "deck": "exits",
+  "stage": 1,
+  "q": "How many players can use the bag-drop exit in one raid?",
+  "a": "3 on Classified, 1 on Top Secret",
+  "choices": [
+   "1 on Classified, 3 on Top Secret",
+   "3 on both Classified and Top Secret",
+   "No limit on Classified, 3 on Top Secret"
+  ],
+  "why": "Both numbers come from old-map guides (2025 and a 2026 rewrite); not confirmed on 2.0. Read the slot counter in your raids. One full squad can use it up, so do not count on it late.",
+  "ref": "ex-bag-drop",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-exits-bagdrop-counter",
+  "deck": "exits",
+  "stage": 2,
+  "q": "Late in the raid the bag-drop slot counter still shows its full count. What does that tell you?",
+  "a": "Many players are still in the raid",
+  "choices": [
+   "The exit is broken this raid",
+   "Nobody else is still alive",
+   "The exit has closed for good"
+  ],
+  "why": "Each use lowers the counter. Old guides say: no change late means squads are still out there, so let others leave by the switch first.",
+  "ref": "ex-bag-drop",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-exits-bagdrop-pack",
+  "deck": "exits",
+  "stage": 1,
+  "q": "You plan to leave by the bag-drop exit. How do you carry loot?",
+  "a": "In rig, armour and safe box, no backpack",
+  "choices": [
+   "In a big backpack, dropped at the end",
+   "In the backpack, swapped at the exit",
+   "In the EDC Tool Kit only"
+  ],
+  "why": "The exit takes your backpack. 2026 knife-run guides bring no backpack, or only a small cheap one, and fill rig, armour and safe box.",
+  "ref": "ex-bag-drop",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-exits-dock-bagdrop",
+  "deck": "exits",
+  "stage": 2,
+  "q": "What does the route name 码头丢包撤 mean?",
+  "a": "Loot the Dock, then leave by the bag-drop exit",
+  "choices": [
+   "The bag-drop exit now sits on the Dock",
+   "Drop your backpack on the Dock so you can swim faster",
+   "Swim from the Dock to the rocket pad to leave"
+  ],
+  "why": "Official map data still puts the bag-drop icon at the Horizontal Test Site. Open the in-raid map in your first raid and confirm.",
+  "ref": "a-dock",
+  "conf": "medium",
+  "verify": true
+ },
+ {
+  "id": "c-exits-rocket-pickup",
+  "deck": "exits",
+  "stage": 1,
+  "q": "When can you accept Operation Ascended at the Launch Area?",
+  "a": "About 15 minutes after spawn (clock about 15:00)",
+  "choices": [
+   "About 5 minutes after spawn (clock about 25:00)",
+   "About 9 minutes after spawn (clock 21:00)",
+   "About 25 minutes after spawn (clock about 5:00)"
+  ],
+  "why": "Chinese guides say 14 min 40 s (clock 15:20), GameWith says 15 minutes. The numbers predate 2.0: note when the pickup opens in your raids.",
+  "ref": "ex-rocket",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-exits-rocket-hack",
+  "deck": "exits",
+  "stage": 1,
+  "q": "You hack the Operation Ascended computer. What follows?",
+  "a": "A 270-second hold, then a 1-minute countdown",
+  "choices": [
+   "A 60-second hold, then a 5-minute countdown",
+   "A 12-minute hold, then instant extraction",
+   "A 270-second hold, then a 12-minute countdown"
+  ],
+  "why": "After the hold you check the rocket's storage container: the countdown drops to 1 minute. Pre-2.0 numbers: time them if you run the operation.",
+  "ref": "ex-rocket",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-exits-rocket-snipers",
+  "deck": "exits",
+  "stage": 3,
+  "q": "During the Operation Ascended hold, which enemies do you kill first?",
+  "a": "The two snipers from the second helicopter",
+  "choices": [
+   "The AI massed under the platform",
+   "The machine gunners walking up onto the platform",
+   "The flamethrowers on the stairs"
+  ],
+  "why": "They land at the far left of the bridge; kill them before they get out. Leave the AI under the platform unless they climb. Pre-2.0 guides: check it when you run the operation.",
+  "ref": "ex-rocket",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-loot-core-share",
+  "deck": "loot",
+  "stage": 2,
+  "q": "Official data: about how many of Classified's 290 containers are in the core?",
+  "a": "About 155, more than half",
+  "choices": [
+   "About 35, an eighth",
+   "About 90, under a third",
+   "About 250, nearly all"
+  ],
+  "why": "East has 50, the Dock 35, Central Command 33, the West 31. Most value sits in the core, so most fights do too.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-loot-dock-count",
+  "deck": "loot",
+  "stage": 2,
+  "q": "How does the Dock compare with Central Command for container count?",
+  "a": "About the same: 35 versus 33",
+  "choices": [
+   "About half: 17 versus 33",
+   "About triple: 100 versus 33",
+   "None: the Dock is only a route"
+  ],
+  "why": "Official 2026 data. The Dock is a real loot area, and one guide says Launch squads often skip it for Centrifuge.",
+  "ref": "a-dock",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-loot-tiers-same",
+  "deck": "loot",
+  "stage": 2,
+  "q": "How do loot positions differ between Classified and Top Secret?",
+  "a": "Same positions, except the Haavk return capsule",
+  "choices": [
+   "Top Secret has twice as many containers in the core",
+   "Classified has no safes, only small containers",
+   "Classified has no containers on the Dock"
+  ],
+  "why": "Official map data. Whether item quality differs between tiers is not known.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-loot-capsule",
+  "deck": "loot",
+  "stage": 2,
+  "q": "Classified raid, launch bridge intact. Where is the Haavk return capsule?",
+  "a": "Not in this raid",
+  "choices": [
+   "On the launch bridge",
+   "In the Dock 3F boss room",
+   "On the launch platform"
+  ],
+  "why": "Official data puts it only in Top Secret and in broken-bridge raids. Old guides call it the best container for red items when it does appear.",
+  "ref": "a-launch-bridge",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-loot-hudson-containers",
+  "deck": "loot",
+  "stage": 2,
+  "q": "The Dock 3F boss room is sealed. What does that change for Dock looting?",
+  "a": "Fewer containers now; more after Hudson dies",
+  "choices": [
+   "All Dock containers stay locked until he dies",
+   "No loot at the Dock at all this raid",
+   "Nothing changes for the Dock containers"
+  ],
+  "why": "A 2026 walk-through counts two fewer containers. A safe and a premium storage box open in the side room once Hudson is dead.",
+  "ref": "a-dock",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-loot-centrifuge-heart",
+  "deck": "loot",
+  "stage": 2,
+  "q": "In the Centrifuge Facility, which spot can hold a Heart of Africa?",
+  "a": "The 2F desk by the door",
+  "choices": [
+   "The 1F glass-room table",
+   "Opposite the weapon box",
+   "The server-room floor"
+  ],
+  "why": "A 2026 guide names it. The glass-room table is a keycard spot and the server floor gives electronic reds. A 2025 guide shows the same pattern, so the spots likely survived 2.0.",
+  "ref": "a-centrifuge",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-loot-centrifuge-card",
+  "deck": "loot",
+  "stage": 2,
+  "q": "Which Centrifuge spot has a very high chance of a keycard?",
+  "a": "The 1F glass-room table",
+  "choices": [
+   "The 2F desk by the door",
+   "Behind the safe by the pillar",
+   "Opposite the weapon box"
+  ],
+  "why": "Grab it on the way through. An older guide says these are mostly purple cards worth a few hundred thousand.",
+  "ref": "a-centrifuge",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-loot-fuel-exit",
+  "deck": "loot",
+  "stage": 2,
+  "q": "You find rocket fuel, 12 slots. Which rule applies to it?",
+  "a": "It cannot go in the safe box",
+  "choices": [
+   "It fits in a 3x3 safe box",
+   "It cannot leave by the helicopter exit",
+   "It is worth nothing outside Space City"
+  ],
+  "why": "If you die it is lost. It unlocks Warehouse level 8, so it is worth taking out: carried in a backpack it needs the helicopter or rocket exit, because the bag-drop exit takes the backpack.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-loot-space-city-only",
+  "deck": "loot",
+  "stage": 2,
+  "q": "Which two items drop only on Space City?",
+  "a": "Rocket fuel and the SATCOM antenna",
+  "choices": [
+   "Heart of Africa and the laptop",
+   "MandelBrick and rocket fuel",
+   "Graphics card and SATCOM antenna"
+  ],
+  "why": "Fuel unlocks Warehouse level 8 and the antenna Training Center level 7, so players come to this map for them.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-loot-dorm-antenna",
+  "deck": "loot",
+  "stage": 2,
+  "q": "Where do community maps cluster SATCOM antenna spots?",
+  "a": "In the Dormitory block",
+  "choices": [
+   "In the Tank Farm",
+   "On the Launch Area pad",
+   "In the Hoisting Room"
+  ],
+  "why": "Guides call the dorms the antenna wholesale market. These are reported drop spots, not fixed spawns.",
+  "ref": "a-dormitory",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-loot-tempo",
+  "deck": "loot",
+  "stage": 2,
+  "q": "On a farming knife run, by when should you be out?",
+  "a": "About minute 12 (clock 18:00)",
+  "choices": [
+   "About minute 20 (clock 10:00)",
+   "About minute 5 (clock 25:00)",
+   "Only once the rig is full"
+  ],
+  "why": "A full West Gate knife route takes about 11 minutes. Two 9-minute runs at 800,000 each earn about as much as one 20-minute run at 2 million. Count value per minute.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-loot-break-even",
+  "deck": "loot",
+  "stage": 2,
+  "q": "On a minimum Classified kit (187,500), how much loot pays it back?",
+  "a": "Four or five small gold items",
+  "choices": [
+   "One small gold item is enough",
+   "About ten blue items",
+   "At least one red item"
+  ],
+  "why": "Two 2026 articles give this rule of thumb, so a short run with a few golds already profits.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-loot-top-red",
+  "deck": "loot",
+  "stage": 2,
+  "q": "Which of these sold highest on the global auction house on 2026-12-02?",
+  "a": "Heart of Africa",
+  "choices": [
+   "MandelBrick unit",
+   "Laptop",
+   "Battle Tank Model"
+  ],
+  "why": "About 15.1 million, against about 5.6 million for a laptop and 2 million for a MandelBrick. Prices move daily.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-loot-launch-dock",
+  "deck": "loot",
+  "stage": 2,
+  "q": "Solo from the Launch Area, about how much is the Dock alone worth?",
+  "a": "About 500,000",
+  "choices": [
+   "About 50,000",
+   "About 5 million",
+   "About 2 million"
+  ],
+  "why": "One tieba author's claim. He adds that Launch squads usually skip the Dock for Centrifuge, which leaves it quiet. Note your own Dock haul to check it.",
+  "ref": "a-dock",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-keys-always-carry",
+  "deck": "keys",
+  "stage": 2,
+  "q": "Which two cards should you always carry?",
+  "a": "Western Gate and Employee Passage",
+  "choices": [
+   "CEO Reception and Black Chamber Server",
+   "Test Range Core and Glass Room",
+   "Dorm Back Room and Assembly Lab"
+  ],
+  "why": "They are entry cards that save time and avoid the Central Bridge. Guides from 2025 and 2026 agree.",
+  "ref": "key-western-gate",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-keys-glass-peek",
+  "deck": "keys",
+  "stage": 2,
+  "q": "What do you do before you swipe the Test Range Glass Room card?",
+  "a": "Look through the glass for a red item",
+  "choices": [
+   "Throw a grenade into the room",
+   "Wait for the third switch to appear",
+   "Check the card price on the auction"
+  ],
+  "why": "Its containers are poor; the value is the open red spawn you can see through the glass. Guides call it peek first, never a loss.",
+  "ref": "key-test-range-glass-room",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-keys-dorm-peek",
+  "deck": "keys",
+  "stage": 2,
+  "q": "How can you see into the Dorm 3 Back Room before using the card?",
+  "a": "From the balcony, through the glass",
+  "choices": [
+   "From the car park, through the door",
+   "From the roof, through a skylight",
+   "From 1F, through a floor hatch"
+  ],
+  "why": "Climb to the balcony from the next room and look. Heart of Africa can spawn there, so open only when the peek pays.",
+  "ref": "key-dorm-back-room",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-keys-ceo-value",
+  "deck": "keys",
+  "stage": 2,
+  "q": "What is the verdict on the CEO Office Reception card?",
+  "a": "Worst value: costly, in the most contested room",
+  "choices": [
+   "Best value: it nearly always pays back its price",
+   "A must-carry pass card into the core",
+   "Good value: cheap, in a quiet corner of the core"
+  ],
+  "why": "It cost about 6.2 million on 2026-12-02. Open it when a client pays for it or the lobby has gone quiet.",
+  "ref": "key-ceo-reception",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-keys-durability",
+  "deck": "keys",
+  "stage": 2,
+  "q": "About how many opens does a Space City room card give on Classified?",
+  "a": "About 20, and about 10 on Top Secret",
+  "choices": [
+   "About 5, and about 2 on Top Secret",
+   "About 40, the same on Top Secret",
+   "About 10, and about 20 on Top Secret"
+  ],
+  "why": "40 durability, and a Top Secret open costs 4, so about 10 opens there. About 20 on Classified assumes an open costs 2 there. Read the durability bar.",
+  "ref": "m-keycards",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-keys-west-gate-cost",
+  "deck": "keys",
+  "stage": 2,
+  "q": "A Western Gate card cost about 960,000 on 2026-12-02. At about 20 Classified opens, what is one swipe?",
+  "a": "About 48,000",
+  "choices": [
+   "About 9,600",
+   "About 96,000",
+   "About 480,000"
+  ],
+  "why": "Price divided by opens tells you whether a card pays. A 2026 guide gave 40,000 per Classified open and 80,000 on Top Secret.",
+  "ref": "key-western-gate",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-keys-east-bridge",
+  "deck": "keys",
+  "stage": 2,
+  "q": "Why is the Eastern Bridge card less needed since 2.0?",
+  "a": "Industrial South squads can now swim out",
+  "choices": [
+   "The bridge was removed from the map",
+   "It now works only on Top Secret",
+   "The Employee Passage card opens it"
+  ],
+  "why": "A January 2026 guide: water is a free way out of the Industrial zone. Yet the card cost about 2.65 million on 2026-12-02, so players still buy it.",
+  "ref": "key-east-bridge",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-keys-password-door",
+  "deck": "keys",
+  "stage": 2,
+  "q": "How do you open Space City's password door in the Assembly Room 2F?",
+  "a": "Look up the daily code for your server",
+  "choices": [
+   "Use the CEO Office Access Card",
+   "Swipe the Assembly Workshop 2F Lab card",
+   "Enter the same code you used yesterday"
+  ],
+  "why": "The code changes daily and may differ between servers. Guides say the room often holds high-tier weapons and thermal scopes.",
+  "ref": "a-assembly-room",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-keys-hudson-card",
+  "deck": "keys",
+  "stage": 3,
+  "q": "Hudson's escort is dead and you find two cards. Which opens the Dock 3F boss room?",
+  "a": "The gold, complete A-level card",
+  "choices": [
+   "The blue, damaged A-level card",
+   "Either one: both cards open it",
+   "Neither: it needs the Access Card"
+  ],
+  "why": "Both drop from the escort. Only the gold complete card opens Hudson's room.",
+  "ref": "a-dock",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-keys-test-range-core",
+  "deck": "keys",
+  "stage": 2,
+  "q": "How do you check the Test Range Core room before you swipe the card?",
+  "a": "Jump on the railings on both sides to peek",
+  "choices": [
+   "Look through the glass, as at the Glass Room",
+   "Crawl in through the Data Center vent",
+   "Listen at the door for the safe"
+  ],
+  "why": "Guides rate it a gamble for reds: open it only when you see one. Old-map advice, so check the peek still works.",
+  "ref": "key-test-range-core",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-keys-black-server",
+  "deck": "keys",
+  "stage": 2,
+  "q": "What is the main problem with the Black Chamber Server Room card?",
+  "a": "The room sits in a dangerous spot",
+  "choices": [
+   "It holds no electronics or servers",
+   "It opens only on Top Secret raids",
+   "It cannot be bought at the auction"
+  ],
+  "why": "A 2025 rating gives it 2 of 5 for its location, before the rework. At about 3.3 million it needs a quiet lobby to pay. Judge the room yourself on scouting raids.",
+  "ref": "key-black-chamber-server",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-keys-cheap-reds",
+  "deck": "keys",
+  "stage": 2,
+  "q": "Which two cheap cards each open a room with an open red spawn?",
+  "a": "Buoyancy Infirmary and Central Command 3F",
+  "choices": [
+   "CEO Reception and Black Chamber Server",
+   "Test Range Core and Assembly 2F Lab",
+   "Eastern Suspension Bridge and Western Gate"
+  ],
+  "why": "A 2025 rating gave both 5 of 5 on the old map for low cost per open. The Buoyancy Infirmary card cost about 339,000 on 2026-12-02. Unconfirmed: whether the Central Command 3F door exists on Classified.",
+  "ref": "key-buoyancy-infirmary",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-keys-ep2-pipe",
+  "deck": "keys",
+  "stage": 2,
+  "q": "You open Employee Passage 2 with the card. What do you do on the pipe?",
+  "a": "Smoke it: it is watched from the north",
+  "choices": [
+   "Sprint it: smoke only gives you away",
+   "Crawl it: a crawl is quiet and hard to see",
+   "Wait on it until your squad catches up"
+  ],
+  "why": "The pipe is exposed to Central Command and the north spawn. Old and current guides agree.",
+  "ref": "key-employee-passage",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-keys-west-gate-swipe",
+  "deck": "keys",
+  "stage": 2,
+  "q": "How do you swipe the Western Gate card safely?",
+  "a": "Hug the left, back to the shutter, then smoke",
+  "choices": [
+   "Stand in the centre, facing the shutter",
+   "Swipe from the water below the gate",
+   "Hug the right, facing the dorms, then run"
+  ],
+  "why": "Snipers on the Dormitory side watch the gate. Step right, out of that sightline, once it opens.",
+  "ref": "key-western-gate",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-threats-one-boss",
+  "deck": "threats",
+  "stage": 2,
+  "q": "Can Hudson and Desmoulins both be in one raid?",
+  "a": "No: at most one of them spawns",
+  "choices": [
+   "Yes: Hudson at the Dock, Desmoulins in the garden",
+   "Yes, but only on Top Secret",
+   "Yes, after the third switch appears"
+  ],
+  "why": "They never appear in the same raid. Find out which one you face before you plan around a boss.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-threats-boss-chance",
+  "deck": "threats",
+  "stage": 2,
+  "q": "What did S9 change about Space City bosses?",
+  "a": "Hudson and Desmoulins became equally likely",
+  "choices": [
+   "A boss now spawns in every raid",
+   "Desmoulins was removed from the map",
+   "Hudson now spawns only on Top Secret"
+  ],
+  "why": "Official S9 notes; the overall boss chance did not change. No percentage is published.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-threats-hudson-tell",
+  "deck": "threats",
+  "stage": 1,
+  "q": "From the Launch Area spawn you see the Dock 3F boss room sealed. What does it mean?",
+  "a": "Hudson is in this raid",
+  "choices": [
+   "Desmoulins is in this raid",
+   "No boss is in this raid",
+   "Someone already killed Hudson"
+  ],
+  "why": "A February 2026 guide gives this tell. Desmoulins is then not in the raid, and the Dock has a boss fight waiting.",
+  "ref": "a-dock",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-threats-hudson-door",
+  "deck": "threats",
+  "stage": 3,
+  "q": "You use the card on Hudson's door and the 30-second wait starts. Where do you stand?",
+  "a": "Clear of the door, beside the frame",
+  "choices": [
+   "Right behind the door, to rush in",
+   "Behind a trap set at the door",
+   "In the doorway, aiming inside"
+  ],
+  "why": "Hudson can blow the door during the countdown. Gadgets behind it are destroyed and anyone standing there is knocked.",
+  "ref": "a-dock",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-threats-hudson-window",
+  "deck": "threats",
+  "stage": 3,
+  "q": "After Hudson's door opens, about how long until he escapes by lift?",
+  "a": "About 1 minute 50 seconds",
+  "choices": [
+   "About 30 seconds",
+   "About 3 minutes 50 seconds",
+   "About 5 minutes 30 seconds"
+  ],
+  "why": "One source gives the time; a second agrees he flees by an internal lift. If he gets away you lose his loot box. Time it if you fight him.",
+  "ref": "a-dock",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-threats-escort-vehicle",
+  "deck": "threats",
+  "stage": 3,
+  "q": "How do you end Hudson's escort vehicle without shooting it?",
+  "a": "Kill all the elite guards; it self-destructs",
+  "choices": [
+   "Throw grenades at it until it breaks",
+   "Lure it into a building and trap it",
+   "Wait for it to leave the core on its own"
+  ],
+  "why": "Its defence system destroys thrown explosives, so grenades on it are wasted.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-threats-escort-indoors",
+  "deck": "threats",
+  "stage": 2,
+  "q": "You are losing a fight with Hudson's escort in the open. Where do you go?",
+  "a": "Indoors: the escort does not enter buildings",
+  "choices": [
+   "Into the water, to break their line of sight",
+   "Onto the Central Bridge, to run north",
+   "Toward the Dock, to reset by the boss room"
+  ],
+  "why": "The task force patrols the core outside and does not go into buildings.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-threats-desmoulins-spawn",
+  "deck": "threats",
+  "stage": 3,
+  "q": "Where can the AI boss Desmoulins appear?",
+  "a": "The garden under the CEO Office, or the launcher",
+  "choices": [
+   "The Dock 3F boss room, or the Tank Farm",
+   "The Central Command roof, or the Dormitory balconies",
+   "The Test Range roof, or Black Chamber"
+  ],
+  "why": "The boss uses an M700 sniper rifle and brings two Haavk combat vehicles. The only source is an undated wiki snippet, so check it.",
+  "ref": "",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-threats-water-edge",
+  "deck": "threats",
+  "stage": 3,
+  "q": "Why should you stay off the water's edge near the Launch Area and the Central Garden?",
+  "a": "Desmoulins snipes you there from range",
+  "choices": [
+   "Sharks pull you in from the edge",
+   "The ground breaks your legs",
+   "Hudson's escort patrols it"
+  ],
+  "why": "An old guide says one hit leaves you near 7 HP and the next AI shot kills. It applies only in raids where that boss spawns.",
+  "ref": "",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-threats-sharks",
+  "deck": "threats",
+  "stage": 1,
+  "q": "What draws Macro Sharks to you in the water?",
+  "a": "Entering the water with the Wound debuff",
+  "choices": [
+   "Swimming with a full backpack",
+   "Firing your gun while you are in the water",
+   "Sprinting along the shore near the water"
+  ],
+  "why": "Official S8 notes. Treat wounds before you swim, or take a bridge.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-threats-ceo-ai",
+  "deck": "threats",
+  "stage": 3,
+  "q": "Which AI guard the CEO Office?",
+  "a": "Machine gunner in a level-5 helmet, plus flamethrowers",
+  "choices": [
+   "Two snipers on the roof, plus shield soldiers",
+   "Shield soldiers only, in level-4 armour",
+   "Hudson's elite guards with blast shields"
+  ],
+  "why": "Old-map information; the CEO Office was rebuilt in 2.0. Bring ammo that beats a level-5 helmet if you go there.",
+  "ref": "a-ceo-office",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-threats-test-range-roof",
+  "deck": "threats",
+  "stage": 3,
+  "q": "Which AI do you clear before you approach the Test Range?",
+  "a": "Snipers on its roof",
+  "choices": [
+   "Shield soldiers in its pit",
+   "Flamethrowers on its stairs",
+   "A machine gunner at its door"
+  ],
+  "why": "A 2024 guide and a 2026 rewrite of it say so; not confirmed on the 2.0 map. Look at the roof in your first raids. Rooftop shots chip armour before players even see you.",
+  "ref": "a-test-range",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-threats-launch-bridge-ai",
+  "deck": "threats",
+  "stage": 2,
+  "q": "Which AI are the danger on the launch bridge?",
+  "a": "Shield soldiers and machine gunners",
+  "choices": [
+   "Snipers and flamethrower soldiers",
+   "Hudson's elite guards and their vehicle",
+   "Rocket-launcher soldiers and snipers"
+  ],
+  "why": "GameWith, updated 2026-11. Old guides add that unseen bridge AI kill careless Launch players.",
+  "ref": "a-launch-bridge",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-threats-broken-bridge",
+  "deck": "threats",
+  "stage": 3,
+  "q": "What happens to the AI on a broken launch bridge?",
+  "a": "Many more AI spawn on it",
+  "choices": [
+   "No AI spawn on it at all",
+   "A boss always spawns on it",
+   "Its AI do not shoot players"
+  ],
+  "why": "A 2025 guide says a Launch squad loses its armour fast there. The broken-bridge event still exists in 2026 data.",
+  "ref": "a-launch-bridge",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-threats-bridge-sniper",
+  "deck": "threats",
+  "stage": 3,
+  "q": "Crossing from Central Command, which AI threat waits at the Central Bridge?",
+  "a": "A sniper who shoots from behind",
+  "choices": [
+   "A flamethrower under the bridge",
+   "A shield soldier on the bridge",
+   "A machine gunner on the far end"
+  ],
+  "why": "An old guide says this sniper breaks legs; no 2026 source repeats it. Check behind you before you start across, and note whether he is there.",
+  "ref": "a-central-bridge",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-mech-pen-lower",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "Your ammo tier is below the target's armour tier. What does a hit to the vest do?",
+  "a": "Armour damage only, no health damage",
+  "choices": [
+   "Half of the round's damage to health",
+   "Full damage to health, armour aside",
+   "No damage to armour or to health"
+  ],
+  "why": "You must break the vest before health drops. Carry ammo at least equal to the armour you expect.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-pen-equal",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "Ammo tier equals armour tier. How much health damage gets through?",
+  "a": "Half of the armour damage dealt",
+  "choices": [
+   "A quarter of the armour damage dealt",
+   "Three quarters of the armour damage dealt",
+   "All of the round's base damage"
+  ],
+  "why": "Range test from October 2025, before 2.0. Ammo above the armour tier, by any number of tiers, raises it to 75%.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-pen-higher",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "Ammo tier above armour tier. How much health damage gets through?",
+  "a": "75% of the armour damage the shot deals",
+  "choices": [
+   "50% of the armour damage the shot deals",
+   "25% of the armour damage the shot deals",
+   "100% of the armour damage the shot deals"
+  ],
+  "why": "It applies to any armour below your ammo tier. English sites that claim 75% at equal tier have no test behind them.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-awm",
+  "deck": "mechanics",
+  "stage": 3,
+  "q": "What makes the AWM magnum round special?",
+  "a": "It pierces level-6 armour; head or chest kills",
+  "choices": [
+   "It ignores helmets, but level-6 vests stop it",
+   "It deals double damage to arms and legs",
+   "It breaks level-6 armour fast but needs two hits"
+  ],
+  "why": "A 2025 range test: it counts as level 7 with 100 flesh damage. One hit to the head or chest is a kill.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-limbs",
+  "deck": "mechanics",
+  "stage": 3,
+  "q": "Which body parts do helmet and vest never protect?",
+  "a": "Arms and legs",
+  "choices": [
+   "Abdomen and arms",
+   "Head and legs",
+   "Chest and abdomen"
+  ],
+  "why": "Limb hits ignore armour but deal less; limb multipliers are often 0.3 to 0.6. Limb-hunter rounds exist for this reason.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-sound-run",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "How far away can others hear you run or jump, per a 2026 test?",
+  "a": "About 50 metres",
+  "choices": [
+   "About 20 metres",
+   "About 100 metres",
+   "About 35 metres"
+  ],
+  "why": "Measured without a hearing helmet. Run only where you do not mind being heard.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-sound-walk",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "How far does a standing walk carry, per the same test?",
+  "a": "About 34 metres",
+  "choices": [
+   "About 13 metres",
+   "About 50 metres",
+   "About 7.5 metres"
+  ],
+  "why": "A crouch walk carries about 19 m. Only a silent walk gets you under about 15 m.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-sound-silent",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "How far does a crouched silent walk carry in Operations?",
+  "a": "About 7.5 metres",
+  "choices": [
+   "About 19 metres",
+   "About 34 metres",
+   "It is fully silent"
+  ],
+  "why": "A standing silent walk carries about 13 m and crawling about 9 m. Fully silent movement exists only in Detonation.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-sound-heal",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "How far does healing or taking a painkiller carry?",
+  "a": "About 29 metres",
+  "choices": [
+   "About 9 metres",
+   "About 50 metres",
+   "It makes no sound"
+  ],
+  "why": "The rescue beep and a fracture scream carry as far. Out of sight is not out of earshot: heal where nobody can be within about 30 m.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-hearing-helmet",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "Which sounds does a hearing-boost helmet not amplify?",
+  "a": "Attachment and interaction sounds",
+  "choices": [
+   "Running and jumping footsteps",
+   "Gunshots from nearby players",
+   "Walking footsteps on stairs"
+  ],
+  "why": "The 2026 test found these sounds ignore hearing bonuses, so a scope toggle stays audible only to about 13 m.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-heavy-helmet",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "What do heavy helmets like the D6 and Mask-1 cost you?",
+  "a": "Vision, hearing and move speed",
+  "choices": [
+   "Only hearing, not vision or speed",
+   "Nothing at all on Classified",
+   "Only your reload speed"
+  ],
+  "why": "Players call them 自闭头, closed-in helmets. On a map won by hearing first, that trade often loses.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-dek",
+  "deck": "mechanics",
+  "stage": 3,
+  "q": "How long does a DEK field surgery kit take per body part?",
+  "a": "About 5 seconds",
+  "choices": [
+   "About 2 seconds",
+   "About 10 seconds",
+   "About 15 seconds"
+  ],
+  "why": "Two sources agree on 5 s for the DEK and 7 s for the tactical quick kit. Surgery is loud and long, so clear the area first.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-surgery-first",
+  "deck": "mechanics",
+  "stage": 3,
+  "q": "Since S9, what does a surgery kit fix first?",
+  "a": "Debuffs that cut your max health",
+  "choices": [
+   "Fractures, before any other injury",
+   "Bleeding from any open wound",
+   "Pain from a broken leg"
+  ],
+  "why": "Official S9 notice. Use surgery when an injury has lowered your max HP, before the next fight.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-mech-headshot-knock",
+  "deck": "mechanics",
+  "stage": 3,
+  "q": "Since S9, what makes a knocked teammate's rescue take longer?",
+  "a": "Being knocked by a headshot",
+  "choices": [
+   "Being knocked by a grenade",
+   "Being knocked in the water",
+   "Being knocked by a body shot"
+  ],
+  "why": "Official S9 notes. Plan for a longer revive and put smoke down first.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-mech-drag",
+  "deck": "mechanics",
+  "stage": 3,
+  "q": "In normal Operations, can you drag a knocked teammate to cover?",
+  "a": "No: only the Polaris Desmoulins squad can",
+  "choices": [
+   "Yes: any operator can drag a downed player",
+   "Yes, but only Support operators such as Stinger",
+   "Yes, but only on Classified Space City"
+  ],
+  "why": "Official S11 notes. Revive where they fell, after you break the line of sight with smoke or a kill.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-mech-double-ko",
+  "deck": "mechanics",
+  "stage": 3,
+  "q": "You and an enemy fire at the same instant and the server puts you down first. What happens to your bullets in flight?",
+  "a": "They are voided; thrown items still count",
+  "choices": [
+   "They still hit, so you can still trade the kill",
+   "They are voided, and so are grenades",
+   "They still land, but with half damage"
+  ],
+  "why": "Per a March 2026 article, lower latency and higher frame rate win ties. Do not count on a trade from a losing peek.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-loading-plans",
+  "deck": "mechanics",
+  "stage": 3,
+  "q": "What do Loading Plans (S12) let you do, and from which level?",
+  "a": "Set the round order in a magazine, from level 35",
+  "choices": [
+   "Carry two primary guns, from level 35",
+   "Refill magazines mid-raid, from level 15",
+   "Set the round order, from level 10"
+  ],
+  "why": "Lead each magazine with high-penetration rounds to break armour first. You can switch plans mid-raid from the radial menu.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-mech-sniper-spread",
+  "deck": "mechanics",
+  "stage": 3,
+  "q": "Since S11, what happens if you move while aiming a sniper rifle in Operations?",
+  "a": "Large spread; standing still has none",
+  "choices": [
+   "Nothing: movement has no effect",
+   "Only the scope sway doubles",
+   "Only the bolt cycles slower"
+  ],
+  "why": "Official S11 notes. Stop moving, then shoot.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-mech-flash",
+  "deck": "mechanics",
+  "stage": 3,
+  "q": "Since S11, how much damage does a flashbang deal?",
+  "a": "Almost none: 0.01",
+  "choices": [
+   "1 point, as before",
+   "About 5 points",
+   "About 10 points"
+  ],
+  "why": "Flashes no longer chip HP, so a flash will not show as a hit. Use it to win the entry.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-mech-detonation-silence",
+  "deck": "mechanics",
+  "stage": 3,
+  "q": "Why does movement practice in Detonation mislead you about Operations?",
+  "a": "Crouch silent walk is silent in Detonation only",
+  "choices": [
+   "Footsteps are louder in Detonation only",
+   "Running is silent in Detonation only",
+   "Crouch walk does not exist in Operations"
+  ],
+  "why": "In Operations a crouched silent walk still carries about 7.5 m.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-water-exit",
+  "deck": "mechanics",
+  "stage": 1,
+  "q": "Where can you climb out of the water since 2.0?",
+  "a": "Only at the landing platforms",
+  "choices": [
+   "Anywhere along the shore",
+   "Anywhere along the core walls",
+   "Only on the Dock piers"
+  ],
+  "why": "A pre-release preview says so; the Western Gate cannot swim straight to the Launch Area or the Dock. Find the platforms in a scouting raid.",
+  "ref": "",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-mech-jam-mark",
+  "deck": "mechanics",
+  "stage": 1,
+  "q": "Since S11, what can you mark inside the core's signal-jammed zone?",
+  "a": "Switch points and extraction points",
+  "choices": [
+   "Enemy players that you spot",
+   "Your teammates' live positions on the map",
+   "Nothing at all: no marking"
+  ],
+  "why": "Official S11 change for all maps. You still have no minimap there, so call by building and floor.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-mech-east-bridge-jump",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "You drop from the Eastern Suspension Bridge into the core. How do you avoid a broken leg?",
+  "a": "Land on the fence, then the box",
+  "choices": [
+   "Jump at a run to clear the edge",
+   "Drop onto the stairs below",
+   "Hold crouch as you land"
+  ],
+  "why": "GameWith (2026-11) warns that the straight drop fractures legs and suggests a sedative if you must take it.",
+  "ref": "a-east-bridge",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-ops-core-pair",
+  "deck": "operators",
+  "stage": 4,
+  "q": "Which two roles form the core of most recommended squads?",
+  "a": "One intel operator and one healer",
+  "choices": [
+   "Two assault operators for entry",
+   "One engineer and two assault operators",
+   "Three recon operators for intel"
+  ],
+  "why": "Tier lists disagree on rankings, but most pair intel (Hackclaw, Luna or Shepherd traps) with Stinger's healing. A May 2026 Chinese article prefers Uluru plus Shepherd instead.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-ops-stinger-pistol",
+  "deck": "operators",
+  "stage": 3,
+  "q": "What did S11 change on Stinger's Hive-Tech pistol?",
+  "a": "3 charges, 25 s of pain relief",
+  "choices": [
+   "1 charge, 20 s of pain relief",
+   "5 charges, 10 s of pain relief",
+   "3 charges and no pain relief at all"
+  ],
+  "why": "Official S11 notes; it was 1 charge and 20 s before.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-ops-stinger-rescue",
+  "deck": "operators",
+  "stage": 3,
+  "q": "What does Stinger's Expertly Rescue add in Operations?",
+  "a": "Faster revives, more HP, max-HP debuffs cleared",
+  "choices": [
+   "Revives knocked teammates through walls, from range",
+   "A second revive, even after a final knock",
+   "Free armour repair whenever you revive"
+  ],
+  "why": "It makes Stinger the safest pick to keep a client alive through a knock.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-ops-vlinder-uav",
+  "deck": "operators",
+  "stage": 3,
+  "q": "What does Vlinder's Flutter Rescue UAV do in Operations since S11?",
+  "a": "Revives a knocked teammate from range with 50 HP",
+  "choices": [
+   "Revives a knocked teammate from range with only 20 HP",
+   "Heals the whole squad by 50 HP at once",
+   "Drags a knocked teammate into cover"
+  ],
+  "why": "Official S11 notes raised it from 20 HP. It revives without exposing the rescuer.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-ops-hackclaw",
+  "deck": "operators",
+  "stage": 3,
+  "q": "What does Hackclaw's Signal Decoder show in Operations, and how often?",
+  "a": "Up to 6 enemies within 60 m ahead, every 90 s",
+  "choices": [
+   "Every enemy on the whole map, every 90 s",
+   "Up to 6 enemies within 60 m ahead, every 3 min",
+   "Up to 2 enemies within 150 m ahead, every 60 s"
+  ],
+  "why": "The 90-second cooldown is official since S11; the range comes from a shop guide. Use it before every door in the core.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-ops-shepherd-trap",
+  "deck": "operators",
+  "stage": 3,
+  "q": "What changed on Shepherd's Sonic Trap in S11 and S12?",
+  "a": "It sounds when placed and no longer blocks bullets",
+  "choices": [
+   "It became silent when placed and now blocks bullets",
+   "It now kills anyone who touches it",
+   "It can now be placed only on doors and windows"
+  ],
+  "why": "Official notes. A trap at a door still warns you of a push, but the enemy may hear you place it.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-ops-nox",
+  "deck": "operators",
+  "stage": 3,
+  "q": "How long does Nox's Silent Assault last in Operations since S12?",
+  "a": "25 s with one Nox, 15 s with two or three",
+  "choices": [
+   "25 s, however many Nox are in the squad",
+   "15 s with one Nox, 25 s with two or three Nox",
+   "40 s with one Nox, 20 s with two or three"
+  ],
+  "why": "Official S12 notes. Two Nox in one squad shorten it for both.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-ops-uluru",
+  "deck": "operators",
+  "stage": 4,
+  "q": "Why is Uluru rated highly for Space City?",
+  "a": "His loitering munition is strong in indoor fights",
+  "choices": [
+   "His drone marks enemies through walls from 90 m away",
+   "His trait lets him hear footsteps much farther",
+   "His smoke wall covers the whole Central Bridge"
+  ],
+  "why": "One May 2026 Chinese guide calls Uluru and Shepherd the strongest pair for the map's indoor fights. Other lists disagree, so treat it as one view and try him in Duel mode first.",
+  "ref": "",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-ops-toxik",
+  "deck": "operators",
+  "stage": 4,
+  "q": "What does Toxik's Adreno-Boost give allies since S11?",
+  "a": "Better handling and speed, 20 m, 25 s",
+  "choices": [
+   "Better handling and speed, 13 m range, 12 s",
+   "Health regen for allies, 20 m, 25 s",
+   "Armour repair, 13 m range, 12 s"
+  ],
+  "why": "Official S11 notes raised the range from 13 m and the duration from 12 s.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-ops-rover",
+  "deck": "operators",
+  "stage": 4,
+  "q": "What does Rover's Guard Drive do for a knocked teammate in Operations?",
+  "a": "Longer downed time; rescue clears limb injuries",
+  "choices": [
+   "An instant revive from range, with 50 HP",
+   "Hides the downed player from enemy recon gadgets",
+   "A shield that blocks fire on the downed player"
+  ],
+  "why": "Rover is a Support operator added in S11. The longer timer buys time to clear the shooter before the revive.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-ops-bioscan",
+  "deck": "operators",
+  "stage": 4,
+  "q": "Which Vlinder ability lengthens downed and dying timers in Operations?",
+  "a": "Bio Scan",
+  "choices": [
+   "Flutter Rescue UAVs",
+   "Windmill Smoke",
+   "Med Drones"
+  ],
+  "why": "Official notes. In a carry, a longer downed timer is the difference between a revive and a failed order.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-ops-ntwo",
+  "deck": "operators",
+  "stage": 4,
+  "q": "Which operator can lock a door shut with a gadget to stop a push?",
+  "a": "N-Two, with the Cryo-Flask",
+  "choices": [
+   "Sineva, with Razor Wire",
+   "Gizmo, with the Smoke Mine",
+   "Shepherd, with the Sonic Trap"
+  ],
+  "why": "Useful in Space City corridors when you park a client in a room with one way in.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-xida",
+  "deck": "glossary",
+  "stage": 1,
+  "q": "A teammate says 西大开了. What does it mean?",
+  "a": "The Western Gate is open",
+  "choices": [
+   "The Western Gate squad is dead",
+   "The west dorms are clear",
+   "The big safe is open"
+  ],
+  "why": "西大 is the Western Gate and its spawn. An open gate means a squad went into the west core.",
+  "ref": "a-western-gate",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-eryuan",
+  "deck": "glossary",
+  "stage": 1,
+  "q": "A teammate says 二员过管道了. What happened?",
+  "a": "The Employee Passage 2 squad crossed the pipe",
+  "choices": [
+   "Two enemies have crossed the Central Bridge",
+   "The Employee Passage 1 squad came through its door",
+   "Our second player has reached the pipe"
+  ],
+  "why": "二员 (also 员二) is Employee Passage 2, a spawn and a card door. Its squad heads for Test Range.",
+  "ref": "sp-employee-passage-2",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-laosan",
+  "deck": "glossary",
+  "stage": 1,
+  "q": "What is 牢三 in voice chat?",
+  "a": "The Industrial South spawn by the east bridge",
+  "choices": [
+   "The third floor of the CEO Office block",
+   "The third switch point in Black Chamber",
+   "The Industrial North spawn by the sand"
+  ],
+  "why": "The Industrial zone is called 牢区, prison zone. 牢大, 牢二 and 牢三 are its north, east and south spawns.",
+  "ref": "sp-industrial-3",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-huofa",
+  "deck": "glossary",
+  "stage": 1,
+  "q": "What is 火发 in voice chat?",
+  "a": "The Launch Area spawn",
+  "choices": [
+   "A flamethrower AI",
+   "The rocket exit countdown",
+   "A fire grenade"
+  ],
+  "why": "A Launch Area squad often takes the zipline to Centrifuge or loots the Dock.",
+  "ref": "sp-launch",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-laza",
+  "deck": "glossary",
+  "stage": 1,
+  "q": "A teammate says 我去拉闸. What is he going to do?",
+  "a": "Pull a switch for the helicopter exit",
+  "choices": [
+   "Close a door behind the squad",
+   "Drop his backpack at the bag-drop exit",
+   "Open a keycard room for the squad"
+  ],
+  "why": "Two pulled switches open the helicopter. Pulling takes time, so someone covers him.",
+  "ref": "ex-helicopter",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-diubao",
+  "deck": "glossary",
+  "stage": 1,
+  "q": "What is 丢包撤?",
+  "a": "Leaving by the bag-drop exit without a backpack",
+  "choices": [
+   "Dropping loot on the floor for a teammate",
+   "Leaving an enemy body without looting it",
+   "Leaving by the rocket exit at the pad"
+  ],
+  "why": "Knife runners plan around it: no backpack, value in rig, armour and safe box.",
+  "ref": "ex-bag-drop",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-quanjia",
+  "deck": "glossary",
+  "stage": 2,
+  "q": "A teammate says 我们去劝架. What is the plan?",
+  "a": "Third-party a fight between two squads",
+  "choices": [
+   "Stop our own squad from starting a fight",
+   "Offer the other squad a truce",
+   "Split up to search the area faster"
+  ],
+  "why": "Literally break up a fight. In 2026 it is the common Space City play, so the end of your own fight is when you are most exposed.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-jiaqiang",
+  "deck": "glossary",
+  "stage": 4,
+  "q": "A teammate says 我架楼梯口. What is he doing?",
+  "a": "Holding an angle on the stairs",
+  "choices": [
+   "Climbing up the stairs first",
+   "Placing a trap on the stairs",
+   "Looting the room under the stairs"
+  ],
+  "why": "架枪 means aiming at a door or corner and waiting.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-tianbao",
+  "deck": "glossary",
+  "stage": 4,
+  "q": "Your leader says 别舔了. What are you told?",
+  "a": "Stop looting the body or container",
+  "choices": [
+   "Stop healing and keep moving",
+   "Stop reloading in the open",
+   "Stop shooting at the AI"
+  ],
+  "why": "舔包, licking the bag, is looting. Close the bag and get ready.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-laotai",
+  "deck": "glossary",
+  "stage": 2,
+  "q": "Who is 老太?",
+  "a": "The boss Desmoulins, a sniper",
+  "choices": [
+   "The boss Hudson, in the Dock 3F room",
+   "A camper who hides in the garden",
+   "Hudson's escort vehicle"
+  ],
+  "why": "Old guides speak of the garden 老太 who snipes from far. It is the same boss, not a separate enemy.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-shudao",
+  "deck": "glossary",
+  "stage": 2,
+  "q": "What is the 鼠道 (rat path) on the 2.0 map?",
+  "a": "The back route from Centrifuge 2F to the Dock",
+  "choices": [
+   "The pipe crossing from Employee Passage 2",
+   "A tunnel under the Central Bridge to the core",
+   "The path behind the Dormitory blocks"
+  ],
+  "why": "Guides use it to slip out of Centrifuge when they hear steps at the front.",
+  "ref": "a-rat-path",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-duqiao",
+  "deck": "glossary",
+  "stage": 4,
+  "q": "What is a 堵桥 squad?",
+  "a": "A squad camping a bridge on the way out",
+  "choices": [
+   "A squad that lowers the east bridge",
+   "A squad stuck on a bridge by AI",
+   "A squad guarding its own spawn"
+  ],
+  "why": "Bridge camping at the helicopter exit is still common on Classified in 2026. Clear the bridge holds before your client crosses.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-standard-squad",
+  "deck": "carry",
+  "stage": 5,
+  "q": "What is the standard paid escort squad on the Chinese server?",
+  "a": "Two gunners and the client (双护)",
+  "choices": [
+   "One gunner and the client (单护)",
+   "Three gunners and the client",
+   "The client with one coach watching"
+  ],
+  "why": "One gunner with the client is 单护. Reports describe the gunners in front and the client behind, sometimes without a gun.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-order-style",
+  "deck": "carry",
+  "stage": 5,
+  "q": "A first-time client asks which order to choose. What do sellers advise?",
+  "a": "Safe extraction (稳撤离)",
+  "choices": [
+   "Assault (攻坚)",
+   "Clear-the-map order",
+   "Let the gunners decide mid-raid"
+  ],
+  "why": "Sellers say a new client should pick safe extraction and say so, never anything goes. The source is an advertorial.",
+  "ref": "",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-carry-loot-owner",
+  "deck": "carry",
+  "stage": 5,
+  "q": "During an order, who owns the loot?",
+  "a": "The client owns all of it and loots first",
+  "choices": [
+   "The gunners split it with the client",
+   "Whoever picks it up keeps it",
+   "The club, which pays the client later"
+  ],
+  "why": "Not giving the client loot priority is a refund reason on 比心, and gunners keeping loot is a listed complaint.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-guarantee",
+  "deck": "carry",
+  "stage": 5,
+  "q": "An ad says 120保1000w. What is guaranteed?",
+  "a": "The client extracts at least 10 million coin",
+  "choices": [
+   "The client extracts at least 1 million coin",
+   "The client extracts at least 120 million coin",
+   "The client gets 10 runs for 120 yuan"
+  ],
+  "why": "X保Y means pay X yuan, guaranteed Y Tekniq Alloys extracted; w means 10,000. The count is what the client takes out.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-failed-run",
+  "deck": "carry",
+  "stage": 5,
+  "q": "The client dies and the order fails (炸单). What is the usual remedy?",
+  "a": "A free replacement run or coin compensation",
+  "choices": [
+   "None: the risk is the client's",
+   "A refund of the client's lost gear only",
+   "A discount on the next order only"
+  ],
+  "why": "The remedy must be written into the order. Clubs that promise 追缴必赔 also pay if the publisher claws items back.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-tier-market",
+  "deck": "carry",
+  "stage": 5,
+  "q": "On which tier are paid guaranteed orders sold, per 2026 price lists?",
+  "a": "Mostly Top Secret Space City and Brakkesh",
+  "choices": [
+   "Mostly Classified Space City and Zero Dam",
+   "About equally on every tier and map",
+   "Mostly Normal-tier Zero Dam runs"
+  ],
+  "why": "Classified escorts sell for very little. Learn the craft on Classified and sell it on Top Secret.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-classified-price",
+  "deck": "carry",
+  "stage": 5,
+  "q": "About how much does a Classified escort sell for?",
+  "a": "About 9 to 12 yuan",
+  "choices": [
+   "About 90 to 120 yuan",
+   "About 300 to 400 yuan",
+   "About 600 yuan"
+  ],
+  "why": "Only video titles support it; the pages could not be read. Either way, Classified is practice, not income.",
+  "ref": "",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-carry-club-test",
+  "deck": "carry",
+  "stage": 5,
+  "q": "What does a typical club gunner test look like?",
+  "a": "A live solo or duo Top Secret raid with a kill target",
+  "choices": [
+   "An aim-trainer score sent in as a screenshot",
+   "A written quiz on Space City's exits, keycards and spawns",
+   "A Classified knife run timed by the club"
+  ],
+  "why": "Several streamed tests agree. One posted standard: solo, six kills.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-escort-vs-escort",
+  "deck": "carry",
+  "stage": 5,
+  "q": "On high-tier Space City, which enemy squads should you expect, per late-2025 reports?",
+  "a": "Other escort squads, some of them cheating",
+  "choices": [
+   "Mostly solo knife runners with no armour",
+   "Mostly new players on cheap minimum kits",
+   "Mostly trios of friends with no client to guard"
+  ],
+  "why": "Reports describe escort squads fighting escort squads. Train to protect a weak player while still winning 2v3 fights.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-global-rule",
+  "deck": "carry",
+  "stage": 5,
+  "q": "On the global server, what does the official anti-cheat page say about paying for carries?",
+  "a": "It is punishable negative behaviour",
+  "choices": [
+   "It is allowed if nobody cheats",
+   "It is allowed on Normal only",
+   "It is not mentioned at all"
+  ],
+  "why": "The page lists paying for carry services and being boosted by cheaters. Penalties range from a mode ban to an account ban.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-carry-rmt",
+  "deck": "carry",
+  "stage": 5,
+  "q": "Selling items, accounts or services for money on the global server can bring what?",
+  "a": "A ban of up to 10 years plus a rollback",
+  "choices": [
+   "A warning on the account, nothing more",
+   "A 7-day ban at the most, with no rollback",
+   "Loss of the season pass only"
+  ],
+  "why": "Official page: account or leaderboard ban of up to 10 years, and a rollback of accounts, items and progress.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-carry-cn-account",
+  "deck": "carry",
+  "stage": 5,
+  "q": "On the Chinese server, what does clause 2.6 of Tencent's agreement forbid?",
+  "a": "Letting others use your account, such as 代打代练",
+  "choices": [
+   "Squading with strangers you met online",
+   "Escorting a client while on your own account (护航)",
+   "Voice chat with the players who pay you"
+  ],
+  "why": "Penalties go up to a permanent ban. A same-squad escort where everyone plays their own account is not named in it.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-carry-login",
+  "deck": "carry",
+  "stage": 5,
+  "q": "A client offers you their login so you can farm for them. What is the clean answer?",
+  "a": "Refuse: escorts play on their own accounts",
+  "choices": [
+   "Accept, but log in through a VPN to hide it",
+   "Accept, but play only Classified raids on it",
+   "Accept, as long as the client stays offline"
+  ],
+  "why": "Piloted play breaks Tencent clause 2.6 and the global rules. Proper escorts play in the same squad on their own accounts.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-carry-zuoguache",
+  "deck": "carry",
+  "stage": 5,
+  "q": "What is 坐挂车, and who gets punished?",
+  "a": "Teaming with a cheater; the riders are punished too",
+  "choices": [
+   "A vehicle exploit; only the driver is punished",
+   "Cheating alone; only the cheater is punished",
+   "Buying coin; only the seller is punished"
+  ],
+  "why": "Since late 2025 penalties include coin clawback and bans of up to 10 years. A 2024 rule exempted random fill teammates.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-lvyan",
+  "deck": "carry",
+  "stage": 5,
+  "q": "What is a 绿演 club?",
+  "a": "One that sells clean escorts but secretly cheats",
+  "choices": [
+   "A clean club that uses green-tier gear",
+   "A club that only teaches, never escorts",
+   "A club that serves mobile players only"
+  ],
+  "why": "A December 2025 report. A client who rides with such a club can be punished for 坐挂车 without knowing.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-transfer",
+  "deck": "carry",
+  "stage": 5,
+  "q": "Two squads meet on purpose so one can hand loot to the other. Is that allowed?",
+  "a": "No: it is punished as resource transfer",
+  "choices": [
+   "Yes, if both squads agree to it",
+   "Yes, but only on Classified",
+   "Yes, as long as nobody cheats"
+  ],
+  "why": "One week in March 2026 counted over 120,000 penalties for 坐挂车 and this kind of transfer.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-no-private-add",
+  "deck": "carry",
+  "stage": 5,
+  "q": "Which client contact does a clean club's rule forbid gunners?",
+  "a": "Adding the client privately as a friend",
+  "choices": [
+   "Talking with the client on team voice",
+   "Letting the client loot every container first",
+   "Playing in the same squad as the client"
+  ],
+  "why": "Adding and then deleting friends is a cheat-escort trick to dodge group detection, so clean clubs ban it. Source: a recruitment post.",
+  "ref": "",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-carry-agree-first",
+  "deck": "carry",
+  "stage": 5,
+  "q": "Before a paid order starts, which three things are agreed in writing?",
+  "a": "Order type, value target and the remedy if it fails",
+  "choices": null,
+  "why": "Buyer guides say compensation must be in the order, and sellers set safe extraction or assault up front.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-rules-black-chamber-time",
+  "deck": "rules",
+  "stage": 2,
+  "q": "Employee Passage 2 and Industrial South both head for the Black Chamber. About when do they meet at its stairs?",
+  "a": "About 45 to 50 s after spawn (clock 29:15 to 29:10)",
+  "choices": [
+   "About 10 s after spawn (clock 29:50)",
+   "About 2 minutes after spawn (clock 28:00)",
+   "About 4 minutes after spawn (clock 26:00)"
+  ],
+  "why": "Two 2026 sources agree. Employee Passage 2 wins it by aiming at the stairs from the Test Range slope boxes before 29:15; Industrial South loses it by walking onto them.",
+  "ref": "a-black-chamber",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-rules-ceo-corridor-time",
+  "deck": "rules",
+  "stage": 2,
+  "q": "About when can squads from four spawns reach the CEO Office corridor?",
+  "a": "About 70 s after spawn (clock 28:50)",
+  "choices": [
+   "About 10 s after spawn (clock 29:50)",
+   "About 3 minutes after spawn (clock 27:00)",
+   "About 6 minutes after spawn (clock 24:00)"
+  ],
+  "why": "Western Gate, Industrial South, Employee Passage 2 and Central Command can all arrive then. At 28:50 be on an angle that watches the corridor, not in it. One video only: time it yourself.",
+  "ref": "a-ceo-office",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-rules-buoyancy-door-time",
+  "deck": "rules",
+  "stage": 2,
+  "q": "Central Command and Western Gate both go to the Buoyancy Lab. About when do they meet at its door?",
+  "a": "About 40 s after spawn (clock 29:20)",
+  "choices": [
+   "About 10 s after spawn (clock 29:50)",
+   "About 2 minutes after spawn (clock 28:00)",
+   "About 5 minutes after spawn (clock 25:00)"
+  ],
+  "why": "If you are not first there, be on an angle that watches the door at 29:20, not walking up to it. One video only: note the real time in your raids.",
+  "ref": "a-buoyancy",
+  "conf": "low",
+  "verify": true
+ },
+ {
+  "id": "c-rules-east-bridge-down",
+  "deck": "rules",
+  "stage": 2,
+  "q": "Early in the raid you see the Eastern Suspension Bridge lowered. What does it tell you?",
+  "a": "Industrial South, or a squad behind them, crossed to Black Chamber",
+  "choices": [
+   "The Launch squad is crossing to the Dock",
+   "Hudson's escort has landed in the core",
+   "The third switch has appeared in the core"
+  ],
+  "why": "The card lowers that bridge from the Industrial South side. From Printing Room 2F shoot them at range and do not follow; from Employee Passage 2 aim at the Black Chamber stairs.",
+  "ref": "a-east-bridge",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-sound-reload",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "From how far can a reload be heard?",
+  "a": "About 26 metres",
+  "choices": [
+   "About 9 metres",
+   "About 50 metres",
+   "About 13 metres"
+  ],
+  "why": "A 2026 sound test: almost as far as a standing walk (34 m). Reload behind a wall and say \"reloading\" so your partner covers you.",
+  "ref": "m-sound",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-gold-vest",
+  "deck": "mechanics",
+  "stage": 2,
+  "q": "An enemy wears a gold vest. Which of your rounds do health damage through it before it breaks?",
+  "a": "Level 5 and higher",
+  "choices": [
+   "Level 4 and higher",
+   "Level 3 and higher",
+   "Only level 6 and higher"
+  ],
+  "why": "Gold is level 5, purple level 4. A lower round only damages the vest; an equal one passes half of its armour damage to health, a higher one 75%.",
+  "ref": "m-ammo-vs-armor",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-rules-ceo-vents",
+  "deck": "rules",
+  "stage": 3,
+  "q": "What did Space City 2.0 add to the CEO Office that changes how you hold it?",
+  "a": "A glass screen facing the door, and vents to the outer hall",
+  "choices": [
+   "A shutter that seals the main door",
+   "A mounted gun covering the main door",
+   "A second big safe in the outer hall"
+  ],
+  "why": "The door can no longer aim straight into the room, and the side-room vents are a second way out. Know both before you take a client up there.",
+  "ref": "a-ceo-office",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-mech-second-knock",
+  "deck": "mechanics",
+  "stage": 4,
+  "q": "Your teammate was knocked and revived. Why must he now never go first?",
+  "a": "His next knock (二倒) is final",
+  "choices": [
+   "He cannot use meds after a revive",
+   "He cannot be revived by a drone",
+   "He loses his armour on a revive"
+  ],
+  "why": "After one revive, the next knock is final: he dies when the timer runs out or an enemy finishes him. Treat a revived client as one hit from a failed order.",
+  "ref": "m-knock-revive",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-laoban",
+  "deck": "glossary",
+  "stage": 5,
+  "q": "In a Chinese escort squad, who is the 老板?",
+  "a": "The paying client",
+  "choices": [
+   "The lead gunner",
+   "The club that sends the gunners",
+   "The best player of the enemy squad"
+  ],
+  "why": "老板 (boss) is the client; 打手 are the hired gunners. Lines like 老板跟我走 are orders to the client.",
+  "ref": "",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-carry-min-kit",
+  "deck": "carry",
+  "stage": 5,
+  "q": "A client wants to join an order with no kit at all. What must he still bring?",
+  "a": "A kit worth the lobby's minimum gear value",
+  "choices": [
+   "Nothing: the gunners carry him in",
+   "Only a pass card for the core",
+   "Only meds and ammo"
+  ],
+  "why": "Each tier asks for a minimum entry value (战备值), and meds and ammo do not count. Clubs sell minimum-value kits (卡战备) for this. The client brings that and does not fight.",
+  "ref": "m-gear-value",
+  "conf": "medium",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-paodao",
+  "deck": "glossary",
+  "stage": 1,
+  "q": "What is a knife run (跑刀)?",
+  "a": "A raid with almost no gear, to loot and leave",
+  "choices": [
+   "A raid where you may only use a knife",
+   "A sprint to the exit while under fire",
+   "A push into a room with no utility"
+  ],
+  "why": "It is the cheapest way to learn routes: little to lose, and what you carry out is profit. Knife runners leave by the bag-drop exit.",
+  "ref": "",
+  "conf": "high",
+  "verify": false
+ },
+ {
+  "id": "c-gloss-yidao",
+  "deck": "glossary",
+  "stage": 1,
+  "q": "A teammate is knocked (一倒). What does that mean?",
+  "a": "He is down but alive: a teammate can still revive him",
+  "choices": [
+   "He is dead and his loot can be taken",
+   "He lost his armour and must repair it",
+   "He is out of ammo and must fall back"
+  ],
+  "why": "The first knock can be revived within a time limit. Smoke first, then revive.",
+  "ref": "m-knock-revive",
+  "conf": "medium",
+  "verify": false
+ }
+]

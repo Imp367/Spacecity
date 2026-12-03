@@ -1,0 +1,1674 @@
+{
+ "areas": [
+  {
+   "id": "a-centrifuge",
+   "en": "Centrifuge Facility",
+   "zh": "离心机室",
+   "slang": [
+    "离心",
+    "H1",
+    "离心室"
+   ],
+   "label": "Centrifuge",
+   "x": 0.463,
+   "y": 0.482,
+   "r": 0.03,
+   "bbox": null,
+   "zone": "core",
+   "kind": "building",
+   "value": 5,
+   "heat": 4,
+   "what": "The south-west core building (H1) beside the Western Gate: the richest core building and one of the two fixed helicopter switches.",
+   "inside": "Front door: the centrifuge hall and control platform on the left, stairs straight ahead to the 2F loot rooms and server room. The 2F back door leads out to the rat path and on to the Dock. The switch was on 1F on the old map; one report puts it on the upper landing of a red-lit staircase. Season 11 changed some positions inside. You can drop from 2F into a small boiler room beside it (old map).",
+   "loot": "About 31 fixed spots (old-map count). Red spots: 1F glass-room table (keycard, very likely), hospital beds (medical red), switch-side tables (satellite dish), 2F desk by the door (Heart of Africa), 2F computer desk (tank model), pillar behind the safe (graphics card), opposite the weapon box (rocket fuel), server-room floor (electronics). Safes in the 2F rooms.",
+   "fight": "West Gate squads are inside seconds after they open the gate, and Launch squads come up next. The switch spot is a choke: whoever holds the ground above it wins. Old map: West Gate holds the launch-bridge entrance for about 15 s at about 70 s after spawn (clock 28:50) to catch Launch. Late in the raid players watch the helicopter exit from the Centrifuge stairs.",
+   "carry": "Take the 1F key spots first, then 2F, with one gunner listening at the 2F door. Launch bridge intact and a CEO mission up: Launch usually goes CEO, so you can loot. Bridge broken: take only the 1F items and leave by the 2F back door to the rat path and Dock at the first steps you hear. Never park the client at the switch.",
+   "links": [
+    "a-buoyancy",
+    "a-central-garden",
+    "a-western-gate",
+    "a-rat-path"
+   ],
+   "since": "legacy",
+   "conf": "high",
+   "src": [
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://www.dtgre.com/2026/09/delta-force-season-11-space-city-extraction-guide.html",
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://df.qq.com/cp/a20240729directory/"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-buoyancy",
+   "en": "Buoyancy Lab",
+   "zh": "浮力室",
+   "slang": [
+    "浮力",
+    "H2"
+   ],
+   "label": "Buoyancy",
+   "x": 0.468,
+   "y": 0.425,
+   "r": 0.03,
+   "bbox": null,
+   "zone": "core",
+   "kind": "building",
+   "value": 4,
+   "heat": 5,
+   "what": "The north-west core building (H2) with a deep diving pool: rich loot and the most dangerous core building, easy to get into and hard to get out of.",
+   "inside": "Front door, or the badge door on the right into the work area. Stairs on the left go to the 2F command room and the 4F meeting room. A deep diving pool with big drops, inner stairs and an inner zipline. Since 2.0 water-level controllers can flood the pool. From minute 15 of the raid (clock 15:00) it may hold the random third switch, reported to be by the stairs (unconfirmed). Infirmary keycard room.",
+   "loot": "About 22 spots (old-map count). A small safe in the deep pool and a safe at the bottom. The Infirmary card is cheap and rated 5 of 5: an open red spot. A satellite dish can lie in the infirmary's free room. There may be a clothing-room card room here: unconfirmed.",
+   "fight": "Central Command and West Gate squads meet at the Buoyancy door about 40 s after spawn (clock 29:20) if both go there. Fights are vertical: the squad on the upper floors wins, and players down in the pool are trapped. After minute 15 the random switch, if it spawns here, draws campers.",
+   "carry": "Do not send the client into the pool until the floors above are yours. Come in after the opening rush, not at 29:20. If both West Gate and Central Command squads are near, skip it.",
+   "links": [
+    "a-centrifuge",
+    "a-test-range",
+    "a-ceo-office",
+    "a-central-bridge",
+    "a-employee-passage-1",
+    "a-western-gate"
+   ],
+   "since": "legacy",
+   "conf": "high",
+   "src": [
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml",
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://mp1st.com/news/delta-force-season-morphosis-update-unleashed-via-patch-1-037-110",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://news.17173.com/content/08182025/003601594.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-test-range",
+   "en": "Test Range",
+   "zh": "蓝室",
+   "slang": [
+    "蓝室",
+    "H3"
+   ],
+   "label": "Test Range",
+   "x": 0.557,
+   "y": 0.416,
+   "r": 0.028,
+   "bbox": null,
+   "zone": "core",
+   "kind": "building",
+   "value": 4,
+   "heat": 3,
+   "what": "The north-east core building (H3), Blue Room to Chinese players: a fixed helicopter switch, three keycard rooms, and the least dangerous core building on Classified.",
+   "inside": "Front door: left to 1F and a sunken pit with a big safe; the stairs opposite the door go to 2F, with a keycard room and the Glass Room. Season 11 moved its switch. Reports put it on the 1F wall by the Glass Room, or one floor up (one report: a wall panel up a ladder by the yellow staircase). AI snipers were on the roof on the old map. Keycard rooms: Data Center, Glass Room, Core. Unconfirmed: check the switch and the roof in a raid.",
+   "loot": "Big safe in the sunken pit. Glass Room card, a top-rated look-first card: look through the glass and open only if a red lies on the table or sofa. Data Center: electronics and 3 servers. Core room: 1 big and 1 small safe; you can only peek by jumping on the railings. A keycard can spawn on the 2F first-room table (rare, old map).",
+   "fight": "EP2 squads come over the pipe about 10 s after spawn (clock 29:50) and usually own it first. Pulling the switch leaves you exposed. More players camped this switch than the Centrifuge switch on the old map. EP2 players aim from the slope boxes toward Black Chamber.",
+   "carry": "Check the roof for AI snipers and clear them before you approach. Park the client in the pit or by the Glass Room only after 2F is clear; one gunner pulls the switch while the other stays with the client and covers the stairs. If an EP2 squad is already inside, go elsewhere.",
+   "links": [
+    "a-buoyancy",
+    "a-black-chamber",
+    "a-employee-passage-2",
+    "a-central-bridge"
+   ],
+   "since": "legacy",
+   "conf": "high",
+   "src": [
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://www.dtgre.com/2026/09/delta-force-season-11-space-city-extraction-guide.html",
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://deltaforcetools.gg/map/space-city"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-black-chamber",
+   "en": "Black Chamber",
+   "zh": "黑室",
+   "slang": [
+    "黑室",
+    "H4"
+   ],
+   "label": "Black Chamber",
+   "x": 0.553,
+   "y": 0.475,
+   "r": 0.03,
+   "bbox": null,
+   "zone": "core",
+   "kind": "building",
+   "value": 3,
+   "heat": 4,
+   "what": "The south-east core building (H4): the main stairs up to the CEO Office, a server keycard room, and the first stop after the Eastern Suspension Bridge.",
+   "inside": "Front door; the stairs on the left go to the 2F command room and on to the 4F CEO Office, the usual way up. A small room under the stairs. Keycard room: Black Chamber Server Room. From minute 15 (clock 15:00) it may hold the random third switch, reported to be by the small free safe (unconfirmed).",
+   "loot": "About 10 spots (old-map count), with aviation crates and a small safe. Server Room card: 3 servers with blade servers and disk arrays, but rated 2 of 5 because the room is dangerous. Old-map reds: a medical red in the computer bag of the under-stairs room, a graphics card in a 2F computer case.",
+   "fight": "Industrial South and EP2 squads meet at the Black Chamber stairs about 45 s after spawn (clock 29:15). EP2 players aim at the stairs from the Test Range slope. Every squad that rushes the CEO Office passes through here.",
+   "carry": "Treat the stairs as a kill zone for the first two minutes. Let the stairs fight finish, then clear upward. Never park the client on the stairs or in the server-room doorway.",
+   "links": [
+    "a-test-range",
+    "a-ceo-office",
+    "a-central-garden",
+    "a-east-bridge"
+   ],
+   "since": "legacy",
+   "conf": "high",
+   "src": [
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://news.17173.com/content/08182025/003601594.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-ceo-office",
+   "en": "CEO Office",
+   "zh": "总裁室",
+   "slang": [
+    "总裁",
+    "总裁办"
+   ],
+   "label": "CEO Office",
+   "x": 0.507,
+   "y": 0.458,
+   "r": 0.022,
+   "bbox": null,
+   "zone": "core",
+   "kind": "building",
+   "value": 5,
+   "heat": 5,
+   "what": "The building raised at 4F in the middle of the core: a big safe, the reception keycard room and the most contested loot. Squads that go up early often get trapped there.",
+   "inside": "Old map: reached only by stairs and ladders from inside Buoyancy and Black Chamber, guarded by an AI machine-gunner with a level 5 helmet and flamethrower elites. The 2.0 rework rebuilt it with more room. A bulletproof glass screen faces the door, and a vent from the scratch-card room to the outer hall is a second exit (2.0 preview).",
+   "loot": "Big safe, likely to hold tech reds such as the MandelBrick Supercomputing Unit. CEO Office Reception card: 2 big safes and a Heart of Africa spot, but the card costs millions and is rated the worst value. Open it only if the client pays for it or few players are left in the raid.",
+   "fight": "West Gate, Industrial South, EP2 and Central Command squads can all reach the CEO corridor about 70 s after spawn (clock 28:50). Squads that go up early get trapped: they get the loot but no way out (包吃不包撤).",
+   "carry": "Never take a client up without an exit plan. Go after the 28:50 rush, with one gunner holding the stairs below. If a squad comes up the stairs, use the second exit instead of fighting at the door.",
+   "links": [
+    "a-buoyancy",
+    "a-black-chamber"
+   ],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f",
+    "https://mp1st.com/news/delta-force-season-morphosis-update-unleashed-via-patch-1-037-110",
+    "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+    "https://news.17173.com/content/08182025/003601594.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-central-garden",
+   "en": "Central Garden",
+   "zh": "中心花园",
+   "slang": [
+    "花园"
+   ],
+   "label": "Garden",
+   "x": 0.508,
+   "y": 0.54,
+   "r": 0.03,
+   "bbox": null,
+   "zone": "core",
+   "kind": "yard",
+   "value": 1,
+   "heat": 4,
+   "what": "The open plaza in the south of the core under the CEO Office, beside the helicopter exit and the start of the launch bridge.",
+   "inside": "Open ground between the four buildings and the south edge of the core, with a raised platform. Since S11 it holds a one-way executive elevator up to the CEO area and an exclusive exit, used only in Polaris Patrol by Squad Desmoulins or a player who holds the Access Card.",
+   "loot": "",
+   "fight": "Wide open and crossed by everyone moving between Centrifuge, Black Chamber and the bridge. When the AI boss Desmoulins is in the raid, the boss can appear on the garden platform under the CEO Office with an M700 sniper rifle (old map). Squads waiting for the helicopter hide around here late in the raid.",
+   "carry": "Cross it, never stop in it. Move the client along the building walls and smoke the open middle. If Desmoulins is in the raid, keep away from the water edge on the launch side.",
+   "links": [
+    "a-centrifuge",
+    "a-black-chamber",
+    "a-launch-bridge",
+    "a-rat-path"
+   ],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://www.dtgre.com/2026/09/delta-force-season-11-space-city-extraction-guide.html",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-western-gate",
+   "en": "Western Gate",
+   "zh": "西区大门",
+   "slang": [
+    "西大",
+    "西大门"
+   ],
+   "label": "Western Gate",
+   "x": 0.388,
+   "y": 0.421,
+   "r": 0.02,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "gate",
+   "value": 1,
+   "heat": 4,
+   "what": "The keycard gate on the west moat that opens straight into the core beside Centrifuge; the spawn outside it has the same name.",
+   "inside": "A gate on the bridge over the west moat, opened with the Western Gate keycard. Since 2.0 the water under the gate bridge is a hard-to-spot place to hide. You cannot swim straight from here to the Launch Area or the Dock.",
+   "loot": "No loot. The card is a must-carry pass card (rated 5 of 5). One open costs about 40,000 coin on Classified and 80,000 on Top Secret (2026 price).",
+   "fight": "Dorm snipers watch the gate while you open it. An open gate tells everyone that a squad is in the west core, usually Centrifuge: Central Command then goes to Test Range, Launch loots the Dock instead of Centrifuge, and the Dorm squad follows in after looting.",
+   "carry": "Use the card from the left side, with your back to the shutter. Once it opens, take two steps right to leave the Dorm sightline, and smoke the opening. The client goes through behind the smoke, never first.",
+   "links": [
+    "a-dormitory",
+    "a-centrifuge",
+    "a-buoyancy"
+   ],
+   "since": "legacy",
+   "conf": "high",
+   "src": [
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://deltaforcetools.gg/map/space-city",
+    "https://news.17173.com/content/01042026/132118531.shtml",
+    "https://news.17173.com/content/08182025/003601594.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-employee-passage-2",
+   "en": "Employee Passage 2",
+   "zh": "员工通道2",
+   "slang": [
+    "员2",
+    "二员",
+    "员二门"
+   ],
+   "label": "Emp. Passage 2",
+   "x": 0.592,
+   "y": 0.34,
+   "r": 0.02,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "passage",
+   "value": 1,
+   "heat": 4,
+   "what": "The north-east keycard passage over the moat with a fast pipe crossing straight to Test Range; the spawn beside it has the same name.",
+   "inside": "The Employee Passage keycard door, then an exposed pipe crossing over the water to Test Range, with an aviation crate on the way. Without a card you go under the Central Bridge toward Buoyancy, or take a zipline on the right. The spawn moved indoors in 2.0 and was rebalanced again in S9.",
+   "loot": "An aviation crate on the pipe route. A medical pile on the passage 2F (old map). As a fallback loot stop, use the passage aviation crate and a water room nearby.",
+   "fight": "The pipe is the danger window: Central Command shoots it from the bridge and 1F, and a Printing Room 2F player gets one shot at the junction. Since 2.0 EP2 crosses about 10 s after spawn (clock 29:50), so only very fast players catch the last ones crossing. An open EP2 door tells others a squad went to Test Range.",
+   "carry": "Always smoke the pipe before the client crosses, and cross as early as you can. Without a card, do not put the client on the exposed zipline.",
+   "links": [
+    "a-test-range",
+    "a-central-bridge",
+    "a-desert",
+    "a-industrial-zone"
+   ],
+   "since": "legacy",
+   "conf": "high",
+   "src": [
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://deltaforce.garena.com/en/news/all/YVRATP",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://deltaforcetools.gg/map/space-city"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-central-bridge",
+   "en": "Central Bridge",
+   "zh": "中控桥",
+   "slang": [
+    "中控桥",
+    "中桥"
+   ],
+   "label": "Central Bridge",
+   "x": 0.512,
+   "y": 0.357,
+   "r": 0.022,
+   "bbox": null,
+   "zone": "bridge",
+   "kind": "bridge",
+   "value": 1,
+   "heat": 5,
+   "what": "The long open bridge from Central Command south over the moat into the core: the main north entrance and the classic choke.",
+   "inside": "Wide and exposed, with a moored airship hull on it. A zipline runs from the Central Command balcony across. An AI sniper behind the bridge shoots at your back (old map).",
+   "loot": "",
+   "fight": "Held from Central Command 2F and its windows. On the old map, Central Command squads ran up its right side to catch EP2 before they smoked. Listen for steps under the bridge before you cross. Late in the raid, players who want to surrender signal here (seen on Top Secret).",
+   "carry": "Never walk the client across in the open: smoke it or cross fast, or use Employee Passage 1 instead. Listen for steps underneath before you go.",
+   "links": [
+    "a-central-command",
+    "a-buoyancy",
+    "a-test-range",
+    "a-employee-passage-2"
+   ],
+   "since": "legacy",
+   "conf": "high",
+   "src": [
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.bilibili.com/video/BV1cCPizeEeA",
+    "https://df.qq.com/cp/a20240729directory/"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-employee-passage-1",
+   "en": "Employee Passage 1",
+   "zh": "员工通道1",
+   "slang": [
+    "员1",
+    "员一"
+   ],
+   "label": "Emp. Passage 1",
+   "x": 0.411,
+   "y": 0.356,
+   "r": 0.02,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "passage",
+   "value": 1,
+   "heat": 2,
+   "what": "The north-west keycard passage between the Dormitory and the Central Bridge: a way into the core that avoids the bridge.",
+   "inside": "A keycard door and a short crossing over the moat into the north-west of the core, toward Buoyancy and Centrifuge. Open it with an Employee Passage card. Unconfirmed: whether the same card opens Employee Passage 2.",
+   "loot": "",
+   "fight": "Quiet compared with the bridge. Dorm squads use it when the Western Gate stays closed, and West Gate squads use it to skip the Dorm fight.",
+   "carry": "A cautious way in with a client: go round the outside to here instead of fighting at the Dorm, and send the client through only after you have checked the far side.",
+   "links": [
+    "a-dormitory",
+    "a-central-command",
+    "a-buoyancy"
+   ],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [
+    "https://deltaforcetools.gg/map/space-city",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.taptap.cn/moment/564129131101424794"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-east-bridge",
+   "en": "Eastern Suspension Bridge",
+   "zh": "东区吊桥",
+   "slang": [
+    "东吊",
+    "东吊桥"
+   ],
+   "label": "East Bridge",
+   "x": 0.628,
+   "y": 0.492,
+   "r": 0.02,
+   "bbox": null,
+   "zone": "bridge",
+   "kind": "bridge",
+   "value": 1,
+   "heat": 3,
+   "what": "The keycard drawbridge from the Tank Farm over the water into the south-east of the core by Black Chamber: the Industrial South spawn's way in.",
+   "inside": "The Eastern Bridge key lowers the bridge; a zipline is there too (named in the S12 notes). When you jump down into the core, land on the fence, then the box: a straight jump can break your legs. Break a window from outside to unlock the door, so you are not shot while you use the card.",
+   "loot": "A pass card only, rated 1 of 5 for knife-runners. Since 2.0 you can swim out of the industrial zone for free. Swimmers cannot climb straight into the core.",
+   "fight": "A lowered bridge means an industrial squad crossed toward Black Chamber. Snipers on the Launch side and the Assembly side shoot players crossing. S9 rebalanced the spawn here.",
+   "carry": "Smoke twice before you cross: one toward the Launch Area, one toward the Assembly Room. Cross only when nobody watches the bridge line.",
+   "links": [
+    "a-tank-farm",
+    "a-black-chamber"
+   ],
+   "since": "legacy",
+   "conf": "high",
+   "src": [
+    "https://deltaforcetools.gg/map/space-city",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://deltaforce.garena.com/en/news/all/YVRATP",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://news.17173.com/content/08182025/003601594.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-dock",
+   "en": "Dock",
+   "zh": "码头",
+   "slang": [
+    "码头"
+   ],
+   "label": "Dock",
+   "x": 0.462,
+   "y": 0.565,
+   "r": 0.04,
+   "bbox": [
+    0.405,
+    0.527,
+    0.505,
+    0.598
+   ],
+   "zone": "dock",
+   "kind": "building",
+   "value": 4,
+   "heat": 3,
+   "what": "The 2.0 pier complex south-west of the core below Centrifuge: 35 loot points, Hudson's boss room on 3F, and the last loot stop on the way to the bag-drop exit.",
+   "inside": "Guard booth, 1F, 2F, a lounge with a bar, a hole through to more rooms, and stairs to the 3F office and Hudson's boss room, which has a lift inside. A roller shutter where his escort comes out. Reached by the rat path from Centrifuge's 2F back door, by a zipline from the broken launch bridge, and by water. Cover moved in S11.",
+   "loot": "Route: guard booth, 1F drawer by the red screen, premium storage box at the closed north-east door, 2F computer case and climbing bag, lounge premium suitcase by the window, two more cases through the hole, then the 3F office. When Hudson is dead the side room has a safe and a premium storage box. A solo knife-runner can make about 500k here.",
+   "fight": "Quiet early: Launch squads often skip it for Centrifuge. A sealed 3F boss-room door at spawn means Hudson is in this raid (and 2 fewer containers). His escort arrives at about clock 24:00 (minute 6): a broadcast goes to the whole map and a helicopter brings it. The escort patrols the core without entering buildings.",
+   "carry": "A good client area early: loot it while the core rush happens. Listen toward Centrifuge for squads coming down the rat path. Do not take on Hudson's escort with a client.",
+   "links": [
+    "a-rat-path",
+    "a-launch-bridge"
+   ],
+   "since": "2.0",
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://mp1st.com/news/delta-force-season-morphosis-update-unleashed-via-patch-1-037-110",
+    "https://news.qq.com/rain/a/20260212A0697B00",
+    "https://news.17173.com/content/02092026/130915526.shtml",
+    "https://news.17173.com/content/02132026/095210775.shtml",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://news.17173.com/content/01022026/202023179.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-rat-path",
+   "en": "Rat Path",
+   "zh": "鼠道",
+   "slang": [
+    "鼠道"
+   ],
+   "label": "Rat Path",
+   "x": 0.452,
+   "y": 0.518,
+   "r": 0.018,
+   "bbox": null,
+   "zone": "dock",
+   "kind": "passage",
+   "value": 1,
+   "heat": 3,
+   "what": "The back route from Centrifuge's 2F back door down to the Dock: the standard escape when you hear a squad coming into Centrifuge.",
+   "inside": "It runs from the Centrifuge 2F back door to the Dock. No source maps its exact line, so this point sits between the two. Before 2.0 the back route was different: the rat hole from Black Chamber toward the Horizontal Test Site. Unconfirmed: check the line in a raid.",
+   "loot": "",
+   "fight": "Squads leaving Centrifuge meet Dock looters here. Watch the rat path and the Dock for enemies.",
+   "carry": "Your client's emergency exit from Centrifuge: tell them before you go in that steps on 2F mean back door, rat path, Dock.",
+   "links": [
+    "a-centrifuge",
+    "a-dock",
+    "a-central-garden"
+   ],
+   "since": "2.0",
+   "conf": "low",
+   "src": [
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "a-central-command",
+   "en": "Central Command Building",
+   "zh": "中控楼",
+   "slang": [
+    "中控"
+   ],
+   "label": "Central Cmd",
+   "x": 0.505,
+   "y": 0.28,
+   "r": 0.04,
+   "bbox": [
+    0.445,
+    0.245,
+    0.57,
+    0.335
+   ],
+   "zone": "ring",
+   "kind": "building",
+   "value": 4,
+   "heat": 5,
+   "what": "The big north building at the head of the Central Bridge: the best outer loot, a 2F big safe and overwatch on the bridge, and the most dangerous outer area.",
+   "inside": "1F lecture hall and meeting room; 2F with the big safe and a balcony with a zipline toward the bridge; the Central Command Room 3F keycard room. Skip the front door: go in by the west back door or the east 2F window.",
+   "loot": "About 29 spots (old-map count). The 2F big safe (大面包); the tables near it can hold reds. Two rocket-fuel spots and a Heart of Africa spot by the lecture hall, and the only big safe in the outer ring on Classified. 3F card room: cheap, an open red spot, rated 5 of 5.",
+   "fight": "Players call this spawn the Warden (典狱长): from the balcony one squad can watch EP2's pipe, the bridge, the desert and the West Gate side. Every squad can reach the building and the bridge, and Industrial North comes over the desert. Do not linger.",
+   "carry": "Take two things (1F fuel spot, 2F safe) and leave. Put the client behind the balcony wall while you watch the bridge. Painkiller before the zipline. Watch the east side of 2F.",
+   "links": [
+    "a-central-bridge",
+    "a-employee-passage-1",
+    "a-desert",
+    "a-dormitory"
+   ],
+   "since": "legacy",
+   "conf": "high",
+   "src": [
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://news.17173.com/content/08182025/003601594.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-dormitory",
+   "en": "Dormitory",
+   "zh": "宿舍区",
+   "slang": [
+    "宿舍",
+    "宿舍楼"
+   ],
+   "label": "Dormitory",
+   "x": 0.33,
+   "y": 0.36,
+   "r": 0.045,
+   "bbox": [
+    0.285,
+    0.295,
+    0.385,
+    0.445
+   ],
+   "zone": "ring",
+   "kind": "building",
+   "value": 4,
+   "heat": 4,
+   "what": "Three two-storey dorm blocks in the north-west: the richest outer loot with many satellite dishes, a keycard room, and a spawn that nearly always fights West Gate.",
+   "inside": "Buildings 1, 2 and 3 around a courtyard, a terrace with a parasol, and a car park on the south side. An umbrella shortcut leads from the bin in the middle up to the terrace. Dorm 3 Back Room is the keycard room. A flight case stands north of the dorms.",
+   "loot": "Nicknamed the satellite-dish wholesale market: SATCOM antennas on the shelf under the stairs and on the table by the entrance doors. Dorm 3 Back Room card: Heart of Africa and furniture reds; peek through the glass from the balcony first (rated 5 of 5). A keycard can spawn in the open on Dorm 3 2F, next to the laptop (2025 report).",
+   "fight": "West Gate rushers catch Dorm players climbing to 2F about 15 s after spawn (clock 29:45). Ambush spots: the bin under the terrace, the terrace parasol and stairs, and a sniper in the south car park. The Dorm squad can reach the terrace before West Gate does.",
+   "carry": "One player watches from Building 2 2F; park the client indoors, never in the car park. If West Gate pushes, leave by the door beside the weapon box and go to Buoyancy. Do not loot all three blocks before you know the gate state.",
+   "links": [
+    "a-western-gate",
+    "a-employee-passage-1",
+    "a-central-command"
+   ],
+   "since": "legacy",
+   "conf": "high",
+   "src": [
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://deltaforcetools.gg/map/space-city"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-launch-bridge",
+   "en": "Launch Bridge",
+   "zh": "发射桥",
+   "slang": [
+    "发射桥",
+    "桥下",
+    "断桥"
+   ],
+   "label": "Launch Bridge",
+   "x": 0.5,
+   "y": 0.605,
+   "r": 0.03,
+   "bbox": null,
+   "zone": "bridge",
+   "kind": "bridge",
+   "value": 2,
+   "heat": 4,
+   "what": "The long causeway from the south corner of the core to the Launch Area: AI shield soldiers and machine-gunners, bridge campers, and the Operation Ascended pickup.",
+   "inside": "Grass on the bridge, a pipe under it and a truck under it are the classic hiding spots. A zipline stands at the Operation Ascended pickup point (S12 notes). In the Broken-Bridge event (断桥) the bridge is broken, many AI spawn on it, and since 2.0 a zipline runs from the broken bridge to the Dock.",
+   "loot": "In the Broken-Bridge event a return capsule appears: the container with the best chance of red and gold items. On Classified the event adds only that one container (official data). On Top Secret it adds 62 containers across the map, mostly in the core.",
+   "fight": "Bridge campers (堵桥) still sit here, and since 2.0 they post a watcher on the Dock. Bridge AI kills careless players before anyone sees it. Launch and West Gate squads snipe each other along it at the start.",
+   "carry": "Keep the client in cover from the bridge machine-gunner, cross under a long smoke, and never walk the water edge (sharks, and Desmoulins if present).",
+   "links": [
+    "a-central-garden",
+    "a-launch-area",
+    "a-dock",
+    "a-horizontal-test"
+   ],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.233leyuan.com/post-detail/2066574712535642112",
+    "https://df.qq.com/cp/a20240729directory/"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-launch-area",
+   "en": "Launch Area",
+   "zh": "发射区",
+   "slang": [
+    "发射区",
+    "发射",
+    "火箭平台"
+   ],
+   "label": "Launch Area",
+   "x": 0.455,
+   "y": 0.7,
+   "r": 0.045,
+   "bbox": [
+    0.37,
+    0.655,
+    0.515,
+    0.8
+   ],
+   "zone": "outer",
+   "kind": "yard",
+   "value": 2,
+   "heat": 2,
+   "what": "The cross-shaped rocket pad at the south end of the causeway: the most remote and safest spawn at the start, and the home of the rocket exit.",
+   "inside": "Rocket platform with the rocket bay; the causeway leads north-east into the core. Since 2.0 a zipline runs to Centrifuge. The Operation Ascended mission is picked up on the Launch Area bridge.",
+   "loot": "Only 8 official loot points. Its value is the quiet start and the rocket exit.",
+   "fight": "Quiet early. During Operation Ascended, AI waves climb onto the platform and a second helicopter wave drops two snipers at the far left of the bridge. Other squads hide behind crates near the mission to steal the exit. If Desmoulins spawns here and a squad also spawned here, the boss appears at about clock 25:00, about 5 minutes in (old map).",
+   "carry": "The safest place to start a client. Take the zipline to Centrifuge for a way in without a fight. Or go to the Dock first when the Western Gate squad is busy in Centrifuge: an open Western Gate is the sign. Unconfirmed: how you see the gate from Launch.",
+   "links": [
+    "a-launch-bridge",
+    "a-horizontal-test"
+   ],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-horizontal-test",
+   "en": "Horizontal Test Site",
+   "zh": "水平试车场",
+   "slang": [
+    "小米之家",
+    "水平",
+    "试车场"
+   ],
+   "label": "H. Test Site",
+   "x": 0.625,
+   "y": 0.63,
+   "r": 0.045,
+   "bbox": [
+    0.53,
+    0.55,
+    0.67,
+    0.69
+   ],
+   "zone": "outer",
+   "kind": "yard",
+   "value": 2,
+   "heat": 3,
+   "what": "The south-east peninsula with fuel tanks and a test workshop: little loot, and the bag-drop exit at its tip.",
+   "inside": "Tank yards and a test workshop joined to the causeway. Chinese players call the building at the bag-drop exit 小米之家 (Xiaomi Home). Players hide in a train car with a field-supply pile (old map). Since 2.0 there is water on both sides, a safer swim route to the exit.",
+   "loot": "9 official loot points and a SATCOM antenna spot (community marker). Launch players can loot here first: few AI.",
+   "fight": "Late in the raid this is about the exit: campers arrive a minute or two early and hide beside the bag-drop zone (seen on Top Secret).",
+   "carry": "Bring the client in late, from the water side, check the hiding spots beside the zone first, and keep the client off the open path.",
+   "links": [
+    "a-launch-bridge",
+    "a-launch-area"
+   ],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://www.bilibili.com/video/BV1cCPizeEeA",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://deltaforcetools.gg/map/space-city"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-industrial-zone",
+   "en": "Industrial Zone",
+   "zh": "工业区",
+   "slang": [
+    "牢区",
+    "工业区"
+   ],
+   "label": "Industrial",
+   "x": 0.675,
+   "y": 0.27,
+   "r": 0.03,
+   "bbox": [
+    0.635,
+    0.225,
+    0.745,
+    0.4
+   ],
+   "zone": "ring",
+   "kind": "yard",
+   "value": 3,
+   "heat": 3,
+   "what": "The walled factory block in the north-east, called 牢区 (prison zone) by players: the Printing, Assembly and Hoisting Rooms and three industrial spawns.",
+   "inside": "A north yard with a road coming in from the north, the Printing Room hall, then the Hoisting and Assembly Rooms, with the curved Tank Farm to the south. Holds: Printing Room 2F (strong), behind trucks, between the lift vehicle and the street lamp, the Assembly entrance, the eastern shrubs and the fuel-tank tops.",
+   "loot": "About 26 spots (old-map count), with many rocket-fuel spots, and the daily password room on Assembly 2F.",
+   "fight": "Only two of the three industrial spawns hold a squad each raid, so expect one neighbour squad. Industrial squads fight each other first or leave toward the core. Industrial South footsteps are loud: when you hear them, move. Unconfirmed: the two-of-three rule.",
+   "carry": "Deal with your neighbour squad first or leave quietly. Do not walk the client through the open yards while another industrial squad is alive.",
+   "links": [
+    "a-printing-room",
+    "a-assembly-room",
+    "a-hoisting-room",
+    "a-tank-farm",
+    "a-desert",
+    "a-employee-passage-2"
+   ],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-printing-room",
+   "en": "Printing Room",
+   "zh": "打印室",
+   "slang": [
+    "打印室"
+   ],
+   "label": "Printing Room",
+   "x": 0.71,
+   "y": 0.32,
+   "r": 0.03,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "The big north hall of the industrial zone: a 2F computer room and rocket-fuel spots, and 2F is the strongest hold in the east.",
+   "inside": "A 2F print room with a drop to the room below and a computer room. On the old map a code room was here; now the password door is in the Assembly Room 2F. S9 rebalanced the spawn near the print room.",
+   "loot": "Rocket-fuel spots (nickname: the rocket-fuel wholesale base). 2F can hold a red item.",
+   "fight": "From Printing Room 2F at the junction you get one shot at EP2 on the pipe about 10 s after spawn (clock 29:50). Hold 2F and watch the Tank Farm and Assembly before any face-to-face fight.",
+   "carry": "Park the client on 2F with you: it is the best overwatch in the east.",
+   "links": [
+    "a-industrial-zone",
+    "a-assembly-room",
+    "a-hoisting-room"
+   ],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://deltaforce.garena.com/en/news/all/YVRATP",
+    "https://deltaforcetools.gg/map/space-city"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-assembly-room",
+   "en": "Assembly Room",
+   "zh": "组装室",
+   "slang": [
+    "组装",
+    "组装室"
+   ],
+   "label": "Assembly Room",
+   "x": 0.712,
+   "y": 0.375,
+   "r": 0.025,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 3,
+   "heat": 3,
+   "what": "The densest loot building in the industrial zone, with the daily password room on 2F and a zipline.",
+   "inside": "West side: a production line. East side: a two-storey workshop with offices. The password door is on 2F next to the control room; go in by the main entrance and upstairs. Assembly Workshop 2F Lab is a keycard room. A zipline here is named in the S12 notes.",
+   "loot": "Password room: often high-tier weapons and thermal scopes, and a satellite dish on the table. The code changes every day: look it up for your server the same day. 2F Lab card: few containers, rated 4 of 5 for industrial spawns. Rocket fuel can lie on the yellow rails.",
+   "fight": "Enemies regularly show up in the Assembly Room and the Tank Farm; flank from the Hoisting Room. Players hold the Assembly entrance and the fuel-tank tops above it.",
+   "carry": "Open the password room only once you know where the neighbour squad is; one gunner holds the stairs while the client loots.",
+   "links": [
+    "a-printing-room",
+    "a-hoisting-room",
+    "a-tank-farm",
+    "a-industrial-zone"
+   ],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [
+    "https://m.18183.com/gonglue/202607/akfka3ug.html",
+    "https://news.17173.com/content/02062026/174450454.shtml",
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "https://news.17173.com/content/08182025/003601594.shtml",
+    "https://deltaforcetools.gg/map/space-city"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-desert",
+   "en": "Desert (sand slope)",
+   "zh": "沙地",
+   "slang": [
+    "沙地"
+   ],
+   "label": "Desert",
+   "x": 0.615,
+   "y": 0.288,
+   "r": 0.025,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "yard",
+   "value": 1,
+   "heat": 3,
+   "what": "The sandy slope between the Industrial North spawn and Central Command: the route west toward Central Command and Employee Passage 2, with a view of EP2.",
+   "inside": "Open sand with rocks, reached through a small gate from the Industrial North spawn. Players take the sand path, not the grass, to stay unseen. This point is read from the image and the route descriptions; no source marks it.",
+   "loot": "Bird nest and a painkiller spot on the route, and a manhole (old map).",
+   "fight": "From the rock in front of the small gate you can see whether EP2 has crossed. From the south part of the desert you can shoot at squads using EP2. At the start you get only a 1 to 2 s window from the slope bottom, since EP2 moved indoors. Central Command 2F watches the desert.",
+   "carry": "Walk the sand line, not the grass, and do not stop where Central Command 2F can see you.",
+   "links": [
+    "a-central-command",
+    "a-employee-passage-2",
+    "a-industrial-zone"
+   ],
+   "since": "legacy",
+   "conf": "low",
+   "src": [
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "a-hoisting-room",
+   "en": "Hoisting Room",
+   "zh": "吊装室",
+   "slang": [
+    "吊装室"
+   ],
+   "label": "Hoisting Room",
+   "x": 0.665,
+   "y": 0.372,
+   "r": 0.025,
+   "bbox": null,
+   "zone": "ring",
+   "kind": "building",
+   "value": 1,
+   "heat": 2,
+   "what": "The hall west of the Assembly Room (also called the Crane Room): little loot, but a covered flank route in industrial fights.",
+   "inside": "A big open hall between the industrial yard and the Tank Farm.",
+   "loot": "Little loot.",
+   "fight": "Flank the Assembly Room fight from here. Industrial squads fight here and in the Printing Room.",
+   "carry": "Use it as a covered path, not a place to stop.",
+   "links": [
+    "a-assembly-room",
+    "a-printing-room",
+    "a-tank-farm",
+    "a-industrial-zone"
+   ],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://deltaforcetools.gg/map/space-city"
+   ],
+   "verify": false
+  },
+  {
+   "id": "a-tank-farm",
+   "en": "Tank Farm",
+   "zh": "罐装区",
+   "slang": [
+    "罐装区"
+   ],
+   "label": "Tank Farm",
+   "x": 0.705,
+   "y": 0.47,
+   "r": 0.045,
+   "bbox": [
+    0.625,
+    0.4,
+    0.755,
+    0.56
+   ],
+   "zone": "ring",
+   "kind": "yard",
+   "value": 1,
+   "heat": 2,
+   "what": "The curved fuel-tank yard on the east side of the moat: little loot, but its tank tops overlook Assembly and Hoisting, and it leads to the Eastern Suspension Bridge.",
+   "inside": "A curved block of walkways and round fuel tanks between the industrial halls and the water. The Eastern Suspension Bridge leaves from its west end and the Industrial South spawn sits at its south end.",
+   "loot": "Little loot.",
+   "fight": "Fuel-tank tops and walkways are holding spots over Assembly and Hoisting, and enemies regularly show up here in industrial fights.",
+   "carry": "Squads hold the tank tops, so check them before you walk the client through. Use it as the route to the East Bridge, not as a place to loot.",
+   "links": [
+    "a-hoisting-room",
+    "a-assembly-room",
+    "a-east-bridge",
+    "a-industrial-zone"
+   ],
+   "since": "legacy",
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://www.taptap.cn/moment/564129131101424794",
+    "https://gamewith.jp/deltaforce/548751"
+   ],
+   "verify": false
+  }
+ ],
+ "spawns": [
+  {
+   "id": "sp-employee-passage-2",
+   "en": "Employee Passage 2",
+   "zh": "二员",
+   "slang": [
+    "二员",
+    "员2",
+    "二通",
+    "员二"
+   ],
+   "x": 0.593,
+   "y": 0.3481,
+   "r": 0.03,
+   "near": [
+    "a-employee-passage-2",
+    "a-test-range",
+    "a-central-bridge",
+    "a-desert"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-central-command",
+     "where": "a-central-bridge",
+     "when": "about 10 s after spawn (clock 29:50)",
+     "note": "Central Command shoots the pipe from the bridge and 1F. Since EP2 moved indoors, only a sliding D-Wolf (红狼) reaches the last of your squad on the pipe."
+    },
+    {
+     "spawn": "sp-industrial-2",
+     "where": "a-printing-room",
+     "when": "about 10 s after spawn (clock 29:50)",
+     "note": "A Printing Room 2F player at the junction gets one shot at you on the pipe."
+    },
+    {
+     "spawn": "sp-industrial-3",
+     "where": "a-black-chamber",
+     "when": "about 45 to 50 s after spawn (clock 29:15 to 29:10)",
+     "note": "Industrial South arrives at Black Chamber over the East Bridge or the water; pre-aim the stairs from the Test Range slope boxes."
+    },
+    {
+     "spawn": "sp-industrial-1",
+     "where": "a-desert",
+     "when": "first minute",
+     "note": "On the old map Industrial North followed you. Since 2.0 they get only a 1 to 2 s window from the slope."
+    }
+   ],
+   "coreTime": "Fastest spawn into the core: over the pipe about 10 s after spawn (clock 29:50), Black Chamber stairs about 45 s (clock 29:15), CEO corridor about 70 s (clock 28:50).",
+   "openings": {
+    "aggressive": "Skip the aviation crate, drop off the wall on the right, take the Test Range slope and listen whether the East Bridge opened; then pre-aim the Black Chamber stairs for Industrial South at about 29:10. Or turn back, kill the Industrial North squad first, take their gear, then go in. The decision: East Bridge down means set the Black Chamber trap; still up means loot.",
+    "loot": "Card, smoke the pipe, Test Range 1F, the pit with the big safe, escalator, Glass Room (peek first), 2F, then through the garden past Centrifuge to the Dock and the bag-drop exit. If the launch bridge is broken, Launch is slow: take Black Chamber first and reach CEO earliest. Without a card: under the Central Bridge to Buoyancy.",
+    "carry": "Use the card and smoke the pipe: the pipe is the one danger window, so the client crosses inside the smoke and early. In Test Range, park the client in the pit while you hold the stairs. Never take the keyless zipline with a client."
+   },
+   "mistakes": [
+    "Crossing the pipe without smoke.",
+    "Ignoring the Industrial North squad behind you.",
+    "Standing on the Black Chamber stairs at 29:15 instead of aiming at them."
+   ],
+   "exits": [
+    "ex-helicopter",
+    "ex-bag-drop"
+   ],
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://deltaforce.garena.com/en/news/all/YVRATP"
+   ],
+   "verify": false
+  },
+  {
+   "id": "sp-western-gate",
+   "en": "Western Gate",
+   "zh": "西大",
+   "slang": [
+    "西大",
+    "西区大门",
+    "西大门"
+   ],
+   "x": 0.2984,
+   "y": 0.4507,
+   "r": 0.03,
+   "near": [
+    "a-western-gate",
+    "a-centrifuge",
+    "a-dormitory",
+    "a-buoyancy"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-dormitory",
+     "where": "a-dormitory",
+     "when": "about 15 s after spawn (clock 29:45)",
+     "note": "Dorm snipers watch you open the gate. If you rush them, you catch them climbing the bin to 2F."
+    },
+    {
+     "spawn": "sp-central-command",
+     "where": "a-buoyancy",
+     "when": "about 40 s after spawn (clock 29:20) (one video)",
+     "note": "Both squads meet at the Buoyancy door if both go there."
+    },
+    {
+     "spawn": "sp-launch",
+     "where": "a-centrifuge",
+     "when": "about 70 s after spawn (clock 28:50), old map",
+     "note": "Launch squads come up into Centrifuge. On the old map you hold the launch-bridge entrance for about 15 s (clock 28:30 if the bridge is broken)."
+    },
+    {
+     "spawn": "sp-employee-passage-2",
+     "where": "a-ceo-office",
+     "when": "about 70 s after spawn (clock 28:50)",
+     "note": "Through Buoyancy you reach the CEO corridor together with EP2, Central Command and Industrial South."
+    }
+   ],
+   "coreTime": "In the core seconds after you open the gate; Buoyancy door about 40 s after spawn (clock 29:20); CEO corridor about 70 s (clock 28:50).",
+   "openings": {
+    "aggressive": "Skip the card and go straight at the Dorm: contest the 2F platform outside Building 1, from where you can push or fall back. Or catch Dorm players on the bin at about 29:45 from the canopy by the car park. Old map: open the gate and hold the launch-bridge entrance from the core for about 15 s at 28:50; one enemy, fight; three, leave.",
+    "loot": "Use the card from the left side, back to the shutter, step right, smoke. Then read Launch: bridge intact and a CEO mission up means Launch goes CEO, so loot Centrifuge 1F and 2F. Bridge broken: take only the 1F items, listen at the 2F door and leave by the back door to the rat path and Dock at the first steps. A knife run through Centrifuge, the Dock and the bag-drop exit takes about 11 minutes.",
+    "carry": "Skip the Dorm fight: go round the outside to Employee Passage 1, or take the Central Bridge zipline. Or hide the squad in the water under the gate bridge, hard to spot, and go in after the rush. The decision: if the Dorm squad is on the terrace, never open the gate in their sightline."
+   },
+   "mistakes": [
+    "Opening the gate in the open where Dorm snipers see you.",
+    "Staying in Centrifuge while the Launch squad climbs up.",
+    "Opening the gate and getting followed in: you pay for the card and still take the fight."
+   ],
+   "exits": [
+    "ex-bag-drop",
+    "ex-helicopter"
+   ],
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "sp-dormitory",
+   "en": "Dormitory",
+   "zh": "宿舍",
+   "slang": [
+    "宿舍",
+    "宿舍楼"
+   ],
+   "x": 0.2971,
+   "y": 0.3086,
+   "r": 0.03,
+   "near": [
+    "a-dormitory",
+    "a-employee-passage-1",
+    "a-western-gate"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-western-gate",
+     "where": "a-dormitory",
+     "when": "about 15 s after spawn (clock 29:45)",
+     "note": "West Gate rushers climb the canopy from the car park and catch players using the bin to reach 2F. Dorm and West Gate almost always fight."
+    },
+    {
+     "spawn": "sp-central-command",
+     "where": "a-dormitory",
+     "when": "after the opening, no fixed time",
+     "note": "Central Command rarely comes early, but may hold the west desert corner and third-party your West Gate fight."
+    },
+    {
+     "spawn": "sp-industrial-3",
+     "where": "a-employee-passage-1",
+     "when": "early in the raid",
+     "note": "Industrial South can dive at the start, swim to Employee Passage 1, land there and rush the Dorm (2.0 preview). Water lets you land only at landing platforms."
+    }
+   ],
+   "coreTime": "No direct way in: about 20 s after spawn (clock 29:40) your Building 2 player sees whether the Western Gate is open; then follow West Gate in or use Employee Passage 1.",
+   "openings": {
+    "aggressive": "Find the West Gate squad, then fight them from the terrace, which you reach first. Or go up and hold the Western Gate itself. Or skip the loot and rush Central Command to ambush. The decision: fight from height or not at all; never meet West Gate in the car park.",
+    "loot": "One player per building; the Building 2 player watches the Western Gate. Loot the aviation crate, Building 1, the Dorm 3 card spot. Gate open and Centrifuge quiet: follow them in and loot Centrifuge. Gate closed: Central Bridge or Employee Passage 1, and listen at Buoyancy and Test Range. Finish through the Dock to the bag-drop exit.",
+    "carry": "Keep the client indoors in Building 1 or 2 while one gunner watches the gate. If West Gate pushes, leave by the door beside the weapon box toward Buoyancy. The cautious choice: take Employee Passage 1 into the core early, which skips the opening fight but gives up the dorm loot."
+   },
+   "mistakes": [
+    "Looting all three blocks before reading the Western Gate.",
+    "Getting caught on the open car park by West Gate or a sniper.",
+    "Using the bin under the terrace at about 15 s, when a West Gate player looks through the gap."
+   ],
+   "exits": [
+    "ex-bag-drop",
+    "ex-helicopter"
+   ],
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://gamewith.jp/deltaforce/548751"
+   ],
+   "verify": false
+  },
+  {
+   "id": "sp-central-command",
+   "en": "Central Command",
+   "zh": "中控",
+   "slang": [
+    "中控",
+    "典狱长"
+   ],
+   "x": 0.4811,
+   "y": 0.2531,
+   "r": 0.03,
+   "near": [
+    "a-central-command",
+    "a-central-bridge",
+    "a-desert",
+    "a-employee-passage-1"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-employee-passage-2",
+     "where": "a-central-bridge",
+     "when": "about 10 s after spawn (clock 29:50)",
+     "note": "EP2 crosses the pipe. Since 2.0 only a sliding D-Wolf (红狼) reaches their last player, so do not chase them."
+    },
+    {
+     "spawn": "sp-western-gate",
+     "where": "a-buoyancy",
+     "when": "about 40 s after spawn (clock 29:20) (one video)",
+     "note": "Meet at the Buoyancy door if both go there."
+    },
+    {
+     "spawn": "sp-industrial-1",
+     "where": "a-desert",
+     "when": "first minutes, no fixed time",
+     "note": "Industrial North pushes over the desert; watch the east side of 2F."
+    },
+    {
+     "spawn": "sp-dormitory",
+     "where": "a-dormitory",
+     "when": "later, rarely early",
+     "note": "The Dorm squad seldom comes to you early."
+    }
+   ],
+   "coreTime": "Over the bridge or the zipline: Buoyancy door about 40 s after spawn (clock 29:20), CEO corridor about 70 s (clock 28:50).",
+   "openings": {
+    "aggressive": "On the old map you ran up the right side of the bridge to catch EP2 on the pipe. Since 2.0 EP2 starts indoors and is across about 10 s after spawn; only a sliding D-Wolf (红狼) reaches their last player. So hold 2F and the balcony, listen for gunfire, and third-party the fights on the bridge, the pipe and the desert.",
+    "loot": "Take only two things: the 1F fuel and Heart spots, the 2F big safe and PC case, then balcony, painkiller, zipline into the core. Read the gates first: West Gate open, go Test Range; EP2 open, go Buoyancy; both open, rush CEO, but four squads can reach it at 28:50.",
+    "carry": "One gunner on the balcony covers the looter. The cautious choice: go toward the Dorm side, hold the west desert corner and third-party the Dorm fight instead of crossing the bridge. Painkiller before the zipline."
+   },
+   "mistakes": [
+    "Lingering in the building: every squad can reach Central Command.",
+    "Crossing the bridge without listening for steps underneath.",
+    "Dropping onto open ground right after the bridge (old map: killed by the boss vehicle)."
+   ],
+   "exits": [
+    "ex-helicopter",
+    "ex-bag-drop"
+   ],
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html"
+   ],
+   "verify": false
+  },
+  {
+   "id": "sp-industrial-1",
+   "en": "Industrial North",
+   "zh": "牢大",
+   "slang": [
+    "牢1",
+    "牢大"
+   ],
+   "x": 0.6672,
+   "y": 0.2458,
+   "r": 0.03,
+   "near": [
+    "a-industrial-zone",
+    "a-desert",
+    "a-printing-room",
+    "a-employee-passage-2"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-employee-passage-2",
+     "where": "a-desert",
+     "when": "about 10 to 20 s after spawn (clock 29:50 to 29:40)",
+     "note": "From the rock by the small gate you see whether EP2 has crossed. EP2 may snipe you on the way to Central Command."
+    },
+    {
+     "spawn": "sp-industrial-2",
+     "where": "a-industrial-zone",
+     "when": "first minute",
+     "note": "The other industrial squad; walking into the industrial zone can mean meeting both."
+    },
+    {
+     "spawn": "sp-central-command",
+     "where": "a-desert",
+     "when": "after the opening",
+     "note": "Central Command 2F covers the desert; Central Command busy with EP2 is your opening."
+    }
+   ],
+   "coreTime": "No sourced time, and slow: cross under the EP2 bridge into the core, or follow EP2.",
+   "openings": {
+    "aggressive": "Push the industrial zone first with quiet steps, kill the other industrial squad, then go to Central Command with your back safe (old advice, disputed). Or go to the desert on the Central Command side and shoot squads heading into the core. The decision: listen first; C4 or steps coming your way mean leave.",
+    "loot": "Bird nest and painkiller spot, and listen for EP2 and Central Command. If Central Command moves on EP2, take the CC big safe and zipline across. If it is quiet, cross under the EP2 bridge and loot Buoyancy. If EP2 took Black Chamber, take Test Range, and the other way round.",
+    "carry": "The cautious choice: stay on the sand path, wait until you know where EP2 and Central Command are, then cross under the EP2 bridge into the core behind them. Never walk the client into the industrial zone, where two squads may be."
+   },
+   "mistakes": [
+    "Walking the grass instead of the sand path.",
+    "Attacking Central Command from the sand, where the 2F angles favour them.",
+    "Walking into the industrial zone and meeting both other industrial squads."
+   ],
+   "exits": [
+    "ex-bag-drop",
+    "ex-helicopter"
+   ],
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://gamewith.jp/deltaforce/548751"
+   ],
+   "verify": false
+  },
+  {
+   "id": "sp-industrial-2",
+   "en": "Industrial East",
+   "zh": "牢二",
+   "slang": [
+    "牢2",
+    "牢二"
+   ],
+   "x": 0.7304,
+   "y": 0.3679,
+   "r": 0.03,
+   "near": [
+    "a-printing-room",
+    "a-assembly-room",
+    "a-industrial-zone",
+    "a-tank-farm"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-employee-passage-2",
+     "where": "a-printing-room",
+     "when": "about 10 s after spawn (clock 29:50)",
+     "note": "From Printing Room 2F at the junction you get one shot at EP2 on the pipe."
+    },
+    {
+     "spawn": "sp-industrial-3",
+     "where": "a-tank-farm",
+     "when": "first minute",
+     "note": "Industrial South can be in front of or behind you. Their footsteps are loud: when you hear them, move."
+    },
+    {
+     "spawn": "sp-industrial-1",
+     "where": "a-industrial-zone",
+     "when": "first minute",
+     "note": "Industrial North may come in from the north yard."
+    }
+   ],
+   "coreTime": "Slowest into the core but with loot of its own: follow EP2 or Industrial South over the East Bridge, or go under the Central Bridge.",
+   "openings": {
+    "aggressive": "Take Printing Room 2F early; enemies come through the Tank Farm and the Assembly Room. Flank from the Hoisting Room, hold behind the truck or between the lift vehicle and the street lamp. When the East Bridge lowers, shoot from long range and do not overextend, or Industrial North pinches you.",
+    "loot": "Loot Assembly first (password room on 2F), then check whether the East Bridge or EP2 is open: open, follow them in; closed, go to the Central Bridge. Knife run: loot here, then the core, the Dock and the bag-drop exit. An early fight outside Test Range means at least two of CC, EP2 and Industrial North are fighting.",
+    "carry": "Keep the client on Printing Room 2F while you check Industrial South through the two small doors. Move only after you have placed both neighbour squads."
+   },
+   "mistakes": [
+    "Taking face-to-face fights instead of watching from Printing Room 2F first.",
+    "Chasing after the East Bridge drops and getting pinched from the north."
+   ],
+   "exits": [
+    "ex-bag-drop",
+    "ex-helicopter"
+   ],
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://deltaforce.garena.com/en/news/all/YVRATP"
+   ],
+   "verify": false
+  },
+  {
+   "id": "sp-industrial-3",
+   "en": "Industrial South",
+   "zh": "牢三",
+   "slang": [
+    "牢3",
+    "牢三"
+   ],
+   "x": 0.6872,
+   "y": 0.5231,
+   "r": 0.03,
+   "near": [
+    "a-tank-farm",
+    "a-east-bridge",
+    "a-black-chamber"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-employee-passage-2",
+     "where": "a-black-chamber",
+     "when": "about 45 to 50 s after spawn (clock 29:15 to 29:10)",
+     "note": "EP2 meets you at the Black Chamber stairs and pre-aims them from Test Range."
+    },
+    {
+     "spawn": "sp-launch",
+     "where": "a-east-bridge",
+     "when": "while you cross",
+     "note": "Launch-side snipers shoot you on the East Bridge; Launch may also be in Centrifuge."
+    },
+    {
+     "spawn": "sp-industrial-2",
+     "where": "a-east-bridge",
+     "when": "while you cross",
+     "note": "Assembly-side snipers shoot you on the bridge."
+    },
+    {
+     "spawn": "sp-western-gate",
+     "where": "a-ceo-office",
+     "when": "about 70 s after spawn (clock 28:50)",
+     "note": "The CEO corridor clash with West Gate, EP2 and Central Command."
+    }
+   ],
+   "coreTime": "With the East Bridge card: Black Chamber about 50 s after spawn (clock 29:10 to 29:15), CEO corridor about 70 s (clock 28:50). By water you cannot swim straight into the core (2.0 preview): you land at a landing platform, for example Employee Passage 1.",
+   "openings": {
+    "aggressive": "Cross with the key and smoke twice, one toward Launch and one toward Assembly; break a window from outside to unlock the door, and land on the fence then the box. On the old map you reached Black Chamber before EP2 and held the Test Range entrance about 10 s. Since 2.0 EP2 crosses faster and pre-aims the Black Chamber stairs: expect them there. The decision: broken launch bridge means you play like Launch and the core is free; intact means fight.",
+    "loot": "Use the card and go straight to Black Chamber, then CEO, watching for EP2 and Launch while you cross. If the launch bridge is not broken, do not spend the card (old advice). Knife run: swim out of the jail-break point (越狱点). If EP2, CC and Industrial North are fighting, loot Test Range and Black Chamber and leave by the bag-drop exit. Otherwise swim toward Buoyancy; you can climb out only at landing platforms, such as Employee Passage 1, so you walk the last part (2.0 preview).",
+    "carry": "The cautious choice: hold the Assembly or Hoisting Room and watch from the walkway or a tank top, then cross after Launch and EP2 have committed. Never take a client up to the CEO Office: Industrial South squads get locked in there."
+   },
+   "mistakes": [
+    "Going up to the CEO Office and getting locked in.",
+    "Jumping into the core without breaking the fall.",
+    "Leaving the bridge card at home and having no answer to bridge campers later."
+   ],
+   "exits": [
+    "ex-bag-drop",
+    "ex-helicopter"
+   ],
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://news.17173.com/content/03312026/175336038.shtml",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://www.bilibili.com/video/BV1mMdLBtE5f",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://deltaforce.garena.com/en/news/all/YVRATP"
+   ],
+   "verify": false
+  },
+  {
+   "id": "sp-launch",
+   "en": "Launch Area",
+   "zh": "火发",
+   "slang": [
+    "发射区",
+    "火发",
+    "发射"
+   ],
+   "x": 0.4197,
+   "y": 0.7267,
+   "r": 0.03,
+   "near": [
+    "a-launch-area",
+    "a-launch-bridge",
+    "a-dock",
+    "a-horizontal-test"
+   ],
+   "contacts": [
+    {
+     "spawn": "sp-western-gate",
+     "where": "a-centrifuge",
+     "when": "first minute; old map about 70 s after spawn (clock 28:50)",
+     "note": "West Gate snipes you along the launch bridge and camps Centrifuge."
+    },
+    {
+     "spawn": "sp-industrial-3",
+     "where": "a-east-bridge",
+     "when": "when the East Bridge lowers",
+     "note": "When the East Bridge lowers, Industrial South crosses it toward Black Chamber. Shoot them on the bridge from the Launch side, or be ready for them at Black Chamber."
+    },
+    {
+     "spawn": "sp-employee-passage-2",
+     "where": "a-black-chamber",
+     "when": "first minutes, no sourced time",
+     "note": "Taking Black Chamber, you arrive together with EP2."
+    }
+   ],
+   "coreTime": "Bridge intact: fast over the bridge, or the zipline to Centrifuge; no source gives seconds. Bridge broken: slow, the bridge is full of AI.",
+   "openings": {
+    "aggressive": "Walk the bridge to Black Chamber with a sniper rifle and be ready to fight when the East Bridge drops. Or camp the bridge for squads heading south, clearing the bridge AI first; after clock 25:00 watch for Desmoulins.",
+    "loot": "Look at the Dock 3F door first (sealed means Hudson). Then read the Western Gate. Open: loot the Dock while that squad is in Centrifuge, listen to Centrifuge, then go to the bag-drop exit. Closed: Centrifuge first, then the Dock, then the bag-drop exit. Or loot the Horizontal Test Site first (few AI, antenna spot). A solo player can make about 500k from the Dock. Unconfirmed: how you see the gate from Launch.",
+    "carry": "Take the zipline to Centrifuge and go in by the 2F collapse point: no opening fight, the safest way in for a client. On the bridge keep the client in cover from the machine-gunner, use a long smoke, and never walk the water edge."
+   },
+   "mistakes": [
+    "Dying to bridge AI where nobody sees it.",
+    "Going into the water with the Wound debuff (sharks).",
+    "Walking into Centrifuge when West Gate is already there; go to the Dock or extract instead."
+   ],
+   "exits": [
+    "ex-rocket",
+    "ex-bag-drop",
+    "ex-helicopter"
+   ],
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://news.17173.com/z/lzyd/content/07012025/152217903.shtml",
+    "https://www.bilibili.com/read/cv44405408",
+    "https://www.3dmgame.com/gl/3971464.html",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://news.17173.com/content/01022026/202023179.shtml",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://gamewith.jp/deltaforce/548751",
+    "https://news.17173.com/content/02092026/130915526.shtml",
+    "https://news.17173.com/content/02132026/095210775.shtml"
+   ],
+   "verify": false
+  }
+ ],
+ "extracts": [
+  {
+   "id": "ex-helicopter",
+   "en": "Helicopter Exit",
+   "zh": "拉闸撤离点",
+   "slang": [
+    "拉闸",
+    "闸",
+    "混闸",
+    "极限闸"
+   ],
+   "x": 0.5334,
+   "y": 0.5558,
+   "r": 0.025,
+   "type": "conditional",
+   "cond": "Pull any two of the three switches to open the helicopter exit south of the core. Test Range and Centrifuge are fixed; the third appears in Black Chamber or Buoyancy at minute 15 (clock 15:00).",
+   "short": "Pull two of the three switches, then board at the pad south of the core",
+   "limits": "A pull takes 45 to 60 s per switch, and the helicopter leaves 5 minutes after the exit opens (pre-Season-11 figures). One squad's pulls may open the exit for whoever reaches it. Unconfirmed: check the times and reuse in a raid.",
+   "classified": "Same rule on Classified. Before minute 15 (clock 15:00) only Test Range and Centrifuge exist, so both must be pulled. Since S11 you can mark switches and this exit inside the signal-jammed core.",
+   "topsecret": "Same rule as on Classified. Squads camp the switches.",
+   "when": "When you carry a backpack worth keeping. If you finish looting early, pull both switches while the core is still noisy (before clock 25:00). Otherwise let others leave first and pull at the last second.",
+   "camp": "A pull sounds an alarm; guides say the whole map is told. Campers hide in the grass on the bridge by the zipline, in the pipe under the bridge and behind the truck under the bridge. Do not lie on the open pad: hide nearby, start moving with about 10 s left and step in at the end. Players also watch the exit from the Centrifuge stairs.",
+   "conf": "medium",
+   "src": [
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://www.dtgre.com/2026/09/delta-force-season-11-space-city-extraction-guide.html",
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://www.bilibili.com/video/BV1cCPizeEeA"
+   ],
+   "verify": true
+  },
+  {
+   "id": "ex-bag-drop",
+   "en": "Bag-Drop Exit",
+   "zh": "丢包撤离点",
+   "slang": [
+    "丢包撤",
+    "丢包"
+   ],
+   "x": 0.6541,
+   "y": 0.6609,
+   "r": 0.025,
+   "type": "conditional",
+   "cond": "Have no backpack equipped: drop it and stand in the zone at the Horizontal Test Site tip (about 10 s) while a slot is free. It opens about 9 or 10 minutes after spawn.",
+   "short": "Leave your backpack behind and wait in the exit zone while a slot is free",
+   "limits": "Opens about 9 or 10 minutes after spawn (clock 21:00 or 20:00). 10 s wait. 3 slots on Classified, 1 on Top Secret. Slots can run out in a crowded raid. Large items cannot go out. All are old-map figures: check them on your first raids.",
+   "classified": "The knife-runner's exit: loot only into chest rig, armour and safe box, then leave here. Watch the slot counter: falling from 3 to 2 to 1 means players are leaving; unchanged late means many are still inside.",
+   "topsecret": "Only 1 slot, and players camp it.",
+   "when": "When you run cheap gear without a backpack and want out fast, by about minute 12 (clock 18:00). It sits at the Horizontal Test Site tip. \"Dock, then bag-drop\" means: loot the Dock, then reach this exit through the water or by the Dock zipline onto the bridge.",
+   "camp": "Campers arrive a minute or two early and hide beside the zone (seen on Top Secret). Do not stand in the green smoke: hide beside it, start the 10 s timer, smoke after it starts, and do not ping it. Two ambush spots sit beside it.",
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://ol.3dmgame.com/review/10099.html",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html",
+    "https://www.18183.com/gonglue/202607/n7abnnt5.html",
+    "https://www.gamersky.com/handbook/202608/2189686.shtml",
+    "https://www.bilibili.com/video/BV1cCPizeEeA",
+    "https://www.taptap.cn/moment/686210827665018258",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml"
+   ],
+   "verify": true
+  },
+  {
+   "id": "ex-rocket",
+   "en": "Rocket Exit",
+   "zh": "行动撤离点",
+   "slang": [
+    "飞升",
+    "火箭撤离",
+    "飞升撤离"
+   ],
+   "x": 0.4393,
+   "y": 0.7478,
+   "r": 0.025,
+   "type": "event",
+   "cond": "Accept Operation Ascended on the Launch Area bridge from about 15 minutes after spawn (14 min 40 s, clock 15:20). When its 12-minute countdown ends, the rocket launches and everyone on the launch platform leaves, friend or foe.",
+   "short": "Accept Operation Ascended, then be on the launch platform when the countdown ends",
+   "limits": "Two ways. Wait out the 12-minute countdown. Or hack the computer, hold 270 s against AI waves, then check the rocket's storage container: the countdown drops to 1 minute (about 5.5 minutes in total). Accepting may send a map-wide notice. Not confirmed for the 2.0 map: check the numbers in a raid.",
+   "classified": "Works on Classified; the S12 notes still name the pickup point and its zipline. Since 2.0 the launch bridge joins the launch platform.",
+   "topsecret": "",
+   "when": "When you are already south (Launch spawn), have a squad to hold 270 s and few players are left. It is a defensive fight against AI waves on a platform.",
+   "camp": "In the second wave a helicopter drops two snipers at the far left of the bridge: kill them before they get out. Flamethrowers and machine-gunners walk up onto the platform; leave the AI under the platform alone unless they climb. Other squads hide behind crates by the mission; after the hold, smoke and start the exit early.",
+   "conf": "medium",
+   "src": [
+    "https://df.qq.com/cp/a20240729directory/",
+    "https://m.163.com/dy/article/KPLU813H0556LGZC.html",
+    "https://news.17173.com/z/lzyd/content/07012025/142734111.shtml",
+    "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "https://www.taptap.cn/moment/686210827665018258"
+   ],
+   "verify": true
+  },
+  {
+   "id": "ex-executive-elevator",
+   "en": "Executive Elevator Exit",
+   "zh": "高管电梯撤离点",
+   "slang": [],
+   "x": 0.508,
+   "y": 0.54,
+   "r": 0.025,
+   "type": "event",
+   "cond": "Only in Polaris Patrol raids: Squad Desmoulins, or a player who killed Desmoulins and took the Access Card, rides the one-way garden elevator up and leaves by the exclusive exit.",
+   "short": "Polaris Patrol only: use Desmoulins' Access Card on the garden elevator",
+   "limits": "Squad Desmoulins hands in 5 dog tags from this raid at a laptop in the exit room near the bridge, then waits 30 s; up to 3 players leave. Players with the card wait 5 minutes. The elevator goes one way, up to the CEO Office, and can be ridden once. No source marks the elevator or the exit: the point shown is the official Central Garden label. Unconfirmed: check it in a raid.",
+   "classified": "Polaris Patrol runs on Space City Normal (Classified) since 16 Oct 2026. In a regular raid this exit does not exist.",
+   "topsecret": "Polaris Patrol also runs on Space City Hard.",
+   "when": "Only when the raid is Polaris Patrol and you hold Desmoulins' Access Card, taken from the mezzanine area after you kill the player Desmoulins.",
+   "camp": "",
+   "conf": "medium",
+   "src": [
+    "https://deltaforce.garena.com/en/news/all/PA6CZD",
+    "https://allthings.how/delta-force-polaris-patrol-playable-desmoulins-abilities-and-rewards-explained/",
+    "https://www.dtgre.com/2026/09/delta-force-season-11-space-city-extraction-guide.html"
+   ],
+   "verify": true
+  }
+ ]
+}

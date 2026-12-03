@@ -1,0 +1,1524 @@
+{
+ "principles": [
+  {
+   "id": "p-info-first",
+   "name": "Information before movement",
+   "causes": [
+    "surprise",
+    "push"
+   ],
+   "why": "Most deaths on this map are decided before the first shot: the squad that knows where the other one is wins from a prepared angle.",
+   "how": "Stop for two seconds at every transition (gate, bridge, stairwell, door) and listen. Read what the map already tells you: gates and doors that are open, containers already searched, AI that are dead or missing, shots and their direction. Move only when you can say where the nearest squad probably is.",
+   "examples": [
+    "A run is heard from much farther than a crouch walk, so the squad that sprints into the core is heard by the squad that walked.",
+    "A Western Gate that is already open early in the raid means a squad is already inside the core from the west."
+   ]
+  },
+  {
+   "id": "p-timing",
+   "name": "Know who arrives where, and when",
+   "causes": [
+    "late"
+   ],
+   "why": "Spawns are fixed, so the first contacts are predictable. Arriving ten seconds late to a choke means walking into a squad that is already aiming at it.",
+   "how": "For your spawn, know the nearest enemy spawn, the place where your paths cross and roughly when. Either be set up there first, or take the route that crosses later and from the side. Time your own runs with the raid clock.",
+   "examples": [
+    "If the neighbour spawn reaches the bridge before you can, do not contest the bridge: hold your side and let them cross into you, or go around."
+   ]
+  },
+  {
+   "id": "p-choose-fights",
+   "name": "Take only the fights you chose",
+   "causes": [
+    "aim"
+   ],
+   "why": "A fair 50/50 duel is decided by luck. A carry who takes such duels loses clients. Skill shows in how rarely you need raw aim.",
+   "how": "Fight from an angle you prepared, with cover, a second gun on the same target and an escape route. If the enemy has the angle, the numbers or the armour, break contact and come back from a different side. Leaving is a result, not a failure.",
+   "examples": [
+    "Two of you hold a crossfire on a door instead of both peeking the same corner.",
+    "You are spotted first in the open: smoke and leave, then re-engage from height.",
+    "Two squads are fighting: wait until the shooting stops, then push before they reset (劝架)."
+   ]
+  },
+  {
+   "id": "p-reset",
+   "name": "Reset after every fight",
+   "causes": [
+    "third"
+   ],
+   "why": "Gunfire brings other squads. They arrive while the winners are healing in the open and looking into bags.",
+   "how": "The moment the fight ends: move off the spot, reload, heal, repair armour, check the angles the noise will bring people from. Only then loot, one player at a time.",
+   "examples": [
+    "You wipe a squad at a core room. Instead of looting at once, you move to the floor above, heal, and kill the squad that comes to clean up."
+   ]
+  },
+  {
+   "id": "p-loot-security",
+   "name": "One loots, one watches",
+   "causes": [
+    "loot"
+   ],
+   "why": "While you look into a bag, you miss what you would see and hear. Two players in their bags at once is the most common way a won raid is lost.",
+   "how": "Assign it out loud: who loots, who watches which angle. Loot in bursts of a few seconds and close the bag at any sound. With a client: the client loots, the gunners watch.",
+   "examples": [
+    "Searching a big safe takes time: the player searching crouches behind cover, the others hold the two entrances."
+   ]
+  },
+  {
+   "id": "p-cover-moves",
+   "name": "Cross open ground with cover or smoke, or not at all",
+   "causes": [
+    "open"
+   ],
+   "why": "Squads that are set up get their kills on bridges, plazas and long corridors. On Space City everyone must cross a few of them.",
+   "how": "Before crossing: who can see this ground, and from where? Cross one at a time while the others watch, behind smoke, along the side with cover, or use another route. Never stop in the open to heal or loot.",
+   "examples": [
+    "Smoke the bridge and cross in a zig-zag instead of running straight down the middle."
+   ]
+  },
+  {
+   "id": "p-entry",
+   "name": "No entry without utility and a trade partner",
+   "causes": [
+    "push",
+    "team"
+   ],
+   "why": "The defender of a room has the angle and the sound advantage. Entering alone and without utility gives them an easy kill.",
+   "how": "Pin down where they are first. Open with a grenade, flash or drone, enter together from two sides if the room allows, and make sure every knock on your side is answered within three seconds by the partner.",
+   "examples": [
+    "Flash through the door, first player clears left, second right. If the first goes down, the second already has the shooter in the sights."
+   ]
+  },
+  {
+   "id": "p-exit-protocol",
+   "name": "The exit is the most dangerous room",
+   "causes": [
+    "exit"
+   ],
+   "why": "With only a few exits on this map, every surviving squad and every camper ends up at the same places at the end.",
+   "how": "Decide the exit early, not when the bag is full. Approach from the side that lets you see the usual camping spots, clear them, and trigger the exit only when the area is yours. Keep one player watching until the countdown ends.",
+   "examples": [
+    "A switch pull sounds an alarm, and squads camp the switches and hide near the helicopter (混闸): reach cover near the pad early, clear the hiding spots, and step in during the last seconds."
+   ]
+  },
+  {
+   "id": "p-pve",
+   "name": "Deal with the AI before the players",
+   "causes": [
+    "pve"
+   ],
+   "why": "AI soldiers and bosses chip armour and health, give away your position with their fire, and turn an even gunfight into a lost one when they are behind you.",
+   "how": "Clear the dangerous AI on your path quickly and with suppressed or few shots, or route around them. Never start a player fight with live AI at your back. Use AI state as information: dead or alerted AI mean players were here.",
+   "examples": [
+    "A corridor with dead guards and no shots heard: a squad passed here quietly and may be holding ahead."
+   ]
+  },
+  {
+   "id": "p-gear-match",
+   "name": "Bring ammo that beats the armour in the lobby",
+   "causes": [
+    "gear"
+   ],
+   "why": "Ammo below the target's armour tier does no damage to the body until that helmet or vest breaks. A cheaper gun with the right ammo beats an expensive gun with the wrong one.",
+   "how": "Know which armour tier is normal in your lobby and carry at least that ammo tier, with a few magazines of better rounds for the fight that matters. Repair armour after every fight.",
+   "examples": [
+    "Opening each magazine with a few high-penetration rounds breaks armour early in the fight."
+   ]
+  },
+  {
+   "id": "p-stay-together",
+   "name": "Stay within one sprint and call before you move",
+   "causes": [
+    "team"
+   ],
+   "why": "A squad that is spread out fights three separate 1v3s. A squad that moves together trades every knock.",
+   "how": "Nobody moves without saying where. Keep everyone close enough to help within a few seconds, but not stacked in one grenade radius. Use fixed short phrases: who, where, what.",
+   "examples": [
+    "\"Two, top of stairs, pushing\" is a complete call. \"He's over there\" is not."
+   ]
+  },
+  {
+   "id": "p-clock",
+   "name": "Set a leave-by time and a value target at spawn",
+   "causes": [
+    "greed"
+   ],
+   "why": "The longer a full bag stays in the raid, the more squads converge on the same exits. Most late deaths are greed.",
+   "how": "At spawn, say the plan in one sentence: where to, what value is enough, when you leave no matter what. Obey the first one reached.",
+   "examples": [
+    "\"Core room, 1.5 million or 16 minutes in, then the exit.\""
+   ]
+  },
+  {
+   "id": "p-client-first",
+   "name": "The client's survival is the score",
+   "causes": [],
+   "why": "In a carry, your own kills and loot do not count. A dead client is a failed order even if you extract rich.",
+   "how": "The client never goes through a door first, never crosses open ground first and never stands where a single grenade or peek can reach. One gunner leads, one stays with the client. The client loots first; the gunners loot what is left only when it is safe.",
+   "examples": [
+    "Before a push, park the client in a cleared room with one exit and tell them exactly when to follow."
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "n": 1,
+   "name": "Map in your head",
+   "goal": "Name and find every place, spawn and exit in under three seconds, know what each exit needs, and have walked the whole base once. Plan on about four hours of recall for this stage. The day plan below gives one hour a day, so four days; double each recall block to finish in two.",
+   "gates": [
+    {
+     "id": "g-1-map",
+     "text": "Map and callout cards mastered",
+     "auto": "map_mastery",
+     "target": 90
+    },
+    {
+     "id": "g-1-exits",
+     "text": "Exit cards mastered",
+     "auto": "exit_mastery",
+     "target": 90
+    },
+    {
+     "id": "g-1-raids",
+     "text": "Scouting raids logged",
+     "auto": "raids_logged",
+     "target": 8
+    },
+    {
+     "id": "g-1-spawns",
+     "text": "Different spawns played",
+     "auto": "spawns_seen",
+     "target": 5
+    },
+    {
+     "id": "g-1-checks",
+     "text": "First-check facts settled in game (raid length, minimum gear value, how the exits work)",
+     "auto": "first_checks",
+     "target": 5
+    },
+    {
+     "id": "g-1-sketch",
+     "text": "Sketch test passed: on blank paper, in two minutes, the core rooms, the gates and bridges, all spawns and all exits",
+     "auto": null,
+     "target": 0
+    }
+   ],
+   "day": [
+    {
+     "block": "Recall",
+     "minutes": 20,
+     "what": "New map cards. Say each name out loud as you answer.",
+     "go": "session"
+    },
+    {
+     "block": "Atlas",
+     "minutes": 15,
+     "what": "Study one sector: what each place is, how it connects, where its entrances are.",
+     "go": "atlas"
+    },
+    {
+     "block": "Scouting raids",
+     "minutes": 90,
+     "what": "Cheapest kit you can queue with. One mission per raid, log each in a minute. Dying is fine: you are buying map time.",
+     "go": "raid"
+    },
+    {
+     "block": "Recall",
+     "minutes": 15,
+     "what": "Clear what is due. Wrong answers come back within the hour.",
+     "go": "session"
+    },
+    {
+     "block": "Scouting raids",
+     "minutes": 90,
+     "what": "Second block. Different spawns, different exits, time your runs with the raid clock.",
+     "go": "raid"
+    },
+    {
+     "block": "Recall",
+     "minutes": 15,
+     "what": "Clear what came due while you played.",
+     "go": "session"
+    },
+    {
+     "block": "Evening recall",
+     "minutes": 10,
+     "what": "Last pass before sleep, then the two-minute sketch test.",
+     "go": "session"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Survive and extract",
+   "goal": "Extract from any spawn with a cheap kit. You know who reaches you first, you avoid the fights you cannot win and you treat the exit as a room to clear.",
+   "gates": [
+    {
+     "id": "g-2-recall",
+     "text": "Recall cards up to this stage mastered",
+     "auto": "stage_mastery",
+     "target": 85
+    },
+    {
+     "id": "g-2-dec",
+     "text": "Decision score on scenarios that were new to you or not seen for three days (last 40)",
+     "auto": "scenario_acc",
+     "target": 65
+    },
+    {
+     "id": "g-2-raids",
+     "text": "Raids logged",
+     "auto": "raids_logged",
+     "target": 30
+    },
+    {
+     "id": "g-2-spawns",
+     "text": "Different spawns played",
+     "auto": "spawns_seen",
+     "target": 8
+    },
+    {
+     "id": "g-2-exits",
+     "text": "Different exits used (the helicopter and the bag-drop exit)",
+     "auto": "exits_used",
+     "target": 2
+    },
+    {
+     "id": "g-2-rate",
+     "text": "Extraction rate over the last 20 raids",
+     "auto": "extract_rate20",
+     "target": 60
+    }
+   ],
+   "day": [
+    {
+     "block": "Recall",
+     "minutes": 15,
+     "what": "Due cards first, then new ones: spawns, first contacts, rules.",
+     "go": "session"
+    },
+    {
+     "block": "Decisions",
+     "minutes": 15,
+     "what": "Scenarios. Read the explanation of every option, not only the best one.",
+     "go": "scenarios"
+    },
+    {
+     "block": "Range warm-up",
+     "minutes": 10,
+     "what": "Two firing-range drills, one number each.",
+     "go": "range"
+    },
+    {
+     "block": "Raids",
+     "minutes": 120,
+     "what": "Budget kit, one mission per raid, one-minute log after each.",
+     "go": "raid"
+    },
+    {
+     "block": "Recall",
+     "minutes": 10,
+     "what": "Clear what came due while you played. Wrong answers return within minutes.",
+     "go": "session"
+    },
+    {
+     "block": "Review",
+     "minutes": 15,
+     "what": "Open the log: which cause is on top? Drill its scenarios.",
+     "go": "review"
+    },
+    {
+     "block": "Raids",
+     "minutes": 120,
+     "what": "Second block. Aim the missions at the spawns and exits that are still empty in the coverage table.",
+     "go": "raid"
+    },
+    {
+     "block": "Recall",
+     "minutes": 10,
+     "what": "Clear what came due while you played.",
+     "go": "session"
+    },
+    {
+     "block": "Evening recall",
+     "minutes": 10,
+     "what": "Clear the due cards.",
+     "go": "session"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Win the fight",
+   "goal": "Win the fights you choose and refuse the others. Prepared angles, utility before entry, trades, and a reset after every fight.",
+   "gates": [
+    {
+     "id": "g-3-recall",
+     "text": "Recall cards up to this stage mastered",
+     "auto": "stage_mastery",
+     "target": 85
+    },
+    {
+     "id": "g-3-dec",
+     "text": "Decision score on scenarios that were new to you or not seen for three days (last 40)",
+     "auto": "scenario_acc",
+     "target": 75
+    },
+    {
+     "id": "g-3-raids",
+     "text": "Raids logged",
+     "auto": "raids_logged",
+     "target": 70
+    },
+    {
+     "id": "g-3-kills",
+     "text": "Player kills per raid over your last 20 raids without a client",
+     "auto": "kpr20",
+     "target": 1.5
+    },
+    {
+     "id": "g-3-rate",
+     "text": "Extraction rate over the last 20 raids, while taking fights",
+     "auto": "extract_rate20",
+     "target": 55
+    },
+    {
+     "id": "g-3-range",
+     "text": "Every firing-range drill at its pass mark",
+     "auto": null,
+     "target": 0
+    },
+    {
+     "id": "g-3-duel",
+     "text": "1v1 Duel mode: 60% of 30 rounds won against a player of your level",
+     "auto": null,
+     "target": 0
+    }
+   ],
+   "day": [
+    {
+     "block": "Recall",
+     "minutes": 10,
+     "what": "Due cards first, then new ones: combat mechanics, bosses and AI.",
+     "go": "session"
+    },
+    {
+     "block": "Range",
+     "minutes": 20,
+     "what": "All drills, record every number.",
+     "go": "range"
+    },
+    {
+     "block": "Duels",
+     "minutes": 30,
+     "what": "1v1 Duel mode with a partner. It costs no gear, so it is the cheapest real gunfight practice.",
+     "go": "range"
+    },
+    {
+     "block": "Decisions",
+     "minutes": 15,
+     "what": "Fight scenarios: entries, holds, third parties.",
+     "go": "scenarios"
+    },
+    {
+     "block": "Raids",
+     "minutes": 120,
+     "what": "Fight missions. Bring the kit you would carry with.",
+     "go": "raid"
+    },
+    {
+     "block": "Recall",
+     "minutes": 10,
+     "what": "Clear what came due while you played.",
+     "go": "session"
+    },
+    {
+     "block": "Death review",
+     "minutes": 20,
+     "what": "Every death: what was the first mistake? Use the coach on the worst one.",
+     "go": "review"
+    },
+    {
+     "block": "Raids",
+     "minutes": 120,
+     "what": "Second block, including solo-into-trios runs.",
+     "go": "raid"
+    },
+    {
+     "block": "Evening recall",
+     "minutes": 10,
+     "what": "Clear the due cards.",
+     "go": "session"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Lead the squad",
+   "goal": "Run a trio by voice: one-sentence plan at spawn, every rotation called, every knock traded, and one teammate you keep alive on purpose.",
+   "gates": [
+    {
+     "id": "g-4-recall",
+     "text": "Recall cards up to this stage mastered",
+     "auto": "stage_mastery",
+     "target": 85
+    },
+    {
+     "id": "g-4-dec",
+     "text": "Decision score on scenarios that were new to you or not seen for three days (last 40)",
+     "auto": "scenario_acc",
+     "target": 80
+    },
+    {
+     "id": "g-4-lead",
+     "text": "Raids logged as a trio or with a client",
+     "auto": "lead_raids",
+     "target": 30
+    },
+    {
+     "id": "g-4-rate",
+     "text": "Extraction rate over the last 20 raids",
+     "auto": "extract_rate20",
+     "target": 65
+    },
+    {
+     "id": "g-4-calls",
+     "text": "Twenty raids in which you called the plan at spawn and every rotation out loud",
+     "auto": null,
+     "target": 0
+    },
+    {
+     "id": "g-4-vip",
+     "text": "Protected-teammate drill: the teammate you chose extracted in 14 of 20 raids",
+     "auto": null,
+     "target": 0
+    }
+   ],
+   "day": [
+    {
+     "block": "Comms",
+     "minutes": 10,
+     "what": "Map cards with spoken callouts on, or read the comms table out loud.",
+     "go": "session"
+    },
+    {
+     "block": "Decisions",
+     "minutes": 20,
+     "what": "Squad and carry scenarios.",
+     "go": "scenarios"
+    },
+    {
+     "block": "Trio raids",
+     "minutes": 120,
+     "what": "You lead. One leading mission per raid.",
+     "go": "raid"
+    },
+    {
+     "block": "Recall",
+     "minutes": 10,
+     "what": "Clear what came due while you played.",
+     "go": "session"
+    },
+    {
+     "block": "Review",
+     "minutes": 20,
+     "what": "Ask your teammates what was unclear in your calls. Check the log.",
+     "go": "review"
+    },
+    {
+     "block": "Trio raids",
+     "minutes": 120,
+     "what": "Second block with the protected-teammate drill.",
+     "go": "raid"
+    },
+    {
+     "block": "Evening recall",
+     "minutes": 10,
+     "what": "Clear the due cards.",
+     "go": "session"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Carry certified",
+   "goal": "Deliver a client: a weak or unarmed third player extracts alive with the promised value, raid after raid. Then take the same craft to Top Secret, which is where clients pay. Read Rules and market in the Playbook before you sell anything. The escort norms taught here are Chinese-server practice. The global publisher lists paying for carry services as punishable.",
+   "gates": [
+    {
+     "id": "g-5-recall",
+     "text": "Recall cards up to this stage mastered",
+     "auto": "stage_mastery",
+     "target": 85
+    },
+    {
+     "id": "g-5-mock",
+     "text": "Mock-carry raids logged",
+     "auto": "mock_raids",
+     "target": 20
+    },
+    {
+     "id": "g-5-ok",
+     "text": "Clean deliveries in the last 10 mock carries (client out alive and the promised value reached)",
+     "auto": "mock_carry_ok10",
+     "target": 8
+    },
+    {
+     "id": "g-5-kills",
+     "text": "Player kills per raid over your last 20 raids without a client",
+     "auto": "kpr20",
+     "target": 2.5
+    },
+    {
+     "id": "g-5-rules",
+     "text": "Read Rules and market in the Playbook and decided how you will keep your account safe",
+     "auto": null,
+     "target": 0
+    },
+    {
+     "id": "g-5-exam",
+     "text": "Exam raid in the format clubs use: a solo or duo raid with a kill target, recorded and reviewed",
+     "auto": null,
+     "target": 0
+    }
+   ],
+   "day": [
+    {
+     "block": "Recall",
+     "minutes": 10,
+     "what": "Due cards first, then new ones: carry craft and the account rules.",
+     "go": "session"
+    },
+    {
+     "block": "Decisions",
+     "minutes": 15,
+     "what": "Carry scenarios: the client's safety decides every call.",
+     "go": "scenarios"
+    },
+    {
+     "block": "Mock carries",
+     "minutes": 120,
+     "what": "A friend plays the client: cheap kit, passive, loots first. Agree the value target before queueing.",
+     "go": "raid"
+    },
+    {
+     "block": "Recall",
+     "minutes": 10,
+     "what": "Clear what came due while you played.",
+     "go": "session"
+    },
+    {
+     "block": "Review",
+     "minutes": 20,
+     "what": "Ask the client: when did they feel unsafe or lost? Log it.",
+     "go": "review"
+    },
+    {
+     "block": "Mock carries",
+     "minutes": 120,
+     "what": "Alternate the safe-extraction order and the assault order.",
+     "go": "raid"
+    },
+    {
+     "block": "Fight raids",
+     "minutes": 60,
+     "what": "Solo or duo raids without a client and with a kill target, the format of the club exam. These are the raids the kill gate counts.",
+     "go": "raid"
+    },
+    {
+     "block": "Top Secret scouting",
+     "minutes": 60,
+     "what": "Once the gates above are close: the same map on the harder tier, to learn what changes.",
+     "go": "raid"
+    }
+   ]
+  }
+ ],
+ "missions": [
+  {
+   "id": "ms-1-ring",
+   "stage": 1,
+   "name": "Walk the ring",
+   "objective": "From your spawn, walk the outer ring to the next two spawn positions. Say the name of every place before you enter it.",
+   "rules": [
+    "Cheapest kit you can queue with.",
+    "Open at most three containers.",
+    "Do not start a fight with players."
+   ],
+   "success": "You named every place on the way without looking it up. Extracting is a bonus.",
+   "focus": "One landmark per place that you can recognise in a second.",
+   "review": [
+    "Which place could I not name?",
+    "Where did I hear or see another squad, and at what minute?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-1-gates",
+   "stage": 1,
+   "name": "Read the gates",
+   "objective": "Visit the ways into the core: the Western Gate, both Employee Passages, the Central Bridge and the Eastern Suspension Bridge. Note which are open and where each one puts you inside.",
+   "rules": [
+    "Cheapest kit.",
+    "Look, listen, move on. No looting inside the core."
+   ],
+   "success": "You can say from memory where each entrance comes out and which ones need a keycard.",
+   "focus": "The state of each gate when you arrive, and what that says about who went through.",
+   "review": [
+    "Which entrance is fastest from my spawn?",
+    "Which entrance would a squad be watching?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-1-rooms",
+   "stage": 1,
+   "name": "The four rooms",
+   "objective": "Step into each core room and the CEO Office once. Find the safe or the best container in each, then leave.",
+   "rules": [
+    "Cheapest kit.",
+    "Thirty seconds per room at most.",
+    "Go in after the opening rush: not before clock 27:00 (three minutes in)."
+   ],
+   "success": "Four rooms and the CEO Office visited, and you know the stairs and doors that connect them.",
+   "focus": "How the rooms connect to each other without going outside.",
+   "review": [
+    "Which connection surprised me?",
+    "Where would I hold if a squad followed me in?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-1-switch",
+   "stage": 1,
+   "name": "Pull the switches",
+   "objective": "Find two of the three switch points, pull them and reach the helicopter exit. Test Range and Centrifuge Facility are always there; the third appears about 15 minutes in, in the Black Chamber or the Buoyancy Lab. Start the raid clock at spawn and record the times.",
+   "rules": [
+    "Cheap kit.",
+    "Record: spawn to first switch, first to second, second to helicopter."
+   ],
+   "success": "Helicopter exit opened by you, and three times saved in the raid clock.",
+   "focus": "How long each step takes and how loud it is.",
+   "review": [
+    "Who showed up after the switches, and from where?",
+    "Where would I wait for the countdown next time?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-1-bagdrop",
+   "stage": 1,
+   "name": "The bag-drop exit",
+   "objective": "Go from your spawn to the bag-drop exit (official marker at the Horizontal Test Site in the south-east; confirm the icon on the in-raid map), check the places a camper would sit, and extract through it.",
+   "rules": [
+    "Cheap kit.",
+    "The backpack stays behind: carry value in the chest rig and the safe box. The exit opens about 9 or 10 minutes after spawn (old-map figure). Unconfirmed: check it in a raid."
+   ],
+   "success": "Extracted through the bag-drop exit and the run time is saved in the raid clock.",
+   "focus": "The approach: from which side can you see the exit before it sees you?",
+   "review": [
+    "What did I lose with the bag, and how would I pack next time?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-1-check",
+   "stage": 1,
+   "name": "Fact-check run",
+   "objective": "Open Playbook, Check in game, and settle three facts on this raid. Start with the list marked \"check these first\": raid length, minimum gear value, and how each exit really works.",
+   "rules": [
+    "Cheap kit.",
+    "Mark each fact confirmed or wrong right after the raid."
+   ],
+   "success": "Three facts marked.",
+   "focus": "Trust the game over any guide, including this one.",
+   "review": [
+    "What was different from the notes?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-2-ghost",
+   "stage": 2,
+   "name": "Ghost run",
+   "objective": "Extract with a full rig without firing at a player. Hear them first and let them pass.",
+   "rules": [
+    "Budget kit.",
+    "Walk or crouch inside buildings.",
+    "If you are seen, break contact and continue."
+   ],
+   "success": "Extracted, and no shot fired at a player.",
+   "focus": "Sound: what you hear, and what you give away.",
+   "review": [
+    "How many squads did I detect before they detected me?",
+    "Where was I loudest?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-2-contact",
+   "stage": 2,
+   "name": "First contact by the book",
+   "objective": "Play the opening for your spawn exactly: be set up at the first-contact point before the neighbour squad, or take the route around it.",
+   "rules": [
+    "Budget kit.",
+    "Decide in the first five seconds: hold or go around. Say it out loud."
+   ],
+   "success": "You saw or heard the neighbour squad where the notes said, and you were not surprised by it.",
+   "focus": "The minute and the place of first contact.",
+   "review": [
+    "Were the notes right about who came from where?",
+    "If not, mark the spawn as wrong and write what happened."
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-2-clock",
+   "stage": 2,
+   "name": "Leave-by clock",
+   "objective": "At spawn, say a value target and a leave-by minute. Leave at whichever comes first.",
+   "rules": [
+    "Budget kit.",
+    "No exceptions, not even for a safe you just found."
+   ],
+   "success": "You were moving to the exit at the minute you named.",
+   "focus": "The moment you want to stay longer. That is the habit you are breaking.",
+   "review": [
+    "What did leaving on time cost me, and what did it save?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-2-newexit",
+   "stage": 2,
+   "name": "The exit you avoid",
+   "objective": "Extract through the exit you have used least. Look at the coverage table in the log before queueing.",
+   "rules": [
+    "Budget kit.",
+    "Approach from a side you have not used before."
+   ],
+   "success": "Extracted through that exit.",
+   "focus": "Where campers sit at this exit and how you check each spot.",
+   "review": [
+    "Which camping spot could I not see from my approach?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-2-core",
+   "stage": 2,
+   "name": "In and out of the core",
+   "objective": "Enter the core, loot one room, and get out again alive. One room only.",
+   "rules": [
+    "Budget kit.",
+    "One loots, one watches. Solo: loot in three-second bursts."
+   ],
+   "success": "Out of the core alive with what one room gave you.",
+   "focus": "Your way out. Choose it before you go in.",
+   "review": [
+    "Which entrance was I heard at?",
+    "Was my way out still free when I needed it?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-2-census",
+   "stage": 2,
+   "name": "Squad census",
+   "objective": "Work out which spawns hold a squad this raid. Note every spawn you can confirm (seen, heard, or told by an open gate or a lowered bridge) and the minute.",
+   "rules": [
+    "Budget kit.",
+    "Look and listen before you loot: the first five minutes are for the count."
+   ],
+   "success": "Three or more spawns placed before minute 5 (clock 25:00).",
+   "focus": "What gates, bridges, shots and missing AI tell you about who is where.",
+   "review": [
+    "Which spawn did I place wrongly, and what misled me?",
+    "Did only two of Launch, Central Command and Western Gate hold a squad?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-3-angle",
+   "stage": 3,
+   "name": "The prepared angle",
+   "objective": "Win the first fight of the raid from a position you set up before the enemy arrived.",
+   "rules": [
+    "Carry kit.",
+    "No chasing. If they do not come, rotate and set up again."
+   ],
+   "success": "First player kill of the raid came from a held angle, with cover and a way out.",
+   "focus": "What made the position good: cover, the line of sight, the escape.",
+   "review": [
+    "Did they come from where I expected?",
+    "What would a better squad have done to me there?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-3-utility",
+   "stage": 3,
+   "name": "Utility first",
+   "objective": "Every push into a room starts with a grenade, flash, smoke or drone. Carry enough to do it three times.",
+   "rules": [
+    "Carry kit with full utility.",
+    "If you have none left, you do not push."
+   ],
+   "success": "Three entries, three times utility went in first.",
+   "focus": "Where the utility lands, and what the enemy does in the second after.",
+   "review": [
+    "Which throw did nothing, and why?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-3-reset",
+   "stage": 3,
+   "name": "Reset drill",
+   "objective": "After every fight, say the reset out loud and do it: move, reload, heal, repair, check angles. Loot last.",
+   "rules": [
+    "Carry kit.",
+    "Nobody opens a bag before the reset is done."
+   ],
+   "success": "Every fight in this raid was followed by a reset.",
+   "focus": "Who arrives after the noise, from where, after how many seconds.",
+   "review": [
+    "How long after the fight did the next squad show up?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-3-third",
+   "stage": 3,
+   "name": "Arrive second",
+   "objective": "Move towards the sound of a fight, arrive when it is nearly over, and take the winner while they reset.",
+   "rules": [
+    "Carry kit.",
+    "Approach from the side neither squad came from."
+   ],
+   "success": "At least one kill on a squad that had just won a fight.",
+   "focus": "Timing: too early you are the third target, too late they are ready.",
+   "review": [
+    "How did I judge that the fight was ending?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-3-solo3",
+   "stage": 3,
+   "name": "Solo into trios",
+   "objective": "Queue alone against squads. The goal is one squad wipe or one clean disengage from a fight you could not win.",
+   "rules": [
+    "A kit you can afford to lose five times.",
+    "Never fight all three at once: separate them with doors, corners and height."
+   ],
+   "success": "A wipe, or a disengage with no health lost after the first exchange.",
+   "focus": "Isolating one opponent at a time.",
+   "review": [
+    "When did the fight turn from a 1v1 into a 1v3?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-3-ai",
+   "stage": 3,
+   "name": "Clean hands",
+   "objective": "Reach your first player fight with no armour lost to AI. Kill or avoid every AI group on your route before a player can use it against you.",
+   "rules": [
+    "Carry kit.",
+    "Never fight players with AI behind you."
+   ],
+   "success": "Your first player fight started with full armour, and no AI shot you during it.",
+   "focus": "Which AI types are on your route, and the order you kill them in.",
+   "review": [
+    "Which AI hit me, and from where?",
+    "Could I have gone around them?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-4-plan",
+   "stage": 4,
+   "name": "One-sentence plan",
+   "objective": "Within ten seconds of spawning, tell your squad the plan in one sentence. Call every rotation before it happens.",
+   "rules": [
+    "You lead a trio.",
+    "Format: where to, what for, when we leave."
+   ],
+   "success": "Your teammates could repeat the plan after the raid.",
+   "focus": "Silence. Every stretch without a call is a stretch where the squad is guessing.",
+   "review": [
+    "Ask the squad: which of my calls came too late or meant nothing?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-4-vip",
+   "stage": 4,
+   "name": "Protected teammate",
+   "objective": "Choose one teammate before the raid. Whatever happens, that player extracts.",
+   "rules": [
+    "Do not change how they play. Keep them from going first by going first yourself.",
+    "They are never first through a door and never first across open ground."
+   ],
+   "success": "The chosen teammate extracted.",
+   "focus": "Where the protected player is standing whenever a fight starts.",
+   "review": [
+    "When were they exposed, and where should I have put them?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-4-trade",
+   "stage": 4,
+   "name": "Trade everything",
+   "objective": "Nobody peeks alone. Every knock on your side is answered by a teammate's shots within three seconds.",
+   "rules": [
+    "Trio.",
+    "Pairs move together. The third watches the flank."
+   ],
+   "success": "No teammate went down without the shooter being hit back at once.",
+   "focus": "The distance between partners at the moment of contact.",
+   "review": [
+    "Which knock went untraded, and where was the partner?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-4-rescue",
+   "stage": 4,
+   "name": "Rescue under fire",
+   "objective": "When a teammate is knocked: smoke, kill or push back the shooter, then revive. In that order.",
+   "rules": [
+    "Trio.",
+    "No revive in a line of sight that is still live."
+   ],
+   "success": "A knocked teammate was revived and nobody else went down doing it.",
+   "focus": "The second knock after a revive is final, so the revived player goes to the back.",
+   "review": [
+    "Was the revive spot really safe?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-5-safe",
+   "stage": 5,
+   "name": "Mock carry: safe extraction",
+   "objective": "A friend plays the client with a cheap kit. Agree a value target, avoid fights, the client loots first, everyone leaves alive.",
+   "rules": [
+    "Two gunners and the client if you can, otherwise you and the client.",
+    "One gunner leads, one stays with the client.",
+    "Everything looted is the client's."
+   ],
+   "success": "Client extracted alive with the value target reached.",
+   "focus": "The client's position in every room and at every crossing.",
+   "review": [
+    "Ask the client: when did you feel unsafe or lost?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-5-assault",
+   "stage": 5,
+   "name": "Mock carry: assault order",
+   "objective": "The client wants the core. Take a core room by force, park the client in cleared rooms, hand over the best loot, extract.",
+   "rules": [
+    "Carry kit.",
+    "The client enters a room only after you call it clear."
+   ],
+   "success": "Client extracted alive with loot from a core room.",
+   "focus": "Tempo: the client slows you down, so every fight must be finished and reset faster.",
+   "review": [
+    "Where did the client wait during each fight, and was it safe?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-5-unarmed",
+   "stage": 5,
+   "name": "Mock carry: client who does not fight",
+   "objective": "The client brings only a minimum-value kit (卡战备), does not fight and only follows. They leave with a full bag.",
+   "rules": [
+    "The client carries the loot, you carry the fight.",
+    "Give the client simple orders: stay, follow, loot, run."
+   ],
+   "success": "Client extracted alive with a full bag.",
+   "focus": "Clear, short orders. A client who does not fight can only do what you say.",
+   "review": [
+    "Which of my orders did the client not understand?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-5-down",
+   "stage": 5,
+   "name": "Mock carry: client down",
+   "objective": "Rehearse the worst case: the client is knocked. Rescue them without losing the second gunner, then get everyone out.",
+   "rules": [
+    "Agree with your friend that they will take a risky position once.",
+    "Smoke, clear, revive, relocate."
+   ],
+   "success": "The client was revived and extracted.",
+   "focus": "What you do in the three seconds after the client goes down.",
+   "review": [
+    "Could the knock have been prevented by positioning?"
+   ],
+   "bySpawn": null
+  },
+  {
+   "id": "ms-5-topsecret",
+   "stage": 5,
+   "name": "Top Secret scouting",
+   "objective": "Play one Top Secret raid with the cheapest kit that meets its entry value, only to see what is different. Extracting is a bonus.",
+   "rules": [
+    "Minimum-value kit for Top Secret (卡战备).",
+    "No fights you can avoid. You are here to look."
+   ],
+   "success": "You wrote down three differences from Classified: the AI, the bag-drop slots, and who camps the exits.",
+   "focus": "Where the squads are at minute 2, and how they hold the exits.",
+   "review": [
+    "What would have killed a client here that would not on Classified?"
+   ],
+   "bySpawn": null
+  }
+ ],
+ "range": [
+  {
+   "id": "rd-spray",
+   "name": "Full-magazine control at 30 m",
+   "goal": "Hold a full magazine on a chest-sized target, the way a close-range fight in the core demands.",
+   "how": [
+    "Set a target at 30 m with the armour you expect in your lobby.",
+    "Fire one full magazine without letting go of the trigger.",
+    "Count the hits from the damage numbers. Repeat five times and record the best."
+   ],
+   "metric": "Hits as a percentage of the magazine",
+   "unit": "%",
+   "better": "higher",
+   "pass": "80% or more with your carry gun",
+   "minutes": 5
+  },
+  {
+   "id": "rd-burst",
+   "name": "Burst kill at 50 m",
+   "goal": "Kill an armoured target at mid range in short bursts, without spraying.",
+   "how": [
+    "Set an armoured target at 50 m.",
+    "Kill it with bursts of three to five rounds.",
+    "Time from the first shot to the kill with a stopwatch or by counting. Record the best of five."
+   ],
+   "metric": "Seconds from first shot to kill",
+   "unit": "s",
+   "better": "lower",
+   "pass": "Your own best time cut by 10% within a week, with no burst longer than five rounds",
+   "minutes": 5
+  },
+  {
+   "id": "rd-switch",
+   "name": "Four-target switch",
+   "goal": "Move the sight between targets at different distances without overshooting.",
+   "how": [
+    "Set four targets at four different distances (the range has four shooting windows at increasing distance).",
+    "Kill all four as fast as you can, nearest first, then farthest first.",
+    "Record the best time of five runs."
+   ],
+   "metric": "Seconds for all four targets",
+   "unit": "s",
+   "better": "lower",
+   "pass": "Your own best time minus 15% within a week",
+   "minutes": 5
+  },
+  {
+   "id": "rd-bullets",
+   "name": "Bullets to kill",
+   "goal": "Know, not guess, how many chest hits your gun and ammo need against each armour tier.",
+   "how": [
+    "Put the armour tier you meet most on the dummy.",
+    "Count chest hits to kill with the ammo you actually carry.",
+    "Repeat one armour tier higher. Record the number for your usual lobby."
+   ],
+   "metric": "Chest hits to kill against your usual lobby armour",
+   "unit": "hits",
+   "better": "lower",
+   "pass": "You can say the number for two armour tiers without checking",
+   "minutes": 5
+  },
+  {
+   "id": "rd-peek",
+   "name": "Pre-aimed peeks",
+   "goal": "Come around a corner with the sight already where the head will be.",
+   "how": [
+    "Stand behind cover at the range. Pick a target.",
+    "Step out with the sight pre-placed at head height, fire one burst, step back.",
+    "Do twenty peeks, alternating left and right. Count the peeks where the first burst hit."
+   ],
+   "metric": "Peeks out of 20 where the first burst hit",
+   "unit": "hits",
+   "better": "higher",
+   "pass": "16 of 20",
+   "minutes": 5
+  },
+  {
+   "id": "rd-duel",
+   "name": "1v1 Duel rounds",
+   "goal": "Real gunfights against a thinking opponent, at no gear cost.",
+   "how": [
+    "Invite a partner of about your level to the Operations 1v1 Duel mode.",
+    "Play 30 rounds with your carry operator and loadout.",
+    "Record the percentage of rounds won."
+   ],
+   "metric": "Rounds won, as a percentage of 30",
+   "unit": "%",
+   "better": "higher",
+   "pass": "60% or more against an equal partner",
+   "minutes": 30
+  }
+ ],
+ "carry": {
+  "sop": [
+   {
+    "phase": "Before queue",
+    "items": [
+     "Ask the client which order it is: safe extraction (稳撤离) or assault (攻坚). A first-time client gets safe extraction.",
+     "Agree the value target and what counts towards it before the raid, in writing if it is a paid order.",
+     "Check that the client can enter: Operations level (18 for Classified and 30 for Top Secret by GameWith's table; older Chinese guides say 15) and a kit worth the minimum gear value.",
+     "Check the client's kit, safe box and free space. Tell them what to bring and what to leave.",
+     "Fix the roles: who leads, who stays with the client. Microphones on.",
+     "Say the plan for every possible spawn in one sentence each."
+    ]
+   },
+   {
+    "phase": "Spawn",
+    "items": [
+     "Name the spawn and the plan within ten seconds.",
+     "Tell the client where to stand and who to follow.",
+     "Check the nearest enemy spawn first: where will they be in thirty seconds?"
+    ]
+   },
+   {
+    "phase": "Moving",
+    "items": [
+     "Lead gunner in front, client in the middle or behind cover, second gunner with the client.",
+     "The client never goes first through a door or across open ground.",
+     "Stop at every transition and listen before the client moves up.",
+     "Tell the client every move before it happens: stay, follow, run to me."
+    ]
+   },
+   {
+    "phase": "Fighting",
+    "items": [
+     "Park the client in a cleared room with one way in before you push.",
+     "Fights you did not choose: smoke and leave. A safe-extraction order has no kill target.",
+     "Trade every knock. If a gunner is down, the other breaks the line of sight before reviving.",
+     "After the fight: reset first, then bring the client forward."
+    ]
+   },
+   {
+    "phase": "Looting",
+    "items": [
+     "The client loots first. Everything taken belongs to the client.",
+     "Gunners watch the entrances while the client is in the bag.",
+     "Put the best small items into the client's safe box.",
+     "Call the leave-by time and keep to it."
+    ]
+   },
+   {
+    "phase": "Extracting",
+    "items": [
+     "Choose the exit early and tell the client its rule, especially if the backpack stays behind or places are limited.",
+     "Clear the usual camping spots before the client comes close.",
+     "Client goes into the exit first; one gunner watches until the countdown ends."
+    ]
+   },
+   {
+    "phase": "After",
+    "items": [
+     "Count the value with the client and compare it with the target.",
+     "If the run failed, say so and offer the agreed replacement run.",
+     "Log the raid: where was the client exposed, and what will you change?"
+    ]
+   }
+  ],
+  "comms": [
+   {
+    "situation": "Enemy seen",
+    "en": "Contact, two, the Western Gate, 30 metres.",
+    "zh": "有人！西大门口两个，三十米。"
+   },
+   {
+    "situation": "Footsteps heard",
+    "en": "Steps above us, running.",
+    "zh": "楼上有脚步，在跑。"
+   },
+   {
+    "situation": "You hold an angle",
+    "en": "I'm holding the stairs.",
+    "zh": "我架楼梯口。"
+   },
+   {
+    "situation": "Before a push",
+    "en": "Flash out, pushing in three.",
+    "zh": "丢闪了，三秒后推。"
+   },
+   {
+    "situation": "Smoke",
+    "en": "Smoking the Central Bridge, cross on my call.",
+    "zh": "中控桥我封烟，听我口令再过。"
+   },
+   {
+    "situation": "Enemy knocked",
+    "en": "One down, not finished.",
+    "zh": "倒了一个，还没补。"
+   },
+   {
+    "situation": "Enemy killed",
+    "en": "One dead. Two left.",
+    "zh": "死一个，还剩两个。"
+   },
+   {
+    "situation": "You are knocked",
+    "en": "I'm down, by the safe. Shooter is left of the door.",
+    "zh": "我倒了，在保险箱旁边，人在门左边。"
+   },
+   {
+    "situation": "Revive",
+    "en": "Smoke me, then revive.",
+    "zh": "先封烟再拉我。"
+   },
+   {
+    "situation": "Healing or repairing",
+    "en": "Healing, ten seconds. Cover me.",
+    "zh": "我打药，十秒，帮我看一下。"
+   },
+   {
+    "situation": "Reloading",
+    "en": "Reloading.",
+    "zh": "换弹。"
+   },
+   {
+    "situation": "Break contact",
+    "en": "Break off. Back to the corridor.",
+    "zh": "撤，退回走廊。"
+   },
+   {
+    "situation": "Third party arriving",
+    "en": "Third party coming from the east. Stop looting, move.",
+    "zh": "东边来劝架的，先别舔，换位置。"
+   },
+   {
+    "situation": "To the client: wait",
+    "en": "Stay in this room. Do not move until I call.",
+    "zh": "老板在这个房间别动，等我叫。"
+   },
+   {
+    "situation": "To the client: follow",
+    "en": "Follow me now, stay behind me.",
+    "zh": "老板跟我走，跟在我后面。"
+   },
+   {
+    "situation": "To the client: loot",
+    "en": "Room is clear. Loot first, we watch.",
+    "zh": "安全了，老板先搜，我们架着。"
+   },
+   {
+    "situation": "Leaving",
+    "en": "Time is up. Close the bags, we go to the bag-drop exit.",
+    "zh": "时间到了，别舔了，去丢包撤。"
+   },
+   {
+    "situation": "At the exit",
+    "en": "Exit is clear. Client in first.",
+    "zh": "撤离点清了，老板先进。"
+   }
+  ],
+  "benchmarks": [
+   {
+    "id": "b-recall",
+    "name": "Map recall",
+    "target": "Every map and exit card mastered; median answer under 2 seconds",
+    "how": "Train, Decks table and the session summary"
+   },
+   {
+    "id": "b-dec",
+    "name": "Decisions",
+    "target": "85% or more over the last 40 scenarios",
+    "how": "Today, Readiness"
+   },
+   {
+    "id": "b-rate",
+    "name": "Extraction rate in squads",
+    "target": "65% or more over 50 raids on Classified",
+    "how": "Raid log"
+   },
+   {
+    "id": "b-kills",
+    "name": "Player kills per raid",
+    "target": "About 2.5 in strong lobbies. In a July 2026 streamer tournament the average entrant made under one kill per raid and the kill leaders about 2.6 to 2.9.",
+    "how": "Raid log: fill in the kills field"
+   },
+   {
+    "id": "b-mock",
+    "name": "Mock-carry delivery",
+    "target": "Client out alive in 8 of the last 10 mock carries, with the value target reached",
+    "how": "Raid log, squad type Mock carry"
+   },
+   {
+    "id": "b-exam",
+    "name": "Club-style exam",
+    "target": "A live solo or duo raid on the higher tier with a kill target. One standard posted by a Chinese club: solo, six kills.",
+    "how": "Record the raid and review it"
+   }
+  ]
+ },
+ "glossary": [
+  {
+   "en": "Carry, escort",
+   "zh": "护航",
+   "def": "Playing in the client's squad to get them out alive with loot."
+  },
+  {
+   "en": "Client",
+   "zh": "老板",
+   "def": "The paying player who is escorted. Literally: boss."
+  },
+  {
+   "en": "Gunner",
+   "zh": "打手",
+   "def": "The skilled player who does the escorting."
+  },
+  {
+   "en": "Club",
+   "zh": "俱乐部",
+   "def": "An organisation that takes orders and sends gunners."
+  },
+  {
+   "en": "Two gunners plus client",
+   "zh": "双护",
+   "def": "The standard paid squad. One gunner plus client is 单护."
+  },
+  {
+   "en": "Guaranteed-value order",
+   "zh": "保底单",
+   "def": "An order that promises a minimum value extracted, written X保Y: pay X yuan, the client extracts at least Y coins."
+  },
+  {
+   "en": "Failed run",
+   "zh": "炸单",
+   "def": "The order failed: the client died or nobody extracted. The club then gives a free replacement run (补单) or pays back in coins."
+  },
+  {
+   "en": "Safe extraction",
+   "zh": "稳撤离",
+   "def": "Order style: loot and leave, avoid fights."
+  },
+  {
+   "en": "Assault",
+   "zh": "攻坚",
+   "def": "Order style: fight for the best loot."
+  },
+  {
+   "en": "Clean escort / cheat escort",
+   "zh": "绿护 / 红护",
+   "def": "Escort by hand versus escort with cheats. Riding with a cheat escort gets the client punished too. 绿演 is a club that claims to be clean but secretly cheats."
+  },
+  {
+   "en": "Riding with cheaters",
+   "zh": "坐挂车",
+   "def": "Repeatedly teaming up with an account that is later banned for cheating. Punished with clawbacks and bans."
+  },
+  {
+   "en": "Piloted boosting",
+   "zh": "代练 / 代打",
+   "def": "Someone else plays on your account. Forbidden by the user agreement."
+  },
+  {
+   "en": "Knife run",
+   "zh": "跑刀",
+   "def": "Entering with almost no gear to loot and leave. The cheapest way to learn routes."
+  },
+  {
+   "en": "Minimum-value kit",
+   "zh": "卡战备",
+   "def": "The cheapest kit that still meets the gear-value requirement of a tier."
+  },
+  {
+   "en": "Gear value",
+   "zh": "战备值",
+   "def": "The value of what you bring in. Each tier has a minimum."
+  },
+  {
+   "en": "Classified (Normal in the English client)",
+   "zh": "机密",
+   "def": "The lower of Space City's two tiers."
+  },
+  {
+   "en": "Top Secret (Hard in the English client)",
+   "zh": "绝密",
+   "def": "The higher tier. Paid escorts are sold mostly here."
+  },
+  {
+   "en": "Bag-drop exit",
+   "zh": "丢包撤离",
+   "def": "An exit that makes you leave your backpack behind; slang 丢包撤. On Space City its official marker is at the Horizontal Test Site in the south-east. \"码头丢包撤\" in guides means loot the Dock on the way there."
+  },
+  {
+   "en": "Pull the switch",
+   "zh": "拉闸",
+   "def": "Pulling a switch point. Since Season 11 any two of the three switch points open the helicopter exit."
+  },
+  {
+   "en": "Rocket exit (Operation Ascended)",
+   "zh": "飞升",
+   "def": "The rocket exit tied to Operation Ascended (飞升者行动). The mission is taken on the Launch Area bridge about 15 minutes after the start."
+  },
+  {
+   "en": "Knocked once / knocked twice",
+   "zh": "一倒 / 二倒",
+   "def": "First knock can be revived. A second knock after a revive is final."
+  },
+  {
+   "en": "Loot a body or container",
+   "zh": "舔包",
+   "def": "Looting a dead player's box or a container. Literally: lick the bag."
+  },
+  {
+   "en": "Hold an angle",
+   "zh": "架枪",
+   "def": "Aim at a door or corner and wait."
+  },
+  {
+   "en": "Smoke it",
+   "zh": "封烟",
+   "def": "Throw smoke to block a line of sight."
+  },
+  {
+   "en": "Revive",
+   "zh": "拉人",
+   "def": "Pick up a knocked teammate."
+  },
+  {
+   "en": "Third-partying",
+   "zh": "劝架",
+   "def": "Joining a fight between two other squads, usually when they finish and before they reset. Literally: break up the fight."
+  },
+  {
+   "en": "Solo into trios",
+   "zh": "单三",
+   "def": "Queueing alone against three-player squads, as practice."
+  },
+  {
+   "en": "Match review",
+   "zh": "复盘",
+   "def": "Watching your own recorded raid to find mistakes."
+  },
+  {
+   "en": "Big red",
+   "zh": "大红",
+   "def": "A top-value red-tier item."
+  },
+  {
+   "en": "Camper",
+   "zh": "老六",
+   "def": "A player who waits hidden for others to walk by."
+  }
+ ]
+}
