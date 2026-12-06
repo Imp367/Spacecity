@@ -1,9 +1,22 @@
 <title>Space City Carry Bootcamp</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 /*{{CSS}}*/
 </style>
+<script>
+/* Web fonts must never hold up the page. A plain stylesheet link makes the browser wait for the font host before it
+   draws anything or runs the app; on a network where that host hangs, the page stayed blank until the connection timed out.
+   Loaded this way the app starts at once in the fallback fonts and the web fonts swap in when they arrive. */
+(function () {
+  try {
+    var l = document.createElement('link');
+    l.rel = 'stylesheet'; l.media = 'print';
+    l.href = 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap';
+    l.addEventListener('load', function () { l.media = 'all'; });
+    document.head.appendChild(l);
+  } catch (e) {}
+})();
+</script>
 <div id="app"><main class="main"><div class="loading">Loading the map and the drill bank…</div></main></div>
 <div id="toast" class="toast" role="status" hidden></div>
 <!--{{INLINE_DATA}}-->

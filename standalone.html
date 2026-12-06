@@ -1,7 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body style="margin:0">
 <title>Space City Carry Bootcamp</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 /* Layout: ops console. Left rail on desktop, bottom tab bar on phones. The map is the one loud surface; panels stay quiet.
    Single dark look by choice: the tool sits next to a dark game and a dark map. */
@@ -279,6 +278,20 @@ details.acc > div { padding: 2px 14px 14px; display: flex; flex-direction: colum
 @media (prefers-reduced-motion: no-preference) { .opt, .btn, .chip, .nav a { transition: background-color .12s, border-color .12s, color .12s; } }
 
 </style>
+<script>
+/* Web fonts must never hold up the page. A plain stylesheet link makes the browser wait for the font host before it
+   draws anything or runs the app; on a network where that host hangs, the page stayed blank until the connection timed out.
+   Loaded this way the app starts at once in the fallback fonts and the web fonts swap in when they arrive. */
+(function () {
+  try {
+    var l = document.createElement('link');
+    l.rel = 'stylesheet'; l.media = 'print';
+    l.href = 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap';
+    l.addEventListener('load', function () { l.media = 'all'; });
+    document.head.appendChild(l);
+  } catch (e) {}
+})();
+</script>
 <div id="app"><main class="main"><div class="loading">Loading the map and the drill bank…</div></main></div>
 <div id="toast" class="toast" role="status" hidden></div>
 <script type="application/json" id="sccb-content">[
