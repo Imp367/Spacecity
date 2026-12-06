@@ -1,11 +1,15 @@
 # Space City Carry Bootcamp
 
+## ▶ Open the app: https://imp367.github.io/Spacecity/
+
+打开网站请点上面这个链接。这个页面是代码仓库，不是网站本身。
+
 An unofficial training tool for the **Space City** map (Classified) in *Delta Force*.
 It is built for one goal: learn the map, the exits, the spawns and the decisions well enough to carry other players, in as little time as possible.
 
 ## Use it
 
-- **In a browser:** open `index.html` through a web server. With GitHub Pages switched on for this repository the address is `https://imp367.github.io/Spacecity/`.
+- **In a browser:** go to https://imp367.github.io/Spacecity/
 - **Without a server:** download `standalone.html` and open it. It is the same app in one file.
 
 Your progress is saved in the browser you use. To move it to another device, use **Log → Backup** on the old device and **Restore** on the new one.
