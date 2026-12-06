@@ -121,15 +121,128 @@ def content_rows(dev):
     return rows
 
 
+# ----- Chinese edition -----
+# Learner-facing text fields of the content, by record type. A "*" stands for any key or list position.
+# Names (en, zh, slang), ids, enumerations and URLs are not listed: they stay as they are.
+ZH_FIELDS = """
+meta: season tier facts.*.k facts.*.v
+area: what inside loot fight carry
+spawn: contacts.*.when contacts.*.note contacts.*.where coreTime openings.* mistakes.*
+extract: cond short limits classified topsecret when camp
+key: door price uses loot why
+threat: what how drops tells
+event: what steps.* risk worth
+route: name steps.* notes time
+principle: name why how examples.*
+mechanic: title body.* table.head.* table.rows.*.*
+operator: kit.* role why
+loadout: name budget weapon ammo armor notes
+glossary: def
+range: name goal how.* metric pass
+mission: name objective rules.* success focus review.* bySpawn.*
+stage: name goal gates.*.text day.*.block day.*.what
+source: note
+carry: sop.*.phase sop.*.items.* comms.*.situation benchmarks.*.name benchmarks.*.target benchmarks.*.how rules.*.title rules.*.body market.*.title market.*.body
+card: q a choices.* why
+scenario: title setup.clock setup.squad setup.state cue ask options.*.t options.*.why takeaway
+marker: note
+"""
+ZH_PATHS = {line.split(":")[0].strip(): [f.split(".") for f in line.split(":")[1].split()] for line in ZH_FIELDS.strip().splitlines()}
+
+
+def zh_key(text):
+    import hashlib
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
+
+
+def zh_visit(node, path, fn):
+    """Call fn(parent, key, text) for every string that the path pattern reaches."""
+    if not path:
+        return
+    head, rest = path[0], path[1:]
+    if isinstance(node, dict):
+        keys = list(node.keys()) if head == "*" else [head] if head in node else []
+    elif isinstance(node, list):
+        keys = list(range(len(node))) if head == "*" else []
+    else:
+        return
+    for k in keys:
+        v = node[k]
+        if not rest:
+            if isinstance(v, str) and v.strip() and not (len(v) > 2 and v[:2] in ("a-", "sp") and " " not in v):  # a bare id is not text
+                fn(node, k, v)
+        else:
+            zh_visit(v, rest, fn)
+
+
+def zh_strings(rows):
+    """Every translatable string of the content, in reading order: (key, record type, record id, field, text)."""
+    out, seen = [], set()
+    for r in rows:
+        for path in ZH_PATHS.get(r["_t"], []):
+            def take(parent, k, text, path=path, r=r):
+                key = zh_key(text)
+                if key not in seen:
+                    seen.add(key)
+                    out.append((key, r["_t"], r.get("id") or r.get("en") or "", ".".join(path), text))
+            zh_visit(r, path, take)
+    return out
+
+
+def zh_table():
+    """data/zh/*.json: { key: Chinese text }"""
+    table = {}
+    for f in sorted((PROJ / "data" / "zh").glob("*.json")):
+        for k, v in json.loads(f.read_text(encoding="utf-8")).items():
+            if isinstance(v, str) and v.strip():
+                table[k] = v
+    return table
+
+
+def zh_rows(rows):
+    table = zh_table()
+    out = json.loads(json.dumps(rows))
+    miss = [0]
+    for r in out:
+        for path in ZH_PATHS.get(r["_t"], []):
+            def put(parent, k, text):
+                z = table.get(zh_key(text))
+                if z:
+                    parent[k] = z
+                else:
+                    miss[0] += 1
+            zh_visit(r, path, put)
+    return out, miss[0]
+
+
+def zh_ui():
+    """src/i18n/*.json: { English interface text: Chinese text }"""
+    d = {}
+    for f in sorted((SRC / "i18n").glob("*.json")):
+        for k, v in json.loads(f.read_text(encoding="utf-8")).items():
+            if isinstance(v, str) and v and v != k:
+                d[k] = v
+    return d
+
+
+def dump_rows(rows):
+    return "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in rows) + "\n]\n"
+
+
 def main():
     dev = "--dev" in sys.argv
     DIST.mkdir(exist_ok=True)
     css = (SRC / "styles.css").read_text(encoding="utf-8")
-    js = "\n".join((SRC / f).read_text(encoding="utf-8") for f in JS)
+    ui = zh_ui()
+    js = ("'use strict';\nconst SCCB_ZH = " + json.dumps(ui, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n"
+          + "\n".join((SRC / f).read_text(encoding="utf-8") for f in JS))
     tpl = (SRC / "index.html").read_text(encoding="utf-8")
     rows = content_rows(dev)
-    content = "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in rows) + "\n]\n"
+    content = dump_rows(rows)
     (DIST / "content.json").write_text(content, encoding="utf-8")
+    zrows, zmiss = zh_rows(rows)
+    content_zh = dump_rows(zrows)
+    (DIST / "content.zh.json").write_text(content_zh, encoding="utf-8")
     page = tpl.replace("/*{{CSS}}*/", css).replace("/*{{JS}}*/", js)
     (DIST / "index.html").write_text(page.replace("<!--{{INLINE_DATA}}-->", ""), encoding="utf-8")
     if MAP.exists():
@@ -148,6 +261,7 @@ def main():
             print("  standalone map not downscaled:", e)
             map_uri = "data:image/jpeg;base64," + base64.b64encode(MAP.read_bytes()).decode()
     inline = ('<script type="application/json" id="sccb-content">' + content.replace("<", "\\u003c") + "</script>\n"
+              '<script type="application/json" id="sccb-content-zh">' + content_zh.replace("<", "\\u003c") + "</script>\n"
               "<script>window.SCCB_MAP_SRC = " + json.dumps(map_uri) + ";</script>")
     alone = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body style="margin:0">\n'
              + page.replace("<!--{{INLINE_DATA}}-->", inline) + "\n</body></html>\n")
@@ -158,6 +272,7 @@ def main():
     site.mkdir(exist_ok=True)
     (site / "index.html").write_text(SITE_HEAD + head + "</style>\n</head>\n<body>\n" + body + "</body>\n</html>\n", encoding="utf-8")
     (site / "content.json").write_text(content, encoding="utf-8")
+    (site / "content.zh.json").write_text(content_zh, encoding="utf-8")
     if MAP.exists():
         (site / "map.jpg").write_bytes(MAP.read_bytes())
     kinds = {}
@@ -165,6 +280,7 @@ def main():
         kinds[r["_t"]] = kinds.get(r["_t"], 0) + 1
     print("built", "(dev content)" if dev else "", "index.html %.0f KB, content.json %.0f KB, standalone.html %.1f MB" % (
         (DIST / "index.html").stat().st_size / 1024, (DIST / "content.json").stat().st_size / 1024, (DIST / "standalone.html").stat().st_size / 1048576))
+    print("Chinese edition: %d interface texts, %d content texts still in English" % (len(ui), zmiss))
     print("records:", ", ".join("%s %d" % kv for kv in sorted(kinds.items())))
 
 

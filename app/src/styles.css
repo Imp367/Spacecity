@@ -272,3 +272,6 @@ details.acc > div { padding: 2px 14px 14px; display: flex; flex-direction: colum
 .empty { border: 1px dashed var(--line-2); border-radius: var(--r); padding: 22px; color: var(--muted); text-align: center; }
 .loading { padding: 60px 0; text-align: center; color: var(--muted); font-family: var(--font-m); }
 @media (prefers-reduced-motion: no-preference) { .opt, .btn, .chip, .nav a { transition: background-color .12s, border-color .12s, color .12s; } }
+/* interface language switch */
+.lang-btn { align-self: flex-start; flex: none; color: var(--fg); }
+.topbar .lang-btn { margin-left: auto; min-height: 32px; }

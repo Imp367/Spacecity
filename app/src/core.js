@@ -5,6 +5,33 @@ const App = {
   views: {}, ui: {}, caps: {}, state: null, mapSrc: 'map.jpg', current: null, cleanup: null,
 };
 const SVGNS = 'http://www.w3.org/2000/svg';
+
+/* ----- interface language: English or Chinese. Kept per device, outside the synced state, and read once at load:
+   switching reloads the page because the training content is a separate file per language. ----- */
+const UI_KEY = 'sccb.ui';
+const UI_LANG = (() => {
+  let v = null; try { v = localStorage.getItem(UI_KEY); } catch (e) { /* ignore */ }
+  if (v === 'zh' || v === 'en') return v;
+  const q = /[?&]ui=(zh|en)\b/.exec(location.search || ''); if (q) return q[1];
+  return /^zh\b/i.test(navigator.language || '') ? 'zh' : 'en';
+})();
+const ZH = UI_LANG === 'zh';
+const ZH_UI = typeof SCCB_ZH === 'object' && SCCB_ZH ? SCCB_ZH : {};
+/* T('English text with {n}', { n: 3 }): the English text is the key. Without a translation the English text is shown. */
+function T(str, vars) {
+  let o = ZH && Object.prototype.hasOwnProperty.call(ZH_UI, str) ? ZH_UI[str] : str;
+  if (vars) o = String(o).replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+  return o;
+}
+/* TN: the same, but the values may be DOM nodes. Returns a list of text and nodes to pass to h() as children. */
+function TN(str, vars) {
+  const o = ZH && Object.prototype.hasOwnProperty.call(ZH_UI, str) ? ZH_UI[str] : str;
+  return String(o).split(/(\{\w+\})/).map(part => { const m = /^\{(\w+)\}$/.exec(part); return m && vars && m[1] in vars ? vars[m[1]] : part; }).filter(x => x !== '');
+}
+function setUiLang(L) { try { localStorage.setItem(UI_KEY, L); } catch (e) { /* ignore */ } location.reload(); }
+const langButton = () => h('button', { class: 'chip lang-btn', type: 'button', lang: ZH ? 'en' : 'zh', 'aria-label': ZH ? 'Switch to English' : '切换到中文', onclick: () => setUiLang(ZH ? 'en' : 'zh') }, ZH ? 'English' : '中文');
+/* names of places: the learner's own choice once they made one; before that, Chinese names in the Chinese interface */
+const nameLang = () => (ZH && !(App.state.at && App.state.at.lang) ? 'zh' : App.state.settings.lang);
 function addKids(el, kids) {
   for (const c of kids) {
     if (c == null || c === false || c === true) continue;
@@ -60,13 +87,13 @@ function toast(msg, ms = 2600) {
 /* ----- names in the chosen language ----- */
 function nm(p) {
   if (!p) return '?';
-  const L = App.state.settings.lang;
+  const L = nameLang();
   if (L === 'zh') return p.zh || p.en || p.name || '?';
   if (L === 'en' || !p.zh) return p.en || p.name || p.zh || '?';
   return (p.en || p.name) + ' ' + p.zh;
 }
 function nmNode(p) {
-  const L = App.state.settings.lang;
+  const L = nameLang();
   if (!p) return document.createTextNode('?');
   if (L === 'zh') return document.createTextNode(p.zh || p.en || '?');
   if (L === 'en' || !p.zh) return document.createTextNode(p.en || p.zh || '?');
@@ -74,12 +101,12 @@ function nmNode(p) {
 }
 function slangOf(p) { return p && p.slang && p.slang.length ? p.slang.filter(Boolean).join(' / ') : ''; }
 /* one short name for a map label or a chip: Chinese in Chinese mode, else English */
-const nm1 = p => (!p ? '' : App.state.settings.lang === 'zh' ? p.zh || p.en || '' : p.en || p.zh || '');
+const nm1 = p => (!p ? '' : nameLang() === 'zh' ? p.zh || p.en || '' : p.en || p.zh || '');
 /* a spawn on the map: the short callout players use, or its English name when names are set to English */
-const spawnTag = p => (App.state.settings.lang === 'en' ? p.en : (p.slang && p.slang[0]) || nm1(p));
+const spawnTag = p => (nameLang() === 'en' ? p.en : (p.slang && p.slang[0]) || nm1(p));
 function confDots(conf) {
   const n = conf === 'high' ? 3 : conf === 'medium' ? 2 : 1;
-  return h('span', { class: 'conf' + (n === 1 ? ' low' : ''), title: 'Source confidence: ' + (conf || 'low') + (n === 1 ? '. Check it in game.' : '') },
+  return h('span', { class: 'conf' + (n === 1 ? ' low' : ''), title: T(n === 1 ? 'Source confidence: {c}. Check it in game.' : 'Source confidence: {c}', { c: T(conf || 'low') }) },
     [0, 1, 2].map(i => h('i', { class: i < n ? 'on' : '' })));
 }
 const ref = id => App.byId.get(id) || null;
@@ -167,7 +194,7 @@ function saveLocal() {
   try { localStorage.setItem(LS_KEY, JSON.stringify(App.state)); if (App.noLocal) { App.noLocal = false; Sync.set(Sync.status); } }
   catch (e) {
     /* storage full or blocked (private mode): the progress lives only in this tab, so say so once and keep the status honest */
-    if (!App.noLocal) { App.noLocal = true; Sync.set(Sync.status); toast('This browser is not storing your progress (storage is full or blocked). Make a backup on the Log page before you close this tab.', 9000); }
+    if (!App.noLocal) { App.noLocal = true; Sync.set(Sync.status); toast(T('This browser is not storing your progress (storage is full or blocked). Make a backup on the Log page before you close this tab.'), 9000); }
   }
 }
 function saveMain() {
@@ -271,7 +298,7 @@ function foldSrs(R) {
 }
 
 /* ----- account sync (db capability), local-first: every upload reads the account copy, merges, then writes ----- */
-const SYNC_TEXT = { local: 'Saved on this device', syncing: 'Syncing…', cloud: 'Synced to your account', error: 'Sync paused. Saved on this device', nosave: 'Not saved: browser storage is full or blocked' };
+const SYNC_TEXT = { local: T('Saved on this device'), syncing: T('Syncing…'), cloud: T('Synced to your account'), error: T('Sync paused. Saved on this device'), nosave: T('Not saved: browser storage is full or blocked') };
 /* what the status line may claim: "saved on this device" only while the browser really stores it */
 const syncShown = sv => (App.noLocal && (sv === 'local' || sv === 'error') ? 'nosave' : sv);
 const Sync = {
@@ -416,8 +443,8 @@ const SRS = {
 
 /* ----- drill items built from the content ----- */
 const DECKS = [
-  ['map', 'Map and callouts'], ['exits', 'Exits'], ['spawns', 'Spawns and first contact'], ['keys', 'Keycards'], ['rules', 'Raid rules'], ['loot', 'Loot and money'],
-  ['threats', 'Bosses and AI'], ['mechanics', 'Combat mechanics'], ['operators', 'Operators'], ['carry', 'Carry craft'], ['glossary', 'Vocabulary'], ['decisions', 'Decisions'],
+  ['map', T('Map and callouts')], ['exits', T('Exits')], ['spawns', T('Spawns and first contact')], ['keys', T('Keycards')], ['rules', T('Raid rules')], ['loot', T('Loot and money')],
+  ['threats', T('Bosses and AI')], ['mechanics', T('Combat mechanics')], ['operators', T('Operators')], ['carry', T('Carry craft')], ['glossary', T('Vocabulary')], ['decisions', T('Decisions')],
 ];
 const DECK_NAME = Object.fromEntries(DECKS);
 const factWrong = id => App.state.facts[id] && App.state.facts[id].v === 'wrong';
@@ -442,7 +469,7 @@ function buildItems() {
     const f = App.state.facts[markKey(c)]; const fixed = !!(f && f.v === 'wrong' && f.a);
     if ((factWrong(markKey(c)) && !fixed) || (c.ref && factWrong(c.ref)) || waits(c)) continue;
     /* a card the learner corrected in game teaches the learner's own answer, as a say-it-then-check card */
-    const r = fixed ? Object.assign({}, c, { a: f.a, choices: null, why: 'Your own correction from the game. The guides said: ' + c.a, verify: false, conf: 'high' }) : c;
+    const r = fixed ? Object.assign({}, c, { a: f.a, choices: null, why: T('Your own correction from the game. The guides said: {a}', { a: c.a }), verify: false, conf: 'high' }) : c;
     put({ id: 'cd:' + c.id, type: r.choices && r.choices.length ? 'mcq' : 'flash', deck: DECK_NAME[c.deck] ? c.deck : 'rules', ref: r, stage: c.stage || 1 });
   }
   for (const sc of App.scenarios.concat(App.state.ai.scen || [])) if (!factWrong(sc.id) && !waits(sc)) put({ id: 'sn:' + sc.id, type: 'scenario', deck: 'decisions', ref: sc, stage: sc.stage || 2 });
@@ -491,7 +518,7 @@ const Metrics = {
 };
 
 /* ----- router ----- */
-const NAV = [['today', 'Today'], ['atlas', 'Atlas'], ['train', 'Train'], ['raid', 'Raid'], ['stats', 'Log'], ['playbook', 'Playbook'], ['coach', 'Coach']];
+const NAV = [['today', T('Today')], ['atlas', T('Atlas')], ['train', T('Train')], ['raid', T('Raid')], ['stats', T('Log')], ['playbook', T('Playbook')], ['coach', T('Coach')]];
 function currentRoute() { const n = (location.hash || '').replace(/^#/, ''); return App.views[n] ? n : 'today'; }
 App.go = name => { App.inSession = false; if (currentRoute() === name) App.render(); else location.hash = '#' + name; };
 App.render = () => {
@@ -506,7 +533,7 @@ App.render = () => {
   const wrap = h('div', { class: 'wrap' });
   main.append(topbar(), wrap);
   try { const c = App.views[name](wrap); if (typeof c === 'function') App.cleanup = c; }
-  catch (e) { console.error(e); wrap.append(h('div', { class: 'empty' }, 'This view failed to draw: ' + (e && e.message ? e.message : e))); }
+  catch (e) { console.error(e); wrap.append(h('div', { class: 'empty' }, T('This view failed to draw: {e}', { e: e && e.message ? e.message : e }))); }
   updateBadges(); restoreFocus(main, keep);
 };
 /* keyboard focus survives a re-draw: the control is found again by its id, or by its place among its kind */
@@ -525,8 +552,9 @@ App.rerender = soft => { if (App.inSession) return; if (soft && document.activeE
 function topbar() {
   const sv = syncShown(Sync.status);
   return h('div', { class: 'topbar' },
-    h('div', { class: 'brand' }, h('b', null, 'Space City'), h('span', null, 'Carry bootcamp')),
-    h('span', { class: 'sync small dim', 'data-s': sv === 'nosave' ? 'error' : sv }, h('i'), h('span', null, SYNC_TEXT[sv])));
+    h('div', { class: 'brand' }, h('b', null, T('Space City')), h('span', null, T('Carry bootcamp'))),
+    h('span', { class: 'sync small dim', 'data-s': sv === 'nosave' ? 'error' : sv }, h('i'), h('span', null, SYNC_TEXT[sv])),
+    langButton());
 }
 function updateBadges() {
   const due = Metrics.deck(null).due;
@@ -537,15 +565,16 @@ function buildShell() {
   const link = ([id, label]) => h('a', { href: '#' + id, 'data-nav': id }, icon(id), h('span', null, label), id === 'train' ? h('span', { class: 'badge', 'data-due': '', hidden: true }) : null);
   app.append(
     h('aside', { class: 'rail' },
-      h('div', { class: 'brand' }, h('b', null, 'Space City'), h('span', null, 'Carry bootcamp')),
-      h('nav', { class: 'nav', 'aria-label': 'Sections' }, NAV.map(link)),
+      h('div', { class: 'brand' }, h('b', null, T('Space City')), h('span', null, T('Carry bootcamp'))),
+      h('nav', { class: 'nav', 'aria-label': T('Sections') }, NAV.map(link)),
       h('div', { class: 'rail-foot' },
         h('span', { class: 'sync', 'data-s': 'local' }, h('i'), h('span', null, SYNC_TEXT.local)),
-        h('span', { id: 'asof' }))),
-    h('main', { id: 'main', class: 'main', tabindex: '-1' }, h('div', { class: 'loading' }, 'Loading the map and the drill bank…')),
+        h('span', { id: 'asof' }),
+        langButton())),
+    h('main', { id: 'main', class: 'main', tabindex: '-1' }, h('div', { class: 'loading' }, T('Loading the map and the drill bank…'))),
     /* phones: every section one tap away (a "More" tab used to hide three of them behind the Log) */
-    h('nav', { class: 'tabs', 'aria-label': 'Sections' },
-      NAV.map(([id, label]) => h('a', { href: '#' + id, 'data-nav': id, 'aria-label': label }, icon(id), id === 'playbook' ? 'Book' : label, id === 'train' ? h('span', { class: 'badge', 'data-due': '', hidden: true }) : null))));
+    h('nav', { class: 'tabs', 'aria-label': T('Sections') },
+      NAV.map(([id, label]) => h('a', { href: '#' + id, 'data-nav': id, 'aria-label': label }, icon(id), id === 'playbook' ? T('Book') : label, id === 'train' ? h('span', { class: 'badge', 'data-due': '', hidden: true }) : null))));
   /* a link to the section that is already in the address bar fires no hashchange, so a running session would ignore it */
   app.addEventListener('click', e => { const a = e.target.closest ? e.target.closest('a[data-nav]') : null; if (!a) return; const to = (a.getAttribute('href') || '').slice(1); if (to && to === currentRoute()) { e.preventDefault(); App.go(to); } });
 }
@@ -554,8 +583,15 @@ function buildShell() {
 async function loadContent() {
   const inline = document.getElementById('sccb-content');
   let rows;
-  if (inline) rows = JSON.parse(inline.textContent);
-  else { const r = await fetch('content.json'); if (!r.ok) throw new Error('content.json ' + r.status); rows = await r.json(); }
+  const inlineZh = ZH ? document.getElementById('sccb-content-zh') : null;
+  if (inlineZh) rows = JSON.parse(inlineZh.textContent);
+  else if (inline) rows = JSON.parse(inline.textContent);
+  else {
+    /* the Chinese interface reads its own copy of the content; if that file is missing the English one still works */
+    let r = ZH ? await fetch('content.zh.json').catch(() => null) : null;
+    if (!r || !r.ok) r = await fetch('content.json');
+    if (!r.ok) throw new Error('content.json ' + r.status); rows = await r.json();
+  }
   if (window.SCCB_MAP_SRC) App.mapSrc = window.SCCB_MAP_SRC;
   const kb = { areas: [], spawns: [], extracts: [], keys: [], threats: [], events: [], routes: [], meta: { facts: [] }, principles: [], mechanics: [], operators: [], loadouts: [],
     carry: { sop: [], comms: [], rules: [], market: [], benchmarks: [] }, glossary: [], range: [], missions: [], stages: [], sources: [] };
@@ -579,11 +615,12 @@ async function loadContent() {
 }
 
 async function boot() {
+  try { document.documentElement.lang = ZH ? 'zh-CN' : 'en'; } catch (e) { /* ignore */ }
   App.state = loadLocal(); App.sig = sigOf(App.state);
   buildShell();
   try { await loadContent(); }
-  catch (e) { console.error(e); clear(document.getElementById('main')).append(h('div', { class: 'wrap' }, h('div', { class: 'empty' }, 'The training data did not load (' + (e && e.message ? e.message : e) + '). Reload the page.'))); return; }
-  const asof = document.getElementById('asof'); if (asof && App.kb.meta.asOf) asof.textContent = 'Game facts checked ' + App.kb.meta.asOf;
+  catch (e) { console.error(e); clear(document.getElementById('main')).append(h('div', { class: 'wrap' }, h('div', { class: 'empty' }, T('The training data did not load ({e}). Reload the page.', { e: e && e.message ? e.message : e })))); return; }
+  const asof = document.getElementById('asof'); if (asof && App.kb.meta.asOf) asof.textContent = T('Game facts checked {d}', { d: App.kb.meta.asOf });
   window.addEventListener('hashchange', App.render);
   App.render();
   Sync.init();

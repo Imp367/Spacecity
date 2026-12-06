@@ -4,6 +4,8 @@
 
 打开网站请点上面这个链接。这个页面是代码仓库，不是网站本身。
 
+**中文 / English：** 应用有完整的中文版和英文版。浏览器语言是中文时默认显示中文；随时可以点页面上的 **English / 中文** 按钮切换（电脑在左下角，手机在右上角）。进度自动保存在你的浏览器里，两种语言共用同一份进度。
+
 An unofficial training tool for the **Space City** map (Classified) in *Delta Force*.
 It is built for one goal: learn the map, the exits, the spawns and the decisions well enough to carry other players, in as little time as possible.
 
@@ -11,6 +13,8 @@ It is built for one goal: learn the map, the exits, the spawns and the decisions
 
 - **In a browser:** go to https://imp367.github.io/Spacecity/
 - **Without a server:** download `standalone.html` and open it. It is the same app in one file.
+
+The app comes in English and Chinese: a browser set to Chinese starts in Chinese, and the **中文 / English** button switches at any time. Both languages share one progress.
 
 Your progress is saved in the browser you use. To move it to another device, use **Log → Backup** on the old device and **Restore** on the new one.
 
@@ -29,12 +33,12 @@ Two things work only when the page runs inside Claude, where it was first publis
 
 | Path | What it is |
 |---|---|
-| `index.html`, `content.json`, `map.jpg` | the built web app |
+| `index.html`, `content.json`, `content.zh.json`, `map.jpg` | the built web app (English and Chinese content) |
 | `standalone.html` | the same app in one file |
-| `app/src/` | the source: plain JavaScript and CSS, no framework |
+| `app/src/` | the source: plain JavaScript and CSS, no framework; `app/src/i18n/` holds the Chinese interface text |
 | `app/build.py` | the build script |
-| `app/test/` | four test suites and a scheduler simulation |
-| `data/` | the content (places, cards, scenarios, missions), its schema and a validator |
+| `app/test/` | five test suites (`zh.js` checks the Chinese edition) and a scheduler simulation |
+| `data/` | the content (places, cards, scenarios, missions), its schema and a validator; `data/zh/` holds the Chinese text of the content |
 | `assets/` | the map image and the marker positions the build reads |
 | `docs/` | what changed in version 3, the simulation results, and the rulings on disputed game facts |
 

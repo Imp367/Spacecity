@@ -22,11 +22,11 @@ class MapView {
     this.host = host; this.opts = opts; this.k = 1; this.tx = 0; this.ty = 0; this.layers = {}; this.tapFn = null; this.fitted = false; this.view = opts.view || HOME_VIEW;
     host.classList.add('map'); if (opts.small) host.classList.add('small'); if (opts.pick) host.classList.add('pick');
     host.tabIndex = 0; host.setAttribute('role', 'application');
-    host.setAttribute('aria-label', 'Space City map. Drag to pan, scroll or pinch to zoom.');
+    host.setAttribute('aria-label', T('Space City map. Drag to pan, scroll or pinch to zoom.'));
     this.svg = s('svg', { viewBox: '0 0 1000 1000' });
     this.inner = h('div', { class: 'map-inner' }, h('img', { src: App.mapSrc, alt: '', draggable: 'false' }), this.svg);
     const btn = (t, label, fn) => h('button', { type: 'button', 'aria-label': label, title: label, onclick: e => { e.stopPropagation(); fn(); } }, t);
-    this.ui = h('div', { class: 'map-ui' }, btn('+', 'Zoom in', () => this.zoomBy(1.5)), btn('−', 'Zoom out', () => this.zoomBy(1 / 1.5)), btn('⌂', 'Whole base', () => this.fit(HOME_VIEW)));
+    this.ui = h('div', { class: 'map-ui' }, btn('+', T('Zoom in'), () => this.zoomBy(1.5)), btn('−', T('Zoom out'), () => this.zoomBy(1 / 1.5)), btn('⌂', T('Whole base'), () => this.fit(HOME_VIEW)));
     host.append(this.inner, this.ui);
     if (opts.note) host.append(h('div', { class: 'map-note' }, opts.note));
     this.bind();
@@ -134,7 +134,7 @@ class MapView {
   clearLayer(name) { if (this.layers[name]) clear(this.layers[name]); }
   show(name, on) { if (this.layers[name]) this.layers[name].style.display = on ? '' : 'none'; }
   setAreas(list) {
-    const g = clear(this.layer('areas')), gl = clear(this.layer('labels')); const L = App.state.settings.lang; this.areaEls = [];
+    const g = clear(this.layer('areas')), gl = clear(this.layer('labels')); const L = nameLang(); this.areaEls = [];
     const order = list.filter(a => typeof a.x === 'number').map((a, i) => [a, i]).sort((p, q) => ((q[0].value || 0) + (q[0].heat || 0)) - ((p[0].value || 0) + (p[0].heat || 0)) || p[1] - q[1]).map(p => p[0]);
     const width = t => textW(t, 7.5, 12.5);
     for (const a of order) {
